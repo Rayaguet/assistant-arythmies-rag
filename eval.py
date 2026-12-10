@@ -122,6 +122,10 @@ def mean(values):
 def run_level(level: int, runs: int) -> None:
     module = importlib.import_module(f"src.level{level}")
     model = getattr(module, "MODEL_NAME", "")
+    try:  # le modèle peut être changé par la variable OLLAMA_MODEL
+        from src.llm import MODEL_NAME as model
+    except ImportError:
+        pass
     cases = load_cases()
     RUNS_DIR.mkdir(exist_ok=True)
     today = dt.date.today().isoformat()
@@ -137,7 +141,7 @@ def run_level(level: int, runs: int) -> None:
                            **s, "answer": out.get("answer", ""), "retrieved": out.get("retrieved"),
                            "citations": out.get("citations"), "tool_calls": out.get("tool_calls")})
             print(f"[run {run}] {case['id']} exactitude={s['exactitude']} ({latency:.1f} s)")
-        (RUNS_DIR / f"level{level}_run{run}_{today}.json").write_text(
+        (RUNS_DIR / f"level{level}_{model.replace(':', '-')}_run{run}_{today}.json").write_text(
             json.dumps(detail, ensure_ascii=False, indent=2), encoding="utf-8")
         for cat in ["tous", *CATEGORIES]:
             sub = [d for d in detail if cat == "tous" or d["categorie"] == cat]
