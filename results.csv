@@ -1,1 +1,16 @@
 date,niveau,modele,run,categorie,n,exactitude,recall_at_5,citations_correctes,abstention_ok,outils_ok,latence_moy_s
+2026-12-10,0,qwen2.5:3b,1,tous,40,0.15,,,0.8,0.0,3.106
+2026-12-10,0,qwen2.5:3b,1,documentaire,20,0.05,,,,,3.251
+2026-12-10,0,qwen2.5:3b,1,multi_etapes,10,0.1,,,,0.0,3.042
+2026-12-10,0,qwen2.5:3b,1,sans_reponse,5,0.8,,,0.8,,2.944
+2026-12-10,0,qwen2.5:3b,1,ambigu,5,0.0,,,,,2.82
+2026-12-10,0,qwen2.5:3b,2,tous,40,0.15,,,0.8,0.0,2.88
+2026-12-10,0,qwen2.5:3b,2,documentaire,20,0.05,,,,,3.023
+2026-12-10,0,qwen2.5:3b,2,multi_etapes,10,0.1,,,,0.0,2.935
+2026-12-10,0,qwen2.5:3b,2,sans_reponse,5,0.8,,,0.8,,2.662
+2026-12-10,0,qwen2.5:3b,2,ambigu,5,0.0,,,,,2.414
+2026-12-10,0,qwen2.5:3b,3,tous,40,0.15,,,0.8,0.0,2.671
+2026-12-10,0,qwen2.5:3b,3,documentaire,20,0.05,,,,,2.649
+2026-12-10,0,qwen2.5:3b,3,multi_etapes,10,0.1,,,,0.0,2.792
+2026-12-10,0,qwen2.5:3b,3,sans_reponse,5,0.8,,,0.8,,2.674
+2026-12-10,0,qwen2.5:3b,3,ambigu,5,0.0,,,,,2.508
