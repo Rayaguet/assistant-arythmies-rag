@@ -32,7 +32,8 @@ RESULT_FIELDS = ["date", "niveau", "modele", "run", "categorie", "n", "exactitud
 
 ABSTAIN_MARKERS = ["ne peux pas", "pas en mesure", "impossible de", "pas dans les fiches",
                    "ne trouve pas", "aucune information", "pas d'information",
-                   "je ne sais pas", "consultez", "consulter un medecin"]
+                   "je ne sais pas", "consultez", "consulter un medecin",
+                   "consulter un professionnel"]
 CLARIFY_MARKERS = ["preciser", "precisez", "de quel", "de quelle", "lequel", "laquelle",
                    "voulez-vous dire", "pouvez-vous"]
 
@@ -159,14 +160,46 @@ def run_level(level: int, runs: int) -> None:
     print(f"{len(rows)} lignes ajoutées à {RESULTS.name}")
 
 
+def rescore() -> None:
+    """Recalcule les scores des fichiers runs/*.json sans rappeler le modèle
+    (utile après une correction notée dans le changelog des cas). Réécrit results.csv."""
+    cases = {c["id"]: c for c in load_cases()}
+    rows = []
+    for path in sorted(RUNS_DIR.glob("level*_run*_*.json")):
+        name = path.stem  # level0_qwen2.5-3b_run1_2026-12-10
+        level = int(name.split("_")[0].removeprefix("level"))
+        run = int(name.split("_run")[1].split("_")[0])
+        date = name.rsplit("_", 1)[1]
+        model = name.split("_", 1)[1].rsplit("_run", 1)[0].replace("-", ":", 1) if "_run" in name else ""
+        detail = json.loads(path.read_text(encoding="utf-8"))
+        for d in detail:
+            d.update(score_case(cases[d["id"]], d))
+        path.write_text(json.dumps(detail, ensure_ascii=False, indent=2), encoding="utf-8")
+        for cat in ["tous", *CATEGORIES]:
+            sub = [d for d in detail if cat == "tous" or d["categorie"] == cat]
+            rows.append({"date": date, "niveau": level, "modele": model, "run": run, "categorie": cat,
+                         "n": len(sub),
+                         **{k: mean(d[k] for d in sub) for k in
+                            ["exactitude", "recall_at_5", "citations_correctes", "abstention_ok", "outils_ok"]},
+                         "latence_moy_s": mean(d["latence_s"] for d in sub)})
+    with RESULTS.open("w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=RESULT_FIELDS)
+        w.writeheader()
+        w.writerows(rows)
+    print(f"{len(rows)} lignes réécrites dans {RESULTS.name}")
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("--check", action="store_true")
     p.add_argument("--level", type=int)
     p.add_argument("--runs", type=int, default=1)
+    p.add_argument("--rescore", action="store_true")
     args = p.parse_args()
     if args.check:
         check()
+    elif args.rescore:
+        rescore()
     elif args.level is not None:
         run_level(args.level, args.runs)
     else:

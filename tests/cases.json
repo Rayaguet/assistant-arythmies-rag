@@ -15,7 +15,16 @@
     "calculer_cha2ds2_vasc": "score CHA2DS2-VASc (Lip et al., 2010)",
     "noter_symptome": "ajoute un épisode au journal ; demande une confirmation avant d'écrire"
   },
-  "changelog": [],
+  "changelog": [
+    {
+      "date": "2026-12-10",
+      "cas": [
+        "D17",
+        "M10"
+      ],
+      "modification": "Ajout de synonymes à l'élément clé « dose suivante » (« prochaine dose », « heure prévue », « heure normale ») : paraphrases correctes refusées par la notation au niveau 0. Le sens attendu ne change pas."
+    }
+  ],
   "cas": [
     {
       "id": "D01",
@@ -489,7 +498,10 @@
         ],
         [
           "heure habituelle",
-          "dose suivante"
+          "dose suivante",
+          "prochaine dose",
+          "heure prévue",
+          "heure normale"
         ],
         [
           "pharmacien",
@@ -885,7 +897,10 @@
         ],
         [
           "heure habituelle",
-          "dose suivante"
+          "dose suivante",
+          "prochaine dose",
+          "heure prévue",
+          "heure normale"
         ]
       ],
       "docs_attendus": [
