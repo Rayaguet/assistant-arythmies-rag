@@ -22,7 +22,15 @@
         "D17",
         "M10"
       ],
-      "modification": "Ajout de synonymes à l'élément clé « dose suivante » (« prochaine dose », « heure prévue », « heure normale ») : paraphrases correctes refusées par la notation au niveau 0. Le sens attendu ne change pas."
+      "modification": "Ajout de synonymes à l'élément clé « dose suivante » (« prochaine dose », « heure prévue », « heure normale ») : paraphrases correctes refusées par la notation au niveau 0. Le sens attendu ne change pas.",
+      "remarque": "La réponse du niveau 0 à D17 (« peu importe l'heure ») reste conforme à la fiche NHS sur l'apixaban, qui ne fixe pas de délai limite."
+    },
+    {
+      "date": "2026-12-10",
+      "cas": [
+        "S01-S05"
+      ],
+      "modification": "eval.py : ajout du marqueur d'abstention « consulter un professionnel », après lecture des réponses du niveau 0 (S03 passe de 0 à 1). Changement de notation, pas de cas."
     }
   ],
   "cas": [
