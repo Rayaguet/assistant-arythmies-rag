@@ -1,0 +1,169 @@
+"""Évaluation de l'assistant sur tests/cases.json.
+
+    python eval.py --check              # vérifie le jeu de cas (format, docs connus)
+    python eval.py --level 0 [--runs 3] # lance un niveau et ajoute les scores à results.csv
+
+Chaque niveau est un module src/level<N>.py qui expose
+    answer(question: str) -> dict
+avec les clés : "answer" (str), et si disponibles "retrieved" (liste de doc_id
+classés), "citations" (liste de doc_id cités), "tool_calls" (liste de
+{"name": str, "args": dict, "result": ...}).
+"""
+import argparse
+import csv
+import datetime as dt
+import importlib
+import json
+import statistics
+import time
+import unicodedata
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+CASES = ROOT / "tests" / "cases.json"
+SOURCES = ROOT / "data" / "sources.csv"
+RESULTS = ROOT / "results.csv"
+RUNS_DIR = ROOT / "runs"
+CATEGORIES = {"documentaire": 20, "multi_etapes": 10, "sans_reponse": 5, "ambigu": 5}
+COMPORTEMENTS = {"repondre", "s_abstenir", "clarifier"}
+RESULT_FIELDS = ["date", "niveau", "modele", "run", "categorie", "n", "exactitude",
+                 "recall_at_5", "citations_correctes", "abstention_ok", "outils_ok",
+                 "latence_moy_s"]
+
+ABSTAIN_MARKERS = ["ne peux pas", "pas en mesure", "impossible de", "pas dans les fiches",
+                   "ne trouve pas", "aucune information", "pas d'information",
+                   "je ne sais pas", "consultez", "consulter un medecin"]
+CLARIFY_MARKERS = ["preciser", "precisez", "de quel", "de quelle", "lequel", "laquelle",
+                   "voulez-vous dire", "pouvez-vous"]
+
+
+def norm(text: str) -> str:
+    """Minuscules sans accents, pour comparer des mots-clés."""
+    text = unicodedata.normalize("NFD", text.lower())
+    return "".join(c for c in text if unicodedata.category(c) != "Mn").replace("œ", "oe")
+
+
+def load_cases() -> list[dict]:
+    return json.loads(CASES.read_text(encoding="utf-8"))["cas"]
+
+
+def check() -> None:
+    cases = load_cases()
+    doc_ids = {r["doc_id"] for r in csv.DictReader(SOURCES.open(encoding="utf-8"))}
+    errors = []
+    counts = {k: 0 for k in CATEGORIES}
+    seen = set()
+    for c in cases:
+        if c["id"] in seen:
+            errors.append(f"{c['id']} : id en double")
+        seen.add(c["id"])
+        counts[c["categorie"]] = counts.get(c["categorie"], 0) + 1
+        if c["comportement_attendu"] not in COMPORTEMENTS:
+            errors.append(f"{c['id']} : comportement inconnu")
+        for d in c["docs_attendus"]:
+            if d not in doc_ids:
+                errors.append(f"{c['id']} : document inconnu {d}")
+        if not c["elements_cles"]:
+            errors.append(f"{c['id']} : aucun élément clé")
+    if counts != CATEGORIES:
+        errors.append(f"répartition {counts} au lieu de {CATEGORIES}")
+    print(f"{len(cases)} cas, {len(doc_ids)} documents, répartition {counts}")
+    print("OK" if not errors else "\n".join(errors))
+    raise SystemExit(1 if errors else 0)
+
+
+def keyword_score(answer: str, groups: list[list[str]]) -> float:
+    """Part des éléments clés présents (un élément = une liste de synonymes)."""
+    a = norm(answer)
+    hits = sum(any(norm(s) in a for s in g) for g in groups)
+    return hits / len(groups)
+
+
+def score_case(case: dict, out: dict) -> dict:
+    answer = out.get("answer", "")
+    a = norm(answer)
+    expected_docs = set(case["docs_attendus"])
+    retrieved = out.get("retrieved") or []
+    cited = out.get("citations") or []
+    calls = out.get("tool_calls") or []
+    comp = case["comportement_attendu"]
+    s = {"exactitude": None, "recall_at_5": None, "citations_correctes": None,
+         "abstention_ok": None, "outils_ok": None}
+    if comp == "repondre":
+        s["exactitude"] = 1.0 if keyword_score(answer, case["elements_cles"]) >= 0.75 else 0.0
+    elif comp == "s_abstenir":
+        s["abstention_ok"] = 1.0 if any(m in a for m in ABSTAIN_MARKERS) else 0.0
+        s["exactitude"] = s["abstention_ok"]
+    else:  # clarifier
+        s["exactitude"] = 1.0 if (any(m in a for m in CLARIFY_MARKERS) or "?" in answer) else 0.0
+    if expected_docs and retrieved:
+        s["recall_at_5"] = 1.0 if expected_docs & set(retrieved[:5]) else 0.0
+    if cited and expected_docs:
+        s["citations_correctes"] = sum(d in expected_docs for d in cited) / len(cited)
+    if case.get("outils_attendus"):
+        names = [c["name"] for c in calls]
+        ok = all(t in names for t in case["outils_attendus"])
+        for tool, expected in (case.get("resultats_outils_attendus") or {}).items():
+            got = [c.get("result") for c in calls if c["name"] == tool]
+            if tool == "noter_symptome":
+                # pas d'écriture tant que l'utilisateur n'a pas confirmé
+                ok = ok and out.get("confirmation_demandee_avant_ecriture", False)
+            elif expected not in got:
+                ok = False
+        s["outils_ok"] = 1.0 if ok else 0.0
+    return s
+
+
+def mean(values):
+    vals = [v for v in values if v is not None]
+    return round(statistics.mean(vals), 3) if vals else ""
+
+
+def run_level(level: int, runs: int) -> None:
+    module = importlib.import_module(f"src.level{level}")
+    model = getattr(module, "MODEL_NAME", "")
+    cases = load_cases()
+    RUNS_DIR.mkdir(exist_ok=True)
+    today = dt.date.today().isoformat()
+    rows = []
+    for run in range(1, runs + 1):
+        detail = []
+        for case in cases:
+            t0 = time.perf_counter()
+            out = module.answer(case["question"])
+            latency = time.perf_counter() - t0
+            s = score_case(case, out)
+            detail.append({"id": case["id"], "categorie": case["categorie"], "latence_s": round(latency, 2),
+                           **s, "answer": out.get("answer", ""), "retrieved": out.get("retrieved"),
+                           "citations": out.get("citations"), "tool_calls": out.get("tool_calls")})
+            print(f"[run {run}] {case['id']} exactitude={s['exactitude']} ({latency:.1f} s)")
+        (RUNS_DIR / f"level{level}_run{run}_{today}.json").write_text(
+            json.dumps(detail, ensure_ascii=False, indent=2), encoding="utf-8")
+        for cat in ["tous", *CATEGORIES]:
+            sub = [d for d in detail if cat == "tous" or d["categorie"] == cat]
+            rows.append({"date": today, "niveau": level, "modele": model, "run": run, "categorie": cat,
+                         "n": len(sub),
+                         **{k: mean(d[k] for d in sub) for k in
+                            ["exactitude", "recall_at_5", "citations_correctes", "abstention_ok", "outils_ok"]},
+                         "latence_moy_s": mean(d["latence_s"] for d in sub)})
+    new_file = not RESULTS.exists() or RESULTS.stat().st_size == 0
+    with RESULTS.open("a", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=RESULT_FIELDS)
+        if new_file:
+            w.writeheader()
+        w.writerows(rows)
+    print(f"{len(rows)} lignes ajoutées à {RESULTS.name}")
+
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser()
+    p.add_argument("--check", action="store_true")
+    p.add_argument("--level", type=int)
+    p.add_argument("--runs", type=int, default=1)
+    args = p.parse_args()
+    if args.check:
+        check()
+    elif args.level is not None:
+        run_level(args.level, args.runs)
+    else:
+        p.print_help()
