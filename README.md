@@ -1,6 +1,6 @@
 # Assistant d'information sur les arythmies cardiaques (RAG)
 
-Projet IA générative, ING4 Data & IA, ECE Paris (2026-2027). Parcours Texte : LLM, RAG et agent outillé.
+Projet IA générative, ING5 Data & IA, ECE Paris (2026-2027). Parcours Texte : LLM, RAG et agent outillé.
 Auteur : Rayan Guettab.
 
 L'assistant répond **en français** aux questions sur les troubles du rythme cardiaque
