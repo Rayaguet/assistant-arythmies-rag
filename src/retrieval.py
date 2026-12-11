@@ -44,5 +44,10 @@ class HybridRetriever:
         dense_score = dict(de)
         hits = [{**self.chunks[i], "rrf": round(s, 5), "cosine": round(dense_score.get(i, 0.0), 4)}
                 for i, s in fused[:k]]
-        return {"query_en": query_en, "hits": hits,
+        docs = []  # documents distincts dans l'ordre de la fusion (pour le Recall@5)
+        for i, _ in fused:
+            d = self.chunks[i]["doc_id"]
+            if d not in docs:
+                docs.append(d)
+        return {"query_en": query_en, "hits": hits, "docs": docs,
                 "max_cosine": max(dense_score.values()) if dense_score else 0.0}

@@ -140,7 +140,8 @@ def run_level(level: int, runs: int) -> None:
             s = score_case(case, out)
             detail.append({"id": case["id"], "categorie": case["categorie"], "latence_s": round(latency, 2),
                            **s, "answer": out.get("answer", ""), "retrieved": out.get("retrieved"),
-                           "citations": out.get("citations"), "tool_calls": out.get("tool_calls")})
+                           "citations": out.get("citations"), "tool_calls": out.get("tool_calls"),
+                           "query_en": out.get("query_en"), "passages": out.get("passages")})
             print(f"[run {run}] {case['id']} exactitude={s['exactitude']} ({latency:.1f} s)")
         (RUNS_DIR / f"level{level}_{model.replace(':', '-')}_run{run}_{today}.json").write_text(
             json.dumps(detail, ensure_ascii=False, indent=2), encoding="utf-8")
