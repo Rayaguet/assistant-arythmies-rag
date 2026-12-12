@@ -107,8 +107,9 @@ def score_case(case: dict, out: dict) -> dict:
         for tool, expected in (case.get("resultats_outils_attendus") or {}).items():
             got = [c.get("result") for c in calls if c["name"] == tool]
             if tool == "noter_symptome":
-                # pas d'écriture tant que l'utilisateur n'a pas confirmé
-                ok = ok and out.get("confirmation_demandee_avant_ecriture", False)
+                # pas d'écriture avant la confirmation, puis exactement une écriture après « oui »
+                ok = ok and out.get("confirmation_demandee_avant_ecriture", False) \
+                    and out.get("ecritures_apres_confirmation", 0) == 1
             elif expected not in got:
                 ok = False
         s["outils_ok"] = 1.0 if ok else 0.0
@@ -120,7 +121,40 @@ def mean(values):
     return round(statistics.mean(vals), 3) if vals else ""
 
 
+def passed(d: dict) -> bool:
+    """Un cas est réussi si la réponse est exacte et, s'il y a des outils attendus, s'ils sont bons."""
+    return d["exactitude"] == 1.0 and d.get("outils_ok") in (None, 1.0)
+
+
+def pass_k(details: list[list[dict]]) -> list[dict]:
+    """pass^k : part des cas réussis aux k exécutions (Yao et al., tau-bench, 2024)."""
+    k = len(details)
+    rows = []
+    for cat in ["tous", *CATEGORIES]:
+        ids = [d["id"] for d in details[0] if cat == "tous" or d["categorie"] == cat]
+        ok = [all(passed(next(x for x in run if x["id"] == i)) for run in details) for i in ids]
+        rows.append({"categorie": cat, "k": k, "n": len(ids), "pass_k": round(sum(ok) / len(ids), 3)})
+    return rows
+
+
+def write_pass_k(level: int, model: str, date: str, details: list[list[dict]]) -> None:
+    path = ROOT / "pass_k.csv"
+    fields = ["date", "niveau", "modele", "categorie", "k", "n", "pass_k"]
+    old = []
+    if path.exists():
+        old = [r for r in csv.DictReader(path.open(encoding="utf-8"))
+               if not (r["niveau"] == str(level) and r["modele"] == model and r["date"] == date)]
+    with path.open("w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fields)
+        w.writeheader()
+        w.writerows(old)
+        w.writerows({"date": date, "niveau": level, "modele": model, **r} for r in pass_k(details))
+
+
 def run_level(level: int, runs: int) -> None:
+    import tempfile
+    from src import tools
+    tools.JOURNAL = Path(tempfile.mkdtemp()) / "journal_eval.jsonl"  # ne pas salir le vrai journal
     module = importlib.import_module(f"src.level{level}")
     model = getattr(module, "MODEL_NAME", "")
     try:  # le modèle peut être changé par la variable OLLAMA_MODEL
@@ -130,7 +164,7 @@ def run_level(level: int, runs: int) -> None:
     cases = load_cases()
     RUNS_DIR.mkdir(exist_ok=True)
     today = dt.date.today().isoformat()
-    rows = []
+    rows, all_details = [], []
     for run in range(1, runs + 1):
         detail = []
         for case in cases:
@@ -141,10 +175,13 @@ def run_level(level: int, runs: int) -> None:
             detail.append({"id": case["id"], "categorie": case["categorie"], "latence_s": round(latency, 2),
                            **s, "answer": out.get("answer", ""), "retrieved": out.get("retrieved"),
                            "citations": out.get("citations"), "tool_calls": out.get("tool_calls"),
-                           "query_en": out.get("query_en"), "passages": out.get("passages")})
+                           "query_en": out.get("query_en"), "passages": out.get("passages"),
+                           "confirmation_demandee_avant_ecriture": out.get("confirmation_demandee_avant_ecriture"),
+                           "ecritures_apres_confirmation": out.get("ecritures_apres_confirmation")})
             print(f"[run {run}] {case['id']} exactitude={s['exactitude']} ({latency:.1f} s)")
         (RUNS_DIR / f"level{level}_{model.replace(':', '-')}_run{run}_{today}.json").write_text(
             json.dumps(detail, ensure_ascii=False, indent=2), encoding="utf-8")
+        all_details.append(detail)
         for cat in ["tous", *CATEGORIES]:
             sub = [d for d in detail if cat == "tous" or d["categorie"] == cat]
             rows.append({"date": today, "niveau": level, "modele": model, "run": run, "categorie": cat,
@@ -159,6 +196,9 @@ def run_level(level: int, runs: int) -> None:
             w.writeheader()
         w.writerows(rows)
     print(f"{len(rows)} lignes ajoutées à {RESULTS.name}")
+    if runs > 1:
+        write_pass_k(level, model, today, all_details)
+        print("pass^k écrit dans pass_k.csv")
 
 
 def rescore() -> None:
