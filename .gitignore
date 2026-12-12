@@ -4,3 +4,4 @@ __pycache__/
 .env
 runs/*.tmp
 data/index/
+data/journal_symptomes.jsonl
