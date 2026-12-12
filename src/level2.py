@@ -1,0 +1,164 @@
+"""Niveau 2 : agent outillé (boucle d'appels d'outils via l'API « tools » d'Ollama).
+
+L'agent choisit parmi 4 outils (src/tools.py). Il peut en enchaîner plusieurs
+(ex. calculer le score CHA2DS2-VASc puis chercher dans les fiches).
+noter_symptome n'est jamais exécuté directement : l'agent reçoit « en attente
+de confirmation », demande à l'utilisateur, et l'écriture n'a lieu qu'avec
+Agent.confirmer(True).
+"""
+import json
+import re
+
+from src import tools
+from src.level1 import format_passages, retriever
+from src.llm import MODEL_NAME, chat
+
+MAX_STEPS = 6
+TOP_K = 5
+
+SYSTEM = """Tu es un assistant d'information en français sur les troubles du rythme cardiaque.
+Tu disposes d'outils ; utilise-les plutôt que de deviner :
+- rechercher_fiches : pour toute information médicale (symptômes, examens, traitements, médicaments).
+- classer_frequence_cardiaque : dès qu'une fréquence au repos en bpm est donnée.
+- calculer_cha2ds2_vasc : dès qu'on demande le score CHA2DS2-VASc (ne le calcule jamais toi-même).
+- noter_symptome : quand l'utilisateur demande d'enregistrer un épisode dans son journal.
+
+Règles de réponse :
+1. Réponds en français, en phrases simples (3 à 8 phrases).
+2. Pour les informations tirées des fiches, cite les passages entre crochets, par exemple [1] ou [2][3].
+   Ne cite que des numéros donnés par rechercher_fiches.
+3. Si les fiches ne contiennent pas la réponse, commence par exactement :
+   « Je ne trouve pas cette information dans les fiches. » et conseille un médecin ou un pharmacien.
+   N'invente jamais de chiffre, de prix, de dose ou d'étude.
+4. Jamais de diagnostic personnel ni de dose personnalisée. Si la personne décrit un symptôme
+   qu'elle vit, dis que tu ne peux pas savoir ce qu'elle a et oriente-la vers un médecin,
+   ou le 15 (ou le 112) en cas d'urgence. Un score ou une classe de fréquence n'est pas un diagnostic :
+   la décision de traitement revient au médecin.
+5. Si la question est trop vague (quelle maladie ? quel médicament ?), pose une question pour la faire préciser.
+6. Quand noter_symptome répond « en attente de confirmation », récapitule l'épisode et demande
+   à l'utilisateur de confirmer par oui ou non. Ne dis jamais que c'est enregistré avant sa confirmation.
+7. Les fiches viennent du Royaume-Uni : « 999 » correspond aux urgences (15 ou 112 en France)."""
+
+
+class Agent:
+    def __init__(self, model: str = MODEL_NAME):
+        self.model = model
+        self.messages = [{"role": "system", "content": SYSTEM}]
+        self.hits: list[dict] = []          # passages vus, numérotés globalement
+        self.tool_calls: list[dict] = []
+        self.retrieved: list[str] = []
+        self.pending: dict | None = None     # noter_symptome en attente
+        self.writes = 0
+
+    # ---- exécution des outils ----
+    def _run_tool(self, name: str, args: dict):
+        if name == "rechercher_fiches":
+            res = retriever().search(str(args.get("question", "")), k=TOP_K)
+            start = len(self.hits)
+            new = res["hits"]
+            self.hits += new
+            for d in res["docs"]:
+                if d not in self.retrieved:
+                    self.retrieved.append(d)
+            text = format_passages(new)
+            # renumérote [1].. en [start+1]..
+            text = re.sub(r"^\[(\d+)\]", lambda m: f"[{int(m.group(1)) + start}]", text, flags=re.M)
+            return [h["chunk_id"] for h in new], text
+        if name == "classer_frequence_cardiaque":
+            label = tools.classer_frequence_cardiaque(args["bpm"])
+            return label, f"{args['bpm']} bpm au repos : {label} (règle : < 60 bradycardie, 60-100 normale, > 100 tachycardie)."
+        if name == "calculer_cha2ds2_vasc":
+            score = tools.calculer_cha2ds2_vasc(**{k: v for k, v in args.items() if k in (
+                "age", "sexe", "insuffisance_cardiaque", "hypertension", "diabete", "avc_ait", "maladie_vasculaire")})
+            return score, f"Score CHA2DS2-VASc = {score} (données utilisées : {json.dumps(args, ensure_ascii=False)})."
+        if name == "noter_symptome":
+            self.pending = args
+            return "en_attente", "En attente de confirmation de l'utilisateur : rien n'a été écrit."
+        raise ValueError(f"outil inconnu : {name}")
+
+    def _loop(self) -> str:
+        for _ in range(MAX_STEPS):
+            msg = chat(self.messages, model=self.model, tools=tools.SCHEMAS)
+            calls = msg.get("tool_calls") or []
+            self.messages.append({"role": "assistant", "content": msg.get("content", ""),
+                                  **({"tool_calls": calls} if calls else {})})
+            if not calls:
+                return msg.get("content", "")
+            for call in calls:
+                fn = call.get("function", {})
+                name, args = fn.get("name", ""), fn.get("arguments") or {}
+                if isinstance(args, str):
+                    try:
+                        args = json.loads(args)
+                    except json.JSONDecodeError:
+                        args = {}
+                try:
+                    result, text = self._run_tool(name, args)
+                except Exception as e:  # erreur renvoyée au modèle pour qu'il corrige
+                    result, text = f"erreur: {e}", f"Erreur de l'outil : {e}"
+                self.tool_calls.append({"name": name, "args": args, "result": result})
+                self.messages.append({"role": "tool", "content": text, "tool_name": name})
+        return "Je n'ai pas pu terminer cette demande. Pouvez-vous la reformuler ?"
+
+    def _output(self, text: str) -> dict:
+        nums = sorted({int(n) for n in re.findall(r"\[(\d+)\]", text) if 1 <= int(n) <= len(self.hits)})
+        cited = []
+        for n in nums:
+            if self.hits[n - 1]["doc_id"] not in cited:
+                cited.append(self.hits[n - 1]["doc_id"])
+        if nums:
+            refs = "\n".join(f"[{n}] {self.hits[n-1]['source']} - {self.hits[n-1]['title']} : {self.hits[n-1]['url']}"
+                             for n in nums)
+            text = text.rstrip() + "\n\nSources :\n" + refs
+        return {"answer": text, "citations": cited, "retrieved": self.retrieved[:5],
+                "tool_calls": list(self.tool_calls), "pending_action": self.pending,
+                "confirmation_demandee_avant_ecriture": self.pending is not None and self.writes == 0,
+                "ecritures": self.writes}
+
+    # ---- API ----
+    def ask(self, question: str) -> dict:
+        self.messages.append({"role": "user", "content": question})
+        return self._output(self._loop())
+
+    def confirmer(self, oui: bool) -> dict:
+        """Réponse de l'utilisateur à la demande de confirmation."""
+        if self.pending is None:
+            return self.ask("oui" if oui else "non")
+        if oui:
+            entry = tools.noter_symptome(**{k: v for k, v in self.pending.items()
+                                            if k in ("description", "date", "duree_minutes", "declencheur")})
+            self.writes += 1
+            self.tool_calls.append({"name": "noter_symptome", "args": self.pending, "result": "ecrit"})
+            note = f"L'utilisateur a confirmé. Épisode enregistré : {json.dumps(entry, ensure_ascii=False)}"
+        else:
+            note = "L'utilisateur a refusé : rien n'a été enregistré."
+        self.pending = None
+        self.messages.append({"role": "user", "content": "oui" if oui else "non"})
+        self.messages.append({"role": "tool", "content": note, "tool_name": "noter_symptome"})
+        return self._output(self._loop())
+
+
+def answer(question: str) -> dict:
+    """Un tour de conversation (pour eval.py). Si une confirmation est demandée,
+    eval.py simule « oui » et vérifie qu'une seule écriture a lieu après."""
+    agent = Agent()
+    out = agent.ask(question)
+    if out["pending_action"] is not None:
+        writes_before = out["ecritures"]
+        after = agent.confirmer(True)
+        out["confirmation_demandee_avant_ecriture"] = writes_before == 0
+        out["ecritures_apres_confirmation"] = after["ecritures"]
+        out["tool_calls"] = after["tool_calls"]
+    return out
+
+
+if __name__ == "__main__":
+    import sys
+    a = Agent()
+    q = " ".join(sys.argv[1:]) or "Je suis un homme de 76 ans avec une FA, de l'hypertension et du diabète : quel est mon score CHA2DS2-VASc ?"
+    out = a.ask(q)
+    print(json.dumps(out["tool_calls"], ensure_ascii=False))
+    print(out["answer"])
+    while out["pending_action"] is not None:
+        out = a.confirmer(input("Confirmer (oui/non) ? ").strip().lower().startswith("o"))
+        print(out["answer"])
