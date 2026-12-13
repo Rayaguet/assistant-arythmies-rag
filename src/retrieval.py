@@ -35,12 +35,18 @@ class HybridRetriever:
         msg = chat([{"role": "system", "content": REWRITE_PROMPT}, {"role": "user", "content": question}])
         return msg.get("content", "").strip().splitlines()[0] if msg.get("content") else question
 
-    def search(self, question: str, k: int = 5, depth: int = 30) -> dict:
+    def search(self, question: str, k: int = 5, depth: int = 30, reranker=None) -> dict:
+        """reranker (niveau 3) : objet avec .rerank(question, textes) -> scores ; réordonne
+        les `depth` premiers passages fusionnés avant de garder les k meilleurs."""
         query_en = self.rewrite(question)
         bm = self.bm25.search(query_en, depth)
         # la recherche dense reçoit la question d'origine ET la reformulation
         de = self.dense.search(question + "\n" + query_en, depth)
         fused = rrf([[i for i, _ in bm], [i for i, _ in de]])
+        if reranker is not None:
+            head = fused[:depth]
+            ce = reranker.rerank(question + "\n" + query_en, [passage_text(self.chunks[i]) for i, _ in head])
+            fused = sorted(head, key=lambda x: -ce[head.index(x)]) + fused[depth:]
         dense_score = dict(de)
         hits = [{**self.chunks[i], "rrf": round(s, 5), "cosine": round(dense_score.get(i, 0.0), 4)}
                 for i, s in fused[:k]]

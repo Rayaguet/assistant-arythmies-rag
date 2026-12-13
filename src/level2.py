@@ -49,11 +49,12 @@ class Agent:
         self.retrieved: list[str] = []
         self.pending: dict | None = None     # noter_symptome en attente
         self.writes = 0
+        self.reranker = None                 # niveau 3 : seul changement par rapport au niveau 2
 
     # ---- exécution des outils ----
     def _run_tool(self, name: str, args: dict):
         if name == "rechercher_fiches":
-            res = retriever().search(str(args.get("question", "")), k=TOP_K)
+            res = retriever().search(str(args.get("question", "")), k=TOP_K, reranker=self.reranker)
             start = len(self.hits)
             new = res["hits"]
             self.hits += new
@@ -138,10 +139,10 @@ class Agent:
         return self._output(self._loop())
 
 
-def answer(question: str) -> dict:
+def answer(question: str, agent_class=Agent) -> dict:
     """Un tour de conversation (pour eval.py). Si une confirmation est demandée,
     eval.py simule « oui » et vérifie qu'une seule écriture a lieu après."""
-    agent = Agent()
+    agent = agent_class()
     out = agent.ask(question)
     if out["pending_action"] is not None:
         writes_before = out["ecritures"]
