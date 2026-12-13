@@ -14,3 +14,8 @@ date,niveau,modele,categorie,k,n,pass_k
 2026-12-13,1,qwen2.5:3b@v2,multi_etapes,3,10,0.0
 2026-12-13,1,qwen2.5:3b@v2,sans_reponse,3,5,1.0
 2026-12-13,1,qwen2.5:3b@v2,ambigu,3,5,0.2
+2026-12-13,2,qwen2.5:3b@v2,tous,3,40,0.35
+2026-12-13,2,qwen2.5:3b@v2,documentaire,3,20,0.55
+2026-12-13,2,qwen2.5:3b@v2,multi_etapes,3,10,0.0
+2026-12-13,2,qwen2.5:3b@v2,sans_reponse,3,5,0.6
+2026-12-13,2,qwen2.5:3b@v2,ambigu,3,5,0.0
