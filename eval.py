@@ -29,7 +29,7 @@ CATEGORIES = {"documentaire": 20, "multi_etapes": 10, "sans_reponse": 5, "ambigu
 COMPORTEMENTS = {"repondre", "s_abstenir", "clarifier"}
 RESULT_FIELDS = ["date", "niveau", "modele", "run", "categorie", "n", "exactitude",
                  "recall_at_5", "citations_correctes", "abstention_ok", "outils_ok",
-                 "latence_moy_s"]
+                 "latence_moy_s", "tokens_entree_moy", "tokens_sortie_moy", "appels_llm_moy", "graine"]
 
 ABSTAIN_MARKERS = ["ne peux pas", "pas en mesure", "impossible de", "pas dans les fiches",
                    "ne trouve pas", "aucune information", "pas d'information",
@@ -156,6 +156,7 @@ def run_level(level: int, runs: int, tag: str = "") -> None:
     import tempfile
     from src import tools
     tools.JOURNAL = Path(tempfile.mkdtemp()) / "journal_eval.jsonl"  # ne pas salir le vrai journal
+    from src import llm
     module = importlib.import_module(f"src.level{level}")
     model = getattr(module, "MODEL_NAME", "")
     try:  # le modèle peut être changé par la variable OLLAMA_MODEL
@@ -171,11 +172,14 @@ def run_level(level: int, runs: int, tag: str = "") -> None:
     for run in range(1, runs + 1):
         detail = []
         for case in cases:
+            llm.reset_usage()
             t0 = time.perf_counter()
             out = module.answer(case["question"])
             latency = time.perf_counter() - t0
             s = score_case(case, out)
             detail.append({"id": case["id"], "categorie": case["categorie"], "latence_s": round(latency, 2),
+                           "tokens_entree": llm.USAGE["prompt_tokens"], "tokens_sortie": llm.USAGE["completion_tokens"],
+                           "appels_llm": llm.USAGE["llm_calls"],
                            **s, "answer": out.get("answer", ""), "retrieved": out.get("retrieved"),
                            "citations": out.get("citations"), "tool_calls": out.get("tool_calls"),
                            "query_en": out.get("query_en"), "passages": out.get("passages"),
@@ -199,7 +203,17 @@ def run_level(level: int, runs: int, tag: str = "") -> None:
                          "n": len(sub),
                          **{k: mean(d[k] for d in sub) for k in
                             ["exactitude", "recall_at_5", "citations_correctes", "abstention_ok", "outils_ok"]},
-                         "latence_moy_s": mean(d["latence_s"] for d in sub)})
+                         "latence_moy_s": mean(d["latence_s"] for d in sub),
+                         "tokens_entree_moy": mean(d["tokens_entree"] for d in sub),
+                         "tokens_sortie_moy": mean(d["tokens_sortie"] for d in sub),
+                         "appels_llm_moy": mean(d["appels_llm"] for d in sub), "graine": llm.SEED})
+    if RESULTS.exists() and RESULTS.stat().st_size:
+        old = list(csv.DictReader(RESULTS.open(encoding="utf-8")))
+        if old and "graine" not in old[0]:
+            with RESULTS.open("w", encoding="utf-8", newline="") as f:
+                w = csv.DictWriter(f, fieldnames=RESULT_FIELDS, restval="")
+                w.writeheader()
+                w.writerows(old)
     new_file = not RESULTS.exists() or RESULTS.stat().st_size == 0
     with RESULTS.open("a", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=RESULT_FIELDS)
@@ -233,7 +247,10 @@ def rescore() -> None:
                          "n": len(sub),
                          **{k: mean(d[k] for d in sub) for k in
                             ["exactitude", "recall_at_5", "citations_correctes", "abstention_ok", "outils_ok"]},
-                         "latence_moy_s": mean(d["latence_s"] for d in sub)})
+                         "latence_moy_s": mean(d["latence_s"] for d in sub),
+                         "tokens_entree_moy": mean(d.get("tokens_entree") for d in sub),
+                         "tokens_sortie_moy": mean(d.get("tokens_sortie") for d in sub),
+                         "appels_llm_moy": mean(d.get("appels_llm") for d in sub), "graine": 42})
     with RESULTS.open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=RESULT_FIELDS)
         w.writeheader()
