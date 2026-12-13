@@ -24,6 +24,7 @@ CASES = ROOT / "tests" / "cases.json"
 SOURCES = ROOT / "data" / "sources.csv"
 RESULTS = ROOT / "results.csv"
 RUNS_DIR = ROOT / "runs"
+PROGRESS = ROOT / "progress.json"  # avancement de l'évaluation en cours
 CATEGORIES = {"documentaire": 20, "multi_etapes": 10, "sans_reponse": 5, "ambigu": 5}
 COMPORTEMENTS = {"repondre", "s_abstenir", "clarifier"}
 RESULT_FIELDS = ["date", "niveau", "modele", "run", "categorie", "n", "exactitude",
@@ -180,7 +181,15 @@ def run_level(level: int, runs: int, tag: str = "") -> None:
                            "query_en": out.get("query_en"), "passages": out.get("passages"),
                            "confirmation_demandee_avant_ecriture": out.get("confirmation_demandee_avant_ecriture"),
                            "ecritures_apres_confirmation": out.get("ecritures_apres_confirmation")})
-            print(f"[run {run}] {case['id']} exactitude={s['exactitude']} ({latency:.1f} s)")
+            done = (run - 1) * len(cases) + len(detail)
+            total = runs * len(cases)
+            bar = "█" * (30 * done // total) + "░" * (30 - 30 * done // total)
+            print(f"[{bar}] {done}/{total}  niveau {level} run {run}/{runs}  {case['id']} "
+                  f"exactitude={s['exactitude']} ({latency:.1f} s)", flush=True)
+            PROGRESS.write_text(json.dumps({"niveau": level, "modele": model, "run": run, "runs": runs,
+                                            "fait": done, "total": total, "dernier_cas": case["id"],
+                                            "maj": dt.datetime.now().isoformat(timespec="seconds")}),
+                                encoding="utf-8")
         (RUNS_DIR / f"level{level}_{model.replace(':', '-').replace('@', '-')}_run{run}_{today}.json").write_text(
             json.dumps(detail, ensure_ascii=False, indent=2), encoding="utf-8")
         all_details.append(detail)

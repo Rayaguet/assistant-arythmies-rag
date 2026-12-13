@@ -5,3 +5,4 @@ __pycache__/
 runs/*.tmp
 data/index/
 data/journal_symptomes.jsonl
+progress.json
