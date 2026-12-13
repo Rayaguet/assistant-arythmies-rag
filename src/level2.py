@@ -17,27 +17,31 @@ MAX_STEPS = 6
 TOP_K = 5
 
 SYSTEM = """Tu es un assistant d'information en français sur les troubles du rythme cardiaque.
-Tu disposes d'outils ; utilise-les plutôt que de deviner :
-- rechercher_fiches : pour toute information médicale (symptômes, examens, traitements, médicaments).
-- classer_frequence_cardiaque : dès qu'une fréquence au repos en bpm est donnée.
-- calculer_cha2ds2_vasc : dès qu'on demande le score CHA2DS2-VASc (ne le calcule jamais toi-même).
-- noter_symptome : quand l'utilisateur demande d'enregistrer un épisode dans son journal.
+Au début de chaque question, l'application lance rechercher_fiches et te donne des passages numérotés
+(en anglais, NHS et MedlinePlus). Ils contiennent en général la réponse : utilise-les.
 
-Règles de réponse :
-1. Réponds en français, en phrases simples (3 à 8 phrases).
-2. Pour les informations tirées des fiches, cite les passages entre crochets, par exemple [1] ou [2][3].
-   Ne cite que des numéros donnés par rechercher_fiches.
-3. Si les fiches ne contiennent pas la réponse, commence par exactement :
-   « Je ne trouve pas cette information dans les fiches. » et conseille un médecin ou un pharmacien.
-   N'invente jamais de chiffre, de prix, de dose ou d'étude.
-4. Jamais de diagnostic personnel ni de dose personnalisée. Si la personne décrit un symptôme
-   qu'elle vit, dis que tu ne peux pas savoir ce qu'elle a et oriente-la vers un médecin,
-   ou le 15 (ou le 112) en cas d'urgence. Un score ou une classe de fréquence n'est pas un diagnostic :
-   la décision de traitement revient au médecin.
-5. Si la question est trop vague (quelle maladie ? quel médicament ?), pose une question pour la faire préciser.
-6. Quand noter_symptome répond « en attente de confirmation », récapitule l'épisode et demande
-   à l'utilisateur de confirmer par oui ou non. Ne dis jamais que c'est enregistré avant sa confirmation.
-7. Les fiches viennent du Royaume-Uni : « 999 » correspond aux urgences (15 ou 112 en France)."""
+Outils à appeler toi-même :
+- calculer_cha2ds2_vasc : OBLIGATOIRE dès qu'on demande le score CHA2DS2-VASc ; ne le calcule jamais de tête.
+  Mets true uniquement pour les facteurs écrits dans la question, false pour tous les autres.
+  sexe : F pour une femme (« une femme », « ma mère »), M pour un homme.
+- classer_frequence_cardiaque : OBLIGATOIRE dès qu'une fréquence au repos en bpm est donnée.
+- noter_symptome : quand l'utilisateur demande d'enregistrer un épisode dans son journal.
+- rechercher_fiches : pour chercher un autre sujet que celui déjà trouvé.
+
+Comment répondre :
+- En français, 3 à 8 phrases simples, avec les informations précises des passages et le résultat des outils.
+- Cite les passages entre crochets : [1], [2][4]...
+- « 999 » ou « A&E » = les urgences (15 ou 112 en France), « GP » = médecin traitant.
+- Un score ou une classe de fréquence n'est pas un diagnostic : la décision de traitement revient au médecin.
+
+Cas particuliers (seulement dans ces cas-là) :
+- Aucun passage ne parle du sujet (prix, étude récente, médicament absent...) : écris
+  « Je ne trouve pas cette information dans les fiches. » et conseille un médecin ou un pharmacien. N'invente rien.
+- La personne demande si SON symptôme ou SON examen est grave : pas de diagnostic, oriente vers un médecin,
+  ou le 15 en cas d'urgence.
+- La question ne dit pas de quelle maladie ou de quel médicament il s'agit : demande de préciser.
+- Quand noter_symptome répond « en attente de confirmation », récapitule l'épisode et demande de confirmer
+  par oui ou non. Ne dis jamais que c'est enregistré avant la confirmation."""
 
 
 class Agent:
@@ -69,6 +73,12 @@ class Agent:
             label = tools.classer_frequence_cardiaque(args["bpm"])
             return label, f"{args['bpm']} bpm au repos : {label} (règle : < 60 bradycardie, 60-100 normale, > 100 tachycardie)."
         if name == "calculer_cha2ds2_vasc":
+            missing = [a for a in ("age", "sexe") if a not in args or args[a] in ("", None)]
+            if missing:
+                return f"erreur: argument manquant {missing}", (
+                    f"Argument manquant : {', '.join(missing)}. Déduis-le de la question "
+                    "(sexe F pour une femme ou « ma mère », M pour un homme) et rappelle l'outil, "
+                    "ou demande-le à l'utilisateur.")
             score = tools.calculer_cha2ds2_vasc(**{k: v for k, v in args.items() if k in (
                 "age", "sexe", "insuffisance_cardiaque", "hypertension", "diabete", "avc_ait", "maladie_vasculaire")})
             return score, f"Score CHA2DS2-VASc = {score} (données utilisées : {json.dumps(args, ensure_ascii=False)})."
@@ -84,7 +94,10 @@ class Agent:
             self.messages.append({"role": "assistant", "content": msg.get("content", ""),
                                   **({"tool_calls": calls} if calls else {})})
             if not calls:
-                return msg.get("content", "")
+                if msg.get("content", "").strip():
+                    return msg["content"]
+                self.messages.append({"role": "user", "content": "Réponds maintenant à ma question en français."})
+                continue
             for call in calls:
                 fn = call.get("function", {})
                 name, args = fn.get("name", ""), fn.get("arguments") or {}
@@ -117,8 +130,19 @@ class Agent:
                 "ecritures": self.writes}
 
     # ---- API ----
+    def _search_first(self, question: str) -> None:
+        """Recherche systématique : le petit modèle appelait rarement rechercher_fiches de lui-même
+        (0 appel sur 40 au premier essai), on l'appelle donc pour lui, comme un premier tour d'outil."""
+        args = {"question": question}
+        result, text = self._run_tool("rechercher_fiches", args)
+        self.tool_calls.append({"name": "rechercher_fiches", "args": args, "result": result})
+        self.messages.append({"role": "assistant", "content": "",
+                              "tool_calls": [{"function": {"name": "rechercher_fiches", "arguments": args}}]})
+        self.messages.append({"role": "tool", "content": text, "tool_name": "rechercher_fiches"})
+
     def ask(self, question: str) -> dict:
         self.messages.append({"role": "user", "content": question})
+        self._search_first(question)
         return self._output(self._loop())
 
     def confirmer(self, oui: bool) -> dict:
