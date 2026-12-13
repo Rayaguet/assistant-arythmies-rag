@@ -15,10 +15,20 @@ décrit un symptôme qu'elle vit, il l'oriente vers un médecin, ou le 15 en cas
 
 | Niveau | Contenu | État |
 |---|---|---|
-| 0 | LLM seul (Ollama, petit modèle, sans GPU) | à faire |
-| 1 | RAG sans framework : embeddings + BM25, fusion RRF, citations, abstention | à faire |
-| 2 | Agent à 4 outils, confirmation avant `noter_symptome` | à faire |
-| 3 | Reranking par cross-encoder (seul changement par rapport au niveau 2) | à faire |
+| 0 | LLM seul (Ollama, qwen2.5:3b) — `src/level0.py` | évalué |
+| 1 | RAG sans framework : BM25 + embeddings bge-m3, fusion RRF, citations, abstention — `src/level1.py` | évalué |
+| 2 | Agent à 4 outils, confirmation avant `noter_symptome` — `src/level2.py`, `src/tools.py` | évalué |
+| 3 | Reranking par cross-encoder bge-reranker-v2-m3 (seul changement par rapport au niveau 2) — `src/level3.py` | en cours |
+
+## Journal des itérations
+
+Chaque correction faite après avoir vu des résultats est notée ici (et, pour les cas de test, dans le `changelog` de `tests/cases.json`).
+
+| Date | Niveau | Constat | Correction |
+|---|---|---|---|
+| 10/12 | 0 | Paraphrases correctes refusées par la notation (D17) | Synonymes ajoutés à 2 éléments clés, marqueur d'abstention ajouté |
+| 13/12 | 1 | 25 réponses sur 40 s'abstiennent alors que le Recall@5 documentaire vaut 0,95 | Prompt réécrit : l'abstention est réservée au cas où aucun passage ne parle du sujet |
+| 13/12 | 2 | L'agent n'appelle jamais `rechercher_fiches` (0/40) ; un appel CHA₂DS₂-VASc sans `sexe` ; une réponse vide | Recherche lancée systématiquement au premier tour ; message d'erreur explicite si un argument manque ; relance si la réponse est vide |
 
 ## Structure
 
