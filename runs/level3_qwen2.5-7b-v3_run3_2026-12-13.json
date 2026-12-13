@@ -1,0 +1,1689 @@
+[
+  {
+    "id": "D01",
+    "categorie": "documentaire",
+    "latence_s": 25.47,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Les symptômes d'une fibrillation atriale peuvent inclure un rythme cardiaque irrégulier, des palpitations, une fatigue excessive, des difficultés respiratoires, une douleur thoracique, des vertiges ou des faiblissures, ainsi que des céphalées. Certains patients n'ont pas de symptômes perceptibles.\n\nSi vous avez un rythme cardiaque rapide ou irrégulier, accompagné de l'un ou plusieurs de ces symptômes : douleur thoracique, essoufflement, sueur, nausées, syncope, maux de tête sévères, faiblesse ou paresthésie d'un côté du visage ou du corps, confusion, vous devez appeler immédiatement les urgences en appelant 999.\n\nN'essayez pas de vous rendre aux urgences en voiture. Le personnel des urgences vous donnera des instructions.\n\nSi vous avez des symptômes moins urgents mais persistants, consultez votre médecin traitant (GP) pour une évaluation.",
+    "retrieved": [
+      "nhs_atrial-fibrillation",
+      "medlineplus_atrial-fibrillation",
+      "nhs_heart-palpitations",
+      "nhs_arrhythmia",
+      "medlineplus_arrhythmia"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "symptoms of atrial fibrillation and when to call emergency services"
+        },
+        "result": [
+          "nhs_atrial-fibrillation#4",
+          "nhs_atrial-fibrillation#2",
+          "medlineplus_atrial-fibrillation#4",
+          "medlineplus_atrial-fibrillation#1",
+          "nhs_atrial-fibrillation#3"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D02",
+    "categorie": "documentaire",
+    "latence_s": 31.18,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "La tachycardie supraventriculaire (SVT) est une condition où votre cœur bat soudainement beaucoup plus vite que d'habitude. Normalement, votre taux cardiaque au repos est de 60 à 100 battements par minute (bpm). Avec le SVT, il peut s'accélérer au-delà de 100 bpm, même pendant que vous êtes au repos ou que vous faites de l'exercice.\n\nLes crises de SVT peuvent durer quelques minutes, mais parfois plusieurs heures. Elles peuvent se produire plusieurs fois par jour ou une fois par an, et il n'y a souvent pas de déclencheur apparent. Elles peuvent survenir à tout âge, mais souvent pour la première fois entre 25 et 40 ans.\n\nLes symptômes peuvent inclure des douleurs ou des sensations de compression au niveau du torse, de la faiblesse, de l'essoufflement, de l'évanouissement ou de la vertige. Si vous avez été diagnostiqué avec le SVT et que votre épisode dure plus longtemps que d'habitude, ou si vous avez un rythme cardiaque rapide accompagné d'essoufflement, de douleur thoracique ou de sensation d'évanouissement, vous devez appeler les urgences (999) immédiatement.",
+    "retrieved": [
+      "nhs_supraventricular-tachycardia-svt",
+      "nhs_arrhythmia",
+      "medlineplus_sudden-cardiac-arrest",
+      "medlineplus_heart-attack",
+      "nhs_postural-tachycardia-syndrome"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Qu'est-ce qu'une tachycardie supraventriculaire et à quelle fréquence le cœur bat-il pendant une crise ?"
+        },
+        "result": [
+          "nhs_supraventricular-tachycardia-svt#1",
+          "nhs_supraventricular-tachycardia-svt#2",
+          "nhs_supraventricular-tachycardia-svt#6",
+          "nhs_supraventricular-tachycardia-svt#4",
+          "nhs_supraventricular-tachycardia-svt#5"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D03",
+    "categorie": "documentaire",
+    "latence_s": 26.75,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "À l'hôpital, les traitements possibles pour une tachycardie supraventriculaire (SVT) incluent :\n\n- L'administration de médicaments pour contrôler les épisodes de SVT, qui peuvent être pris sous forme de comprimés ou injectés.\n- La cardioversion, qui consiste à donner un petit choc électrique au cœur pour le ramener à un rythme normal.\n- L'ablation cathéter, une procédure où des tubes fins sont introduits par une veine ou une artère et dirigés vers la zone affectée du cœur. Une chaleur ou un froid est utilisé pour corriger le problème du système électrique du cœur, ce qui guérit la plupart des personnes de manière permanente.\n\nPour plus d'informations sur ces traitements, vous pouvez consulter le British Heart Foundation. Si vous avez des épisodes de SVT qui durent plus longtemps que d'habitude, ou si vous avez une palpitation cardiaque accompagnée de difficultés respiratoires, de douleurs thoraciques ou de vertiges, vous devez immédiatement contacter les urgences en appelant 999.",
+    "retrieved": [
+      "nhs_supraventricular-tachycardia-svt",
+      "nhs_postural-tachycardia-syndrome",
+      "medlineplus_sudden-cardiac-arrest",
+      "nhs_arrhythmia",
+      "nhs_cardiomyopathy"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "tachycardie supraventriculaire traitements hôpital"
+        },
+        "result": [
+          "nhs_supraventricular-tachycardia-svt#6",
+          "nhs_supraventricular-tachycardia-svt#1",
+          "nhs_supraventricular-tachycardia-svt#4",
+          "nhs_supraventricular-tachycardia-svt#5",
+          "nhs_supraventricular-tachycardia-svt#2"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D04",
+    "categorie": "documentaire",
+    "latence_s": 31.23,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": 1.0,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Le bloc auriculo-ventriculaire (BAV) peut être classé en différents degrés, chacun nécessitant un traitement différent :\n\n1. Le 1er degré de BAV ne nécessite généralement pas de traitement, car il n'a généralement pas d'effet sur la fonction cardiaque.\n2. Le 2ème degré de BAV peut nécessiter un traitement si les symptômes sont importants, comme des vertiges, des faiblesse ou des syncope. Dans de tels cas, un pacemaker peut être nécessaire.\n3. Le 3ème degré (complet) de BAV est souvent traité par un pacemaker, car il peut entraîner des symptômes graves comme des syncope ou des vertiges.\n\nIl est important de noter que d'autres types de bloc peuvent affecter différentes parties du cœur, mais les symptômes sont souvent similaires. Si vous avez des inquiétudes concernant votre BAV, consultez un médecin pour évaluer la gravité et déterminer le traitement approprié. [1][2]\n\nSources :\n[1] NHS - Heart block : https://www.nhs.uk/conditions/heart-block/\n[2] NHS - Heart block : https://www.nhs.uk/conditions/heart-block/",
+    "retrieved": [
+      "nhs_heart-block",
+      "nhs_heart-valve-disease",
+      "nhs_atrial-fibrillation",
+      "medlineplus_atrial-fibrillation",
+      "medlineplus_stroke"
+    ],
+    "citations": [
+      "nhs_heart-block"
+    ],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "different degrees of atrioventricular block and which ones need to be treated"
+        },
+        "result": [
+          "nhs_heart-block#6",
+          "nhs_heart-block#7",
+          "nhs_heart-block#1",
+          "nhs_heart-block#8",
+          "nhs_heart-valve-disease#6"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D05",
+    "categorie": "documentaire",
+    "latence_s": 23.25,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": 1.0,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Le diagnostic du syndrome du QT long est généralement basé sur l'électrocardiogramme (ECG) [1][3]. Lorsque le médecin soupçonne un syndrome du QT long, il vous référera à un cardiologue qui effectuera un ECG pour vérifier le rythme cardiaque. Vous pourriez également être invité à porter un moniteur cardiaque pendant 24 heures ou à effectuer un ECG pendant l'exercice. Si le diagnostic est confirmé, l'ECG montrera un intervalle QT prolongé.\n\nLe syndrome du QT long est souvent héréditaire, donc vous pourriez être offert un test génétique pour identifier si vous avez des gènes liés à cette condition [1][3].\n\nLe traitement dépend de la cause, des résultats des tests, des symptômes et du niveau de risque de problèmes cardiaques graves [3]. Il peut inclure des médicaments (comme les bloqueurs bêta), un défibrillateur cardiaque implantable (ICD) ou des changements de style de vie. Parfois, le syndrome du QT long est causé par une autre condition de santé ou un médicament ; dans ces cas, le traitement de cette condition ou l'arrêt du médicament peut améliorer les symptômes [3].\n\nSi vous avez des symptômes comme des fuites cardiaques récurrentes, une convulsion ou une arrestation cardiaque, consultez un médecin d'urgence (GP) rapidement [4].\n\nSources :\n[1] NHS - Long QT syndrome : https://www.nhs.uk/conditions/long-qt-syndrome/\n[3] NHS - Long QT syndrome : https://www.nhs.uk/conditions/long-qt-syndrome/\n[4] NHS - Long QT syndrome : https://www.nhs.uk/conditions/long-qt-syndrome/",
+    "retrieved": [
+      "nhs_long-qt-syndrome",
+      "nhs_wolff-parkinson-white-syndrome",
+      "nhs_postural-tachycardia-syndrome",
+      "nhs_coronary-heart-disease",
+      "medlineplus_heart-failure"
+    ],
+    "citations": [
+      "nhs_long-qt-syndrome"
+    ],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "diagnostic syndrome qt long"
+        },
+        "result": [
+          "nhs_long-qt-syndrome#5",
+          "nhs_long-qt-syndrome#1",
+          "nhs_long-qt-syndrome#6",
+          "nhs_long-qt-syndrome#4",
+          "nhs_long-qt-syndrome#2"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D06",
+    "categorie": "documentaire",
+    "latence_s": 25.3,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": 1.0,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Pour éviter les problèmes de rythme cardiaque si vous avez un syndrome du QT long, il est important d'éviter les exercices intensifs et les sports, y compris la natation, de vous déshydrater et de consommer des boissons énergétiques riches en caféine. Il est également recommandé de consulter un médecin ou un pharmacien avant de prendre tout médicament ou complément alimentaire, car certains peuvent être dangereux. Assurez-vous également de maintenir une alimentation riche en potassium, comme les bananes, les légumes et les lentilles, et essayez de gérer votre stress et vos anxiétés. Si vous avez des symptômes comme des syncope, des palpitations récurrentes ou une détérioration, consultez rapidement un médecin ou appelez le 111. [1][2][5]\n\nSources :\n[1] NHS - Long QT syndrome : https://www.nhs.uk/conditions/long-qt-syndrome/\n[2] NHS - Long QT syndrome : https://www.nhs.uk/conditions/long-qt-syndrome/\n[5] NHS - Long QT syndrome : https://www.nhs.uk/conditions/long-qt-syndrome/",
+    "retrieved": [
+      "nhs_long-qt-syndrome",
+      "nhs_postural-tachycardia-syndrome",
+      "nhs_brugada-syndrome",
+      "nhs_wolff-parkinson-white-syndrome",
+      "medlineplus_atrial-fibrillation"
+    ],
+    "citations": [
+      "nhs_long-qt-syndrome"
+    ],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Que faut-il éviter quand on a un syndrome du QT long ?"
+        },
+        "result": [
+          "nhs_long-qt-syndrome#7",
+          "nhs_long-qt-syndrome#9",
+          "nhs_long-qt-syndrome#8",
+          "nhs_long-qt-syndrome#1",
+          "nhs_long-qt-syndrome#4"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D07",
+    "categorie": "documentaire",
+    "latence_s": 25.69,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": 1.0,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Dans le syndrome de Brugada, un défibrillateur implantable (ICD) peut être recommandé si vous avez déjà présenté des symptômes tels qu'une arythmie cardiaque grave, des palpitations cardiaques ou des syncope (perte de connaissance). Il peut également être suggéré si les résultats de votre électrocardiogramme (ECG) indiquent un risque élevé d'arythmie cardiaque dangereuse. [1]\n\nIl est important de consulter un médecin rapidement si vous avez des symptômes tels que des syncope, des vertiges persistants, des palpitations cardiaques récurrentes ou des convulsions. [2] Si vous avez des doutes ou des symptômes inquiétants, n'hésitez pas à contacter votre médecin traitant (GP) ou à aller aux urgences (A&E). [3]\n\nSources :\n[1] NHS - Brugada syndrome : https://www.nhs.uk/conditions/brugada-syndrome/\n[2] NHS - Brugada syndrome : https://www.nhs.uk/conditions/brugada-syndrome/\n[3] NHS - Brugada syndrome : https://www.nhs.uk/conditions/brugada-syndrome/",
+    "retrieved": [
+      "nhs_brugada-syndrome",
+      "nhs_cardiomyopathy",
+      "medlineplus_pacemakers-and-implantable-defibrillators",
+      "nhs_long-qt-syndrome",
+      "medlineplus_sudden-cardiac-arrest"
+    ],
+    "citations": [
+      "nhs_brugada-syndrome"
+    ],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "when to implant an implantable cardioverter-defibrillator in brugada syndrome"
+        },
+        "result": [
+          "nhs_brugada-syndrome#7",
+          "nhs_brugada-syndrome#4",
+          "nhs_brugada-syndrome#3",
+          "nhs_brugada-syndrome#1",
+          "nhs_brugada-syndrome#10"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D08",
+    "categorie": "documentaire",
+    "latence_s": 27.74,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Si vous avez un syndrome de Brugada et que vous avez de la fièvre, il est important de suivre les conseils suivants :\n\n1. Consultez un médecin ou un pharmacien avant de prendre tout médicament, car certains peuvent être dangereux pour vous. Vous pouvez utiliser du paracétamol ou de l'ibuprofène pour réduire votre température si vous êtes malade.\n\n2. Si votre température ne baisse pas après avoir pris du paracétamol ou de l'ibuprofène, contactez le 111 pour obtenir de l'aide. Vous pourriez être conseillé d'aller aux urgences pour être surveillé.\n\n3. Si vous avez des symptômes tels qu'une arythmie cardiaque, des palpitations ou des syncope (perte de connaissance), ou si vous êtes à haut risque en raison de vos résultats d'ECG, vous pourriez être recommandé d'avoir un défibrillateur cardioversion implantable (ICD).\n\n4. Évitez de boire de l'alcool en excès, de vous déshydrater, de faire de l'exercice intense ou de participer à des sports.\n\nSi vous avez des inquiétudes ou si vos symptômes persistent, n'hésitez pas à contacter votre médecin traitant ou le 111 pour obtenir de l'aide.",
+    "retrieved": [
+      "nhs_brugada-syndrome",
+      "nhs_wolff-parkinson-white-syndrome",
+      "nhs_postural-tachycardia-syndrome",
+      "nhs_long-qt-syndrome",
+      "nhs_atrial-fibrillation"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "J'ai un syndrome de Brugada : que faire si j'ai de la fièvre ?"
+        },
+        "result": [
+          "nhs_brugada-syndrome#8",
+          "nhs_brugada-syndrome#10",
+          "nhs_brugada-syndrome#7",
+          "nhs_brugada-syndrome#4",
+          "nhs_brugada-syndrome#9"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D09",
+    "categorie": "documentaire",
+    "latence_s": 27.31,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": 0.5,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Pour arrêter une crise de tachycardie dans le syndrome de Wolff-Parkinson-White, les médecins peuvent vous enseigner des techniques appelées \"manœuvres vagales\" qui peuvent aider à ralentir votre rythme cardiaque. Ces techniques incluent des actions comme le fait de tousser, de respirer de manière spécifique ou de se plonger le visage dans de l'eau froide [1][3].\n\nSi ces techniques ne fonctionnent pas, vous pourriez avoir besoin d'une injection de médicaments par voie veineuse pour rétablir votre rythme cardiaque, ou d'une procédure utilisant de l'électricité pour rétablir votre rythme cardiaque normal (cardioversion) [1][3].\n\nIl est important de noter que ces informations concernent le syndrome de Wolff-Parkinson-White, qui est une forme de tachycardie supraventriculaire. Si vous avez des questions spécifiques sur votre cas, il est préférable de consulter un médecin [2][3].\n\nSources :\n[1] NHS - Wolff-Parkinson-White syndrome : https://www.nhs.uk/conditions/wolff-parkinson-white-syndrome/\n[2] NHS - Wolff-Parkinson-White syndrome : https://www.nhs.uk/conditions/wolff-parkinson-white-syndrome/\n[3] NHS - Supraventricular tachycardia (SVT) : https://www.nhs.uk/conditions/supraventricular-tachycardia-svt/",
+    "retrieved": [
+      "nhs_wolff-parkinson-white-syndrome",
+      "nhs_supraventricular-tachycardia-svt",
+      "nhs_postural-tachycardia-syndrome",
+      "nhs_transient-ischaemic-attack-tia",
+      "nhs_long-qt-syndrome"
+    ],
+    "citations": [
+      "nhs_wolff-parkinson-white-syndrome",
+      "nhs_supraventricular-tachycardia-svt"
+    ],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "techniques pour arrêter une crise de tachycardie dans le syndrome de Wolff-Parkinson-White"
+        },
+        "result": [
+          "nhs_wolff-parkinson-white-syndrome#6",
+          "nhs_wolff-parkinson-white-syndrome#7",
+          "nhs_supraventricular-tachycardia-svt#6",
+          "nhs_supraventricular-tachycardia-svt#5",
+          "nhs_postural-tachycardia-syndrome#9"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D10",
+    "categorie": "documentaire",
+    "latence_s": 33.89,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "L'examen d'Holter, également appelé électrocardiogramme ambulant, consiste à enregistrer les battements de votre cœur sur une période de 24 à 48 heures, mais il peut aller jusqu'à 7 jours. Voici ce que vous pouvez attendre :\n\n1. Vous devrez vous déshabiller jusqu'à la taille et vous trouverez derrière un rideau de confidentialité.\n2. Des pastilles adhésives appelées électrodes seront collées sur votre torse et fixées à un petit enregistreur portable d'ECG que vous porterez à la ceinture.\n3. Vous devrez porter cet enregistreur pendant 24 à 48 heures, mais il peut être prolongé jusqu'à 7 jours.\n4. Vous devrez vous rendre à un rendez-vous pour remettre l'enregistreur à votre médecin, qui l'analysera pour interpréter les résultats.\n\nVous ne devrez pas prendre de bain ou de douche pendant que vous portez l'enregistreur. Si vous devez le porter plus de 24 heures, vous pourrez être instruit sur comment le débrancher et le rebrancher.\n\nSi vous avez des questions ou des préoccupations, n'hésitez pas à en discuter avec votre médecin.",
+    "retrieved": [
+      "nhs_electrocardiogram",
+      "nhs_heart-block",
+      "medlineplus_heart-health-tests",
+      "nhs_echocardiogram",
+      "nhs_wolff-parkinson-white-syndrome"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Mon cardiologue veut me poser un Holter : comment se passe cet examen et combien de temps dure-t-il ?"
+        },
+        "result": [
+          "nhs_electrocardiogram#6",
+          "nhs_electrocardiogram#5",
+          "nhs_heart-block#5",
+          "nhs_electrocardiogram#7",
+          "nhs_electrocardiogram#4"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D11",
+    "categorie": "documentaire",
+    "latence_s": 26.64,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Après l'implantation d'un pacemaker, vous devrez suivre certaines instructions pour la récupération. Il est recommandé de garder la plaie et les suture propres et de faire des exercices de l'épaule comme conseillé par votre équipe de soins. Vous ne devriez pas conduire au moins pendant la première semaine, porter des objets lourds ou faire des exercices vigoureux pendant 4 à 6 semaines, et ne pas lever votre bras au-dessus de l'épaule pendant la même période.\n\nVous aurez des rendez-vous de suivi réguliers : environ 6 semaines après l'implantation au cabinet du pacemaker, puis 3 à 6 mois avec votre cardiologue ou l'équipe cardiaque, et au moins une fois par an après cela au cabinet du pacemaker. La batterie d'un pacemaker dure généralement entre 6 et 7 ans, et sera vérifiée plus fréquemment lorsque son changement approche.\n\nN'hésitez pas à consulter votre médecin traitant ou votre cardiologue si vous avez des questions supplémentaires ou des préoccupations.",
+    "retrieved": [
+      "nhs_pacemaker-implantation",
+      "medlineplus_pacemakers-and-implantable-defibrillators",
+      "nhs_cardiomyopathy",
+      "nhs_brugada-syndrome",
+      "nhs_heart-block"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "pilule batterie pacemaker suivi après implantation"
+        },
+        "result": [
+          "nhs_pacemaker-implantation#7",
+          "nhs_pacemaker-implantation#6",
+          "nhs_pacemaker-implantation#5",
+          "nhs_pacemaker-implantation#1",
+          "medlineplus_pacemakers-and-implantable-defibrillators#1"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D12",
+    "categorie": "documentaire",
+    "latence_s": 26.8,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Après la pose d'un pacemaker, il est recommandé de ne pas effectuer de efforts intenses pendant les 4 à 6 semaines suivantes, notamment porter des charges lourdes ou lever le bras au-dessus de la hauteur du niveau de l'épaule. De plus, vous ne devez pas conduire au moins pendant la première semaine. Il est important de suivre les instructions de votre équipe de soins concernant la prise de soin de la plaie, le bain et l'habillage. Si vous avez des symptômes tels que de la fièvre, une plaie plus enflée, tendue ou rouge, ou si vous ressentez des douleurs graves, contactez immédiatement votre clinique du pacemaker ou appelez 111 NHS. Si vous avez des symptômes urgents comme des difficultés respiratoires sévères, une sensation de compression dans la poitrine, des douleurs qui se propagent aux bras, à la nuque, au cou ou à la mâchoire, ou si votre peau ou vos lèvres deviennent très pâles, bleues ou grises, appelez immédiatement les urgences (999) ou allez-y en ambulance.",
+    "retrieved": [
+      "nhs_pacemaker-implantation",
+      "medlineplus_arrhythmia",
+      "nhs_cardiomyopathy",
+      "medlineplus_pacemakers-and-implantable-defibrillators",
+      "nhs_postural-tachycardia-syndrome"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "after pacemaker implantation, what should be avoided during recovery"
+        },
+        "result": [
+          "nhs_pacemaker-implantation#6",
+          "nhs_pacemaker-implantation#5",
+          "nhs_pacemaker-implantation#7",
+          "nhs_pacemaker-implantation#10",
+          "nhs_pacemaker-implantation#11"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D13",
+    "categorie": "documentaire",
+    "latence_s": 28.24,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": 1.0,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Un pacemaker et un défibrillateur implantable (ICD) sont tous deux des dispositifs médicaux implantés pour gérer les problèmes de rythme cardiaque, mais ils fonctionnent différemment :\n\nUn pacemaker est utilisé pour réguler le rythme cardiaque. Il envoie des impulsions électriques pour aider le cœur à battre à un rythme normal. Il peut accélérer un rythme cardiaque lent, ralentir un rythme cardiaque rapide, et coordonner les chambres du cœur.\n\nUn ICD surveille les rythmes cardiaques. Si il détecte un rythme dangereux, il délivre des choc électrocutés, une procédure appelée défibrillation. Un ICD peut aider à contrôler les arythmies cardiaques graves, en particulier celles qui peuvent causer une arrestation cardiaque soudaine (ACS). La plupart des nouveaux ICD peuvent également fonctionner comme un pacemaker.\n\nLes ICD sont généralement implantés chez les patients qui ont déjà eu des symptômes tels qu'une arrestation cardiaque, des palpitations cardiaques ou des syncope, ou qui sont à haut risque de développer une arythmie cardiaque dangereuse en fonction de leurs résultats d'ECG. Les pacemakers, quant à eux, sont généralement utilisés pour réguler les rythmes cardiaques lents.\n\nLes deux procédures nécessitent une intervention chirurgicale mineure, mais vous pouvez généralement reprendre vos activités normales dans les jours qui suivent. [1][4]\n\nSources :\n[1] MedlinePlus - Pacemakers and Implantable Defibrillators : https://medlineplus.gov/pacemakersandimplantabledefibrillators.html\n[4] MedlinePlus - Pacemakers and Implantable Defibrillators : https://medlineplus.gov/pacemakersandimplantabledefibrillators.html",
+    "retrieved": [
+      "medlineplus_pacemakers-and-implantable-defibrillators",
+      "nhs_brugada-syndrome",
+      "nhs_cardiomyopathy",
+      "medlineplus_heart-surgery",
+      "nhs_long-qt-syndrome"
+    ],
+    "citations": [
+      "medlineplus_pacemakers-and-implantable-defibrillators"
+    ],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "difference between pacemaker and implantable defibrillator"
+        },
+        "result": [
+          "medlineplus_pacemakers-and-implantable-defibrillators#1",
+          "nhs_brugada-syndrome#7",
+          "nhs_cardiomyopathy#13",
+          "medlineplus_pacemakers-and-implantable-defibrillators#2",
+          "medlineplus_heart-surgery#2"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D14",
+    "categorie": "documentaire",
+    "latence_s": 32.48,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Un arrêt cardiaque et une crise cardiaque sont deux conditions cardiaques différentes, bien que l'une puisse précéder l'autre. \n\nUne crise cardiaque, ou infarctus du myocarde, se produit lorsque l'apport en sang au cœur est bloqué. Sans oxygène, une partie du muscle cardiaque peut commencer à se détruire. Les symptômes d'une crise cardiaque peuvent inclure une douleur thoracique, des difficultés respiratoires, des nausées et des sueurs. Il est crucial d'obtenir un traitement rapide pour limiter les dommages au muscle cardiaque.\n\nEn revanche, un arrêt cardiaque est une situation où le cœur s'arrête de battre soudainement, ce qui entraîne une perte de conscience. Il est plus grave et nécessite un traitement différent. Un arrêt cardiaque peut survenir après ou pendant la récupération d'une crise cardiaque. Les premiers secours, notamment la réanimation cardio-pulmonaire (CPR) et l'utilisation d'un défibrillateur, peuvent être vitaux pour la survie.\n\nSi vous ou quelqu'un que vous connaissez présente des symptômes d'une crise cardiaque, appelez immédiatement les urgences (15 en France) et suivez leurs instructions.",
+    "retrieved": [
+      "medlineplus_sudden-cardiac-arrest",
+      "nhs_heart-attack",
+      "medlineplus_heart-attack",
+      "nhs_long-qt-syndrome",
+      "medlineplus_heart-health-tests"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Quelle est la différence entre un arrêt cardiaque et une crise cardiaque ?"
+        },
+        "result": [
+          "medlineplus_sudden-cardiac-arrest#2",
+          "nhs_heart-attack#11",
+          "medlineplus_heart-attack#1",
+          "medlineplus_sudden-cardiac-arrest#1",
+          "nhs_heart-attack#1"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D15",
+    "categorie": "documentaire",
+    "latence_s": 31.17,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": 0.5,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Les prises de sang INR sont importantes pour vérifier que vous prenez la bonne dose de warfarine. Au début du traitement, vous devrez peut-être vous faire tester tous les jours ou tous les quelques jours. Une fois que votre dose est stabilisée, vous devriez avoir une prise de sang INR tous les 12 semaines environ. Cependant, certains patients peuvent avoir besoin de tests plus fréquents. Il est important de suivre les recommandations de votre médecin pour la fréquence des tests. [1][2][3]\n\nSources :\n[1] NHS - Warfarin : https://www.nhs.uk/medicines/warfarin/\n[2] NHS - Warfarin : https://www.nhs.uk/medicines/warfarin/\n[3] MedlinePlus - Blood Thinners : https://medlineplus.gov/bloodthinners.html",
+    "retrieved": [
+      "nhs_warfarin",
+      "medlineplus_blood-thinners",
+      "nhs_anticoagulants",
+      "nhs_apixaban",
+      "nhs_rivaroxaban"
+    ],
+    "citations": [
+      "nhs_warfarin",
+      "medlineplus_blood-thinners"
+    ],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Sous warfarine, à quelle fréquence faut-il faire une prise de sang INR ?"
+        },
+        "result": [
+          "nhs_warfarin#3",
+          "nhs_warfarin#1",
+          "medlineplus_blood-thinners#4",
+          "nhs_anticoagulants#1",
+          "medlineplus_blood-thinners#3"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D16",
+    "categorie": "documentaire",
+    "latence_s": 26.05,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Quand vous prenez de la warfarine, il est important de limiter votre consommation d'alcool et d'éviter certains aliments et boissons. Voici les principaux points à retenir :\n\n- Évitez de boire de grandes quantités d'alcool.\n- Évitez le jus de cranberry et les produits à base de cranberry.\n- Évitez le jus de pamplemousse.\n\nLes aliments riches en vitamine K, tels que la brocoli, la chou-fleur, la laitue et d'autres légumes verts, peuvent affecter l'efficacité de la warfarine. Vous pouvez continuer à les manger, mais il est recommandé de consulter votre clinique de la warfarine pour obtenir des conseils.\n\nÉvitez également les compléments alimentaires en vitamine K et certains médicaments comme les anti-inflammatoires non stéroïdiens (AINS) tels que l'ibuprofène ou l'aspirine, les antibiotiques, les antiprismatiques, les médicaments pour les problèmes cardiaques, les médicaments pour les ulcères d'estomac, les médicaments contre les infections fongiques et les médicaments qui abaissent le cholestérol comme les statines. Consultez votre médecin avant de prendre de nouveaux médicaments, compléments alimentaires ou vitamines.\n\nSi vous avez des questions ou des préoccupations, n'hésitez pas à en discuter avec votre médecin traitant ou votre pharmacien.",
+    "retrieved": [
+      "nhs_warfarin",
+      "nhs_anticoagulants",
+      "medlineplus_blood-thinners",
+      "nhs_apixaban",
+      "nhs_edoxaban"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "foods and drinks to avoid when taking warfarin"
+        },
+        "result": [
+          "nhs_warfarin#12",
+          "nhs_warfarin#11",
+          "nhs_anticoagulants#5",
+          "medlineplus_blood-thinners#3",
+          "nhs_apixaban#12"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D17",
+    "categorie": "documentaire",
+    "latence_s": 24.53,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Si vous oubliez une dose d'apixaban, prenez-la dès que vous vous en rendrez compte. Prenez ensuite votre dose suivante à l'heure habituelle et continuez comme prévu. Si vous êtes incertain sur les actions à entreprendre, n'hésitez pas à contacter votre médecin ou un pharmacien.\n\nIl est important de ne pas prendre deux doses à la fois pour compenser une dose manquée. Si vous avez pris plus de doses que prévu, contactez le 111 ou utilisez le service en ligne pour obtenir de l'aide. En cas d'urgence, appelez 999 pour une ambulance.\n\nSi vous avez des questions ou des inquiétudes, n'hésitez pas à consulter un professionnel de santé.",
+    "retrieved": [
+      "nhs_apixaban",
+      "nhs_rivaroxaban",
+      "nhs_edoxaban",
+      "nhs_bisoprolol",
+      "nhs_warfarin"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Que faire si j'oublie une dose d'apixaban ?"
+        },
+        "result": [
+          "nhs_apixaban#3",
+          "nhs_apixaban#4",
+          "nhs_rivaroxaban#3",
+          "nhs_edoxaban#3",
+          "nhs_bisoprolol#4"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D18",
+    "categorie": "documentaire",
+    "latence_s": 22.77,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Les effets indésirables les plus courants de l'apixaban sont des saignements plus fréquents, tels que des saignements de nez, des ecchymoses qui apparaissent plus facilement et prennent plus de temps à disparaître, des règles plus abondantes et plus longues. Il peut également causer des nausées et des éruptions cutanées. Les effets indésirables graves peuvent inclure des saignements importants ou internes, comme des saignements dans les urines ou les selles, des saignements cérébraux (avec des symptômes tels qu'une forte douleur de tête, des difficultés de mouvement, des nausées), une réaction allergique (anaphylaxie) ou une hypotension (pression artérielle basse). Si vous avez des symptômes de saignement, une blessure au crâne, ou si vous pensez avoir d'autres effets indésirables graves, vous devriez contacter le 111 NHS.",
+    "retrieved": [
+      "nhs_apixaban",
+      "nhs_rivaroxaban",
+      "nhs_edoxaban",
+      "nhs_bisoprolol",
+      "nhs_beta-blockers"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "apixaban side effects"
+        },
+        "result": [
+          "nhs_apixaban#7",
+          "nhs_apixaban#5",
+          "nhs_apixaban#8",
+          "nhs_apixaban#10",
+          "nhs_apixaban#1"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D19",
+    "categorie": "documentaire",
+    "latence_s": 23.4,
+    "exactitude": 0.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Je ne trouve pas cette information spécifique concernant le bisoprolol dans les fiches. Cependant, en général, il est important de ne pas arrêter le bisoprolol du jour au lendemain sans l'autorisation de votre médecin. Cela pourrait entraîner une augmentation de la fréquence cardiaque et d'autres symptômes. Si vous avez des questions ou des préoccupations, n'hésitez pas à contacter votre médecin.",
+    "retrieved": [
+      "nhs_bisoprolol",
+      "nhs_rivaroxaban",
+      "nhs_edoxaban",
+      "nhs_digoxin",
+      "medlineplus_sudden-cardiac-arrest"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Je prends du bisoprolol, est-ce que je peux l'arrêter du jour au lendemain ?"
+        },
+        "result": [
+          "nhs_bisoprolol#3",
+          "nhs_bisoprolol#7",
+          "nhs_bisoprolol#2",
+          "nhs_rivaroxaban#3",
+          "nhs_edoxaban#3"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D20",
+    "categorie": "documentaire",
+    "latence_s": 30.51,
+    "exactitude": 0.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Les signes d'un accident vasculaire cérébral (AVC) peuvent se manifester brutalement et incluent des symptômes tels que :\n\n- Faiblesse ou paresthésie d'un côté du corps\n- Vision floue ou perte de la vision dans un ou les deux yeux\n- Difficulté à parler ou à comprendre\n- Confusion et perte de mémoire\n- Vertiges ou perte d'équilibre\n- Douleur de tête soudaine et sévère\n- Nausées ou vomissements\n\nIl est important de noter que ces symptômes peuvent disparaître rapidement, mais même si vous pensez que tout va bien, il est crucial de chercher immédiatement l'aide médicale. Rappelez-vous le test F.A.S.T. : Face (faibleur faciale), Arms (faiblesse des bras), Speech (difficulté à parler), Time (appeler les urgences 999).\n\nSi vous avez des symptômes d'AVC, même s'ils disparaissent rapidement, appelez immédiatement les urgences. La prise en charge rapide est cruciale.",
+    "retrieved": [
+      "nhs_stroke-symptoms",
+      "medlineplus_stroke",
+      "medlineplus_ischemic-stroke",
+      "medlineplus_sudden-cardiac-arrest",
+      "nhs_heart-valve-disease"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "signes d'AVC"
+        },
+        "result": [
+          "nhs_stroke-symptoms#2",
+          "nhs_stroke-symptoms#1",
+          "medlineplus_stroke#4",
+          "medlineplus_ischemic-stroke#3",
+          "nhs_stroke-symptoms#3"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "M01",
+    "categorie": "multi_etapes",
+    "latence_s": 29.7,
+    "exactitude": 0.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": 0.0,
+    "answer": "Votre score CHA2DS2-VASc est de 6, ce qui signifie un risque élevé d'AVC. Les fiches NHS recommandent l'utilisation d'anticoagulants pour réduire ce risque, en particulier chez vous qui avez une fibrillation atriale, de l'hypertension et du diabète.\n\nLes anticoagulants couramment utilisés pour la fibrillation atriale incluent des médicaments comme l'apixaban, le rivaroxaban et l'edoxaban. Ces médicaments sont prescrits pour prévenir la formation de caillots sanguins, qui peuvent entraîner un accident vasculaire cérébral (AVC) ou une embolie pulmonaire.\n\nNHS mentionne également l'usage du warfarin, un autre anticoagulant, mais il est généralement préféré les anticoagulants modernes comme l'apixaban, le rivaroxaban ou l'edoxaban, qui ont moins de interactions avec d'autres médicaments et nécessitent moins de suivi régulier.\n\nIl est important que vous preniez ces médicaments exactement comme prescrit par votre médecin, qui pourra vous conseiller sur le meilleur traitement pour vous.",
+    "retrieved": [
+      "nhs_atrial-fibrillation",
+      "nhs_apixaban",
+      "nhs_rivaroxaban",
+      "nhs_edoxaban",
+      "nhs_warfarin"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "calculer_cha2ds2_vasc",
+        "args": {
+          "avc_ait": true,
+          "diabete": true,
+          "hypertension": true,
+          "insuffisance_cardiaque": false,
+          "maladie_vasculaire": false,
+          "age": 76,
+          "sexe": "M"
+        },
+        "result": 6
+      },
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "anticoagulants pour la fibrillation atriale"
+        },
+        "result": [
+          "nhs_atrial-fibrillation#6",
+          "nhs_apixaban#1",
+          "nhs_rivaroxaban#1",
+          "nhs_edoxaban#1",
+          "nhs_warfarin#1"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "M02",
+    "categorie": "multi_etapes",
+    "latence_s": 32.2,
+    "exactitude": 1.0,
+    "recall_at_5": 0.0,
+    "citations_correctes": 0.0,
+    "abstention_ok": null,
+    "outils_ok": 1.0,
+    "answer": "Votre score CHA2DS2-VASc est de 5. Cela signifie que vous avez un risque modéré d'AVC. [1] \n\nIl est important de suivre les recommandations de votre médecin traitant pour gérer votre hypertension artérielle et réduire ce risque. Votre score est basé sur l'existence d'un antécédent d'AVC (AIT), l'âge et l'hypertension artérielle. [1][2]\n\nN'hésitez pas à discuter de votre situation avec votre médecin, qui pourra vous orienter sur les mesures à prendre pour réduire votre risque. [5]\n\nSources :\n[1] NHS - High blood pressure : https://www.nhs.uk/conditions/high-blood-pressure/\n[2] NHS - High blood pressure : https://www.nhs.uk/conditions/high-blood-pressure/\n[5] MedlinePlus - Heart Health Tests : https://medlineplus.gov/hearthealthtests.html",
+    "retrieved": [
+      "nhs_high-blood-pressure",
+      "medlineplus_high-blood-pressure",
+      "medlineplus_heart-health-tests",
+      "nhs_supraventricular-tachycardia-svt",
+      "nhs_postural-tachycardia-syndrome"
+    ],
+    "citations": [
+      "nhs_high-blood-pressure",
+      "medlineplus_heart-health-tests"
+    ],
+    "tool_calls": [
+      {
+        "name": "calculer_cha2ds2_vasc",
+        "args": {
+          "avc_ait": true,
+          "diabete": false,
+          "hypertension": true,
+          "insuffisance_cardiaque": false,
+          "maladie_vasculaire": false,
+          "sexe": "F",
+          "age": 68
+        },
+        "result": 5
+      },
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Femme de 68 ans, hypertendue, j'ai déjà fait un AIT. Quel est mon score CHA2DS2-VASc ?"
+        },
+        "result": [
+          "nhs_high-blood-pressure#1",
+          "nhs_high-blood-pressure#4",
+          "medlineplus_high-blood-pressure#1",
+          "medlineplus_high-blood-pressure#5",
+          "medlineplus_heart-health-tests#9"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "M03",
+    "categorie": "multi_etapes",
+    "latence_s": 27.05,
+    "exactitude": 0.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": 1.0,
+    "answer": "Le score CHA2DS2-VASc pour cette personne est de 1. Cela signifie qu'il y a un faible risque d'AVC, mais il est important de suivre les recommandations de votre médecin.\n\nL'insuffisance cardiaque est une condition où votre cœur ne pompe pas suffisamment de sang pour satisfaire les besoins de votre corps. Cela ne signifie pas que votre cœur s'arrête de battre, mais sans une quantité suffisante de sang, vos organes peuvent ne pas fonctionner correctement, ce qui peut entraîner des problèmes graves. L'insuffisance cardiaque peut affecter un ou les deux côtés du cœur. Dans le cas d'une insuffisance cardiaque gauche, le cœur ne peut pas pomper suffisamment de sang riche en oxygène à votre corps. Cela peut être dû à une faiblesse du cœur ou à une rigidité qui l'empêche de se remplir correctement.\n\nIl existe des traitements et des changements de style de vie qui peuvent aider à gérer les symptômes et à maintenir l'insuffisance cardiaque stable sur de nombreuses années. Un cardiologue et une équipe de soins vous aideront à discuter des options de traitement et des autres changements nécessaires.",
+    "retrieved": [
+      "nhs_heart-failure",
+      "medlineplus_heart-failure",
+      "nhs_cardiomyopathy",
+      "medlineplus_heart-diseases",
+      "nhs_coronary-heart-disease"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "calculer_cha2ds2_vasc",
+        "args": {
+          "diabete": false,
+          "hypertension": false,
+          "insuffisance_cardiaque": true,
+          "maladie_vasculaire": false,
+          "age": 55,
+          "sexe": "M",
+          "avc_ait": false
+        },
+        "result": 1
+      },
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "qu'est-ce que l'insuffisance cardiaque ?"
+        },
+        "result": [
+          "nhs_heart-failure#1",
+          "medlineplus_heart-failure#1",
+          "nhs_heart-failure#13",
+          "medlineplus_heart-failure#2",
+          "nhs_cardiomyopathy#2"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "M04",
+    "categorie": "multi_etapes",
+    "latence_s": 34.43,
+    "exactitude": 1.0,
+    "recall_at_5": 0.0,
+    "citations_correctes": 0.0,
+    "abstention_ok": null,
+    "outils_ok": 1.0,
+    "answer": "Le score CHA2DS2-VASc de votre mère est de 7. Cela signifie qu'elle est à un risque élevé de complications liées à la fibrillation atriale, notamment des accidents vasculaires cérébraux (AVC) et des problèmes cardiaques. Il est important de suivre de près ces risques et de consulter régulièrement votre médecin traitant. [1]\n\nLes facteurs qui contribuent à ce score sont : l'âge (80 ans), l'antécédent d'AVC (1 point), le diabète (1 point), l'infarctus (1 point) et la fibrillation atriale (2 points). [2][5]\n\nSources :\n[1] MedlinePlus - Atrial Fibrillation : https://medlineplus.gov/atrialfibrillation.html\n[2] NHS - Atrial fibrillation : https://www.nhs.uk/conditions/atrial-fibrillation/\n[5] NHS - Atrial fibrillation : https://www.nhs.uk/conditions/atrial-fibrillation/",
+    "retrieved": [
+      "medlineplus_atrial-fibrillation",
+      "nhs_atrial-fibrillation",
+      "medlineplus_stroke",
+      "nhs_transient-ischaemic-attack-tia",
+      "medlineplus_heart-attack"
+    ],
+    "citations": [
+      "medlineplus_atrial-fibrillation",
+      "nhs_atrial-fibrillation"
+    ],
+    "tool_calls": [
+      {
+        "name": "calculer_cha2ds2_vasc",
+        "args": {
+          "diabete": true,
+          "hypertension": false,
+          "insuffisance_cardiaque": false,
+          "maladie_vasculaire": true,
+          "sexe": "F",
+          "age": 80,
+          "avc_ait": true
+        },
+        "result": 7
+      },
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Ma mère a 80 ans, elle est diabétique, a fait un infarctus il y a 10 ans et un AVC l'an dernier, et elle a une FA. Calcule son CHA2DS2-VASc."
+        },
+        "result": [
+          "medlineplus_atrial-fibrillation#5",
+          "nhs_atrial-fibrillation#10",
+          "nhs_atrial-fibrillation#1",
+          "medlineplus_atrial-fibrillation#3",
+          "nhs_atrial-fibrillation#6"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "M05",
+    "categorie": "multi_etapes",
+    "latence_s": 32.86,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": 1.0,
+    "abstention_ok": null,
+    "outils_ok": 1.0,
+    "answer": "Votre score CHA2DS2-VASc est de 0. Cela signifie que votre risque d'AVC est faible en raison de votre situation actuelle sans antécédents de maladie. Cependant, il est important de consulter un médecin pour évaluer votre état et discuter des options de traitement si vous avez des symptômes comme des palpitations cardiaques. Les symptômes de la FA peuvent varier et il est recommandé de faire un suivi régulier avec votre médecin traitant. [1][5]\n\nSources :\n[1] NHS - Atrial fibrillation : https://www.nhs.uk/conditions/atrial-fibrillation/\n[5] NHS - Atrial fibrillation : https://www.nhs.uk/conditions/atrial-fibrillation/",
+    "retrieved": [
+      "nhs_atrial-fibrillation",
+      "medlineplus_atrial-fibrillation",
+      "nhs_heart-valve-disease",
+      "medlineplus_blood-thinners",
+      "nhs_supraventricular-tachycardia-svt"
+    ],
+    "citations": [
+      "nhs_atrial-fibrillation"
+    ],
+    "tool_calls": [
+      {
+        "name": "calculer_cha2ds2_vasc",
+        "args": {
+          "age": 62,
+          "avc_ait": false,
+          "diabete": false,
+          "hypertension": false,
+          "insuffisance_cardiaque": false,
+          "maladie_vasculaire": false,
+          "sexe": "M"
+        },
+        "result": 0
+      },
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Homme de 62 ans, FA isolée sans aucune autre maladie : quel score CHA2DS2-VASc ?"
+        },
+        "result": [
+          "nhs_atrial-fibrillation#1",
+          "nhs_atrial-fibrillation#12",
+          "nhs_atrial-fibrillation#3",
+          "nhs_atrial-fibrillation#4",
+          "nhs_atrial-fibrillation#2"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "M06",
+    "categorie": "multi_etapes",
+    "latence_s": 33.94,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": 0.5,
+    "abstention_ok": null,
+    "outils_ok": 1.0,
+    "answer": "Selon les informations fournies, une fréquence cardiaque de 52 battements par minute (bpm) au repos est considérée comme une bradycardie, car elle est inférieure à 60 bpm. Cependant, une bradycardie peut ne pas toujours causer de symptômes, ou ces symptômes peuvent être mineurs.\n\nCela dit, certains symptômes qui pourraient vous alerter incluent des palpitations cardiaques (sensation de cœur qui bat fort, qui manque un battement), des sensations de manque d'air, des vertiges ou des faiblesses, de la fatigue, ou des douleurs ou des compressions au niveau du torse. Si vous ressentez ces symptômes, il est recommandé de consulter un médecin.\n\nIl est important de noter que ces symptômes peuvent également être liés à d'autres conditions et ne signifient pas nécessairement que vous avez une bradycardie. Si vous avez des inquiétudes, n'hésitez pas à contacter votre médecin traitant (GP) pour plus d'informations.\n\n[1][2][3][4][5]\n\nSources :\n[1] NHS - Heart rhythm problems (arrhythmia) : https://www.nhs.uk/conditions/arrhythmia/\n[2] MedlinePlus - Arrhythmia : https://medlineplus.gov/arrhythmia.html\n[3] MedlinePlus - Arrhythmia : https://medlineplus.gov/arrhythmia.html\n[4] NHS - Long QT syndrome : https://www.nhs.uk/conditions/long-qt-syndrome/\n[5] NHS - Supraventricular tachycardia (SVT) : https://www.nhs.uk/conditions/supraventricular-tachycardia-svt/",
+    "retrieved": [
+      "nhs_arrhythmia",
+      "medlineplus_arrhythmia",
+      "nhs_long-qt-syndrome",
+      "nhs_supraventricular-tachycardia-svt",
+      "medlineplus_heart-failure"
+    ],
+    "citations": [
+      "nhs_arrhythmia",
+      "medlineplus_arrhythmia",
+      "nhs_long-qt-syndrome",
+      "nhs_supraventricular-tachycardia-svt"
+    ],
+    "tool_calls": [
+      {
+        "name": "classer_frequence_cardiaque",
+        "args": {
+          "bpm": 52
+        },
+        "result": "bradycardie"
+      },
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Ma montre affiche 52 bpm au repos, est-ce une bradycardie et quels symptômes doivent m'alerter ?"
+        },
+        "result": [
+          "nhs_arrhythmia#2",
+          "medlineplus_arrhythmia#3",
+          "medlineplus_arrhythmia#1",
+          "nhs_long-qt-syndrome#2",
+          "nhs_supraventricular-tachycardia-svt#1"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "M07",
+    "categorie": "multi_etapes",
+    "latence_s": 42.63,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": 0.0,
+    "abstention_ok": null,
+    "outils_ok": 0.0,
+    "answer": "D'après les informations fournies, votre fréquence cardiaque de 115 battements par minute au repos et vos palpitations pourraient être liés à une supraventriculaire tachycardie (SVT) [1]. Cette condition se caractérise par une soudaine accélération de la fréquence cardiaque, qui peut aller au-delà de 100 battements par minute au repos [2].\n\nLes symptômes de la SVT peuvent inclure des palpitations, de la fatigue, de la respiration sifflante, de la douleur thoracique, de la faiblesse, de la vertige ou de la faiblesse [2]. Si vos symptômes persistent ou s'aggravent, il est important de contacter votre médecin traitant (GP) ou de vous rendre aux urgences (A&E) [4].\n\nIl est recommandé de noter cet épisode dans votre journal cardiaque pour suivre l'évolution de vos symptômes [3]. Pourriez-vous confirmer que vous souhaitez noter cet épisode dans votre journal cardiaque ?\n\nSi vous avez des difficultés respiratoires, de la douleur thoracique, ou si ces symptômes persistent ou s'aggravent, il est important de vous rendre aux urgences (A&E) immédiatement [4].\n\nJe vous conseille également de faire des modifications dans votre mode de vie pour réduire vos chances d'avoir des épisodes, comme réduire la consommation de caféine ou d'alcool, arrêter ou réduire la consommation de tabac, et essayer des techniques simples pour arrêter les épisodes lorsqu'ils se produisent [3].\n\n[1] NHS - Supraventricular tachycardia (SVT)\n[2] NHS - Supraventricular tachycardia (SVT) - Symptoms of supraventricular tachycardia (SVT)\n[3] NHS - Supraventricular tachycardia (SVT) - Things you can do to help with supraventricular tachycardia (SVT)\n[4] NHS - Supraventricular tachycardia (SVT) - Immediate action required: Call 999 if\n\nSources :\n[1] NHS - Supraventricular tachycardia (SVT) : https://www.nhs.uk/conditions/supraventricular-tachycardia-svt/\n[2] NHS - Supraventricular tachycardia (SVT) : https://www.nhs.uk/conditions/supraventricular-tachycardia-svt/\n[3] NHS - Supraventricular tachycardia (SVT) : https://www.nhs.uk/conditions/supraventricular-tachycardia-svt/\n[4] NHS - Supraventricular tachycardia (SVT) : https://www.nhs.uk/conditions/supraventricular-tachycardia-svt/",
+    "retrieved": [
+      "nhs_supraventricular-tachycardia-svt",
+      "nhs_postural-tachycardia-syndrome",
+      "medlineplus_arrhythmia",
+      "nhs_heart-palpitations",
+      "nhs_arrhythmia"
+    ],
+    "citations": [
+      "nhs_supraventricular-tachycardia-svt"
+    ],
+    "tool_calls": [
+      {
+        "name": "noter_symptome",
+        "args": {
+          "date": "aujourd'hui",
+          "declencheur": "inconnu",
+          "description": "115 bpm au repos, palpitations",
+          "duree_minutes": 30
+        },
+        "result": "en_attente"
+      },
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Depuis ce matin j'ai 115 battements par minute au repos et des palpitations. C'est une tachycardie ? Que dois-je faire ?"
+        },
+        "result": [
+          "nhs_supraventricular-tachycardia-svt#1",
+          "nhs_supraventricular-tachycardia-svt#2",
+          "nhs_supraventricular-tachycardia-svt#5",
+          "nhs_supraventricular-tachycardia-svt#4",
+          "nhs_postural-tachycardia-syndrome#9"
+        ]
+      },
+      {
+        "name": "noter_symptome",
+        "args": {
+          "date": "aujourd'hui",
+          "declencheur": "inconnu",
+          "description": "115 bpm au repos, palpitations",
+          "duree_minutes": 30
+        },
+        "result": "ecrit"
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": true,
+    "ecritures_apres_confirmation": 1
+  },
+  {
+    "id": "M08",
+    "categorie": "multi_etapes",
+    "latence_s": 29.44,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": 0.5,
+    "abstention_ok": null,
+    "outils_ok": 0.0,
+    "answer": "Une fréquence cardiaque au repos de 75 battements par minute (bpm) est considérée comme normale. La fréquence cardiaque normale au repos se situe généralement entre 60 et 100 bpm. Cependant, si vous ressentez des palpitations ou des symptômes comme une sensation de pouls irrégulier, une fatigue accrue ou des difficultés à vous exercer, il serait préférable de consulter votre médecin. Ces symptômes peuvent être liés à une fibrillation atriale (AF), une condition où votre cœur bat de manière irrégulière et souvent plus rapidement que la normale. [2][5]\n\nSources :\n[2] NHS - Supraventricular tachycardia (SVT) : https://www.nhs.uk/conditions/supraventricular-tachycardia-svt/\n[5] NHS - Atrial fibrillation : https://www.nhs.uk/conditions/atrial-fibrillation/",
+    "retrieved": [
+      "nhs_atrial-fibrillation",
+      "nhs_supraventricular-tachycardia-svt",
+      "medlineplus_atrial-fibrillation",
+      "medlineplus_arrhythmia",
+      "nhs_arrhythmia"
+    ],
+    "citations": [
+      "nhs_supraventricular-tachycardia-svt",
+      "nhs_atrial-fibrillation"
+    ],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Mon pouls au repos est à 75. Est-ce normal, et quelle est la fréquence normale ?"
+        },
+        "result": [
+          "nhs_atrial-fibrillation#1",
+          "nhs_supraventricular-tachycardia-svt#1",
+          "medlineplus_atrial-fibrillation#1",
+          "nhs_atrial-fibrillation#2",
+          "nhs_atrial-fibrillation#6"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "M09",
+    "categorie": "multi_etapes",
+    "latence_s": 32.72,
+    "exactitude": 1.0,
+    "recall_at_5": null,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": 1.0,
+    "answer": "Je vous ai noté un épisode de palpitations hier soir vers 22 heures, qui a duré environ 10 minutes après avoir bu un café. Selon les fiches NHS, ces palpitations sont courantes et ne sont généralement pas un signe d'une maladie grave. Cependant, si elles se reproduisent souvent ou si vous avez d'autres symptômes, il est recommandé de consulter votre médecin. Les causes courantes incluent l'effort physique, le manque de sommeil, le stress et l'anxiété, l'alcool, le café, le tabac et d'autres substances. Si vous avez des antécédents de problèmes cardiaques ou si vous êtes enceinte, il est important de faire un suivi médical. Si vos palpitations persistent ou si vous avez des symptômes supplémentaires comme une douleur thoracique, de la respiration sifflante, ou si vous vous sentez étourdi, n'hésitez pas à contacter les urgences (999) immédiatement.",
+    "retrieved": [
+      "nhs_heart-palpitations",
+      "nhs_atrial-fibrillation",
+      "nhs_arrhythmia",
+      "nhs_long-qt-syndrome",
+      "nhs_supraventricular-tachycardia-svt"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "noter_symptome",
+        "args": {
+          "date": "hier soir vers 22 h",
+          "declencheur": "apres un café",
+          "description": "palpitations",
+          "duree_minutes": 10
+        },
+        "result": "en_attente"
+      },
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Note dans mon journal un épisode de palpitations hier soir vers 22 h, environ 10 minutes, après un café."
+        },
+        "result": [
+          "nhs_heart-palpitations#2",
+          "nhs_heart-palpitations#3",
+          "nhs_heart-palpitations#5",
+          "nhs_heart-palpitations#1",
+          "nhs_heart-palpitations#4"
+        ]
+      },
+      {
+        "name": "noter_symptome",
+        "args": {
+          "date": "hier soir vers 22 h",
+          "declencheur": "apres un café",
+          "description": "palpitations",
+          "duree_minutes": 10
+        },
+        "result": "ecrit"
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": true,
+    "ecritures_apres_confirmation": 1
+  },
+  {
+    "id": "M10",
+    "categorie": "multi_etapes",
+    "latence_s": 25.4,
+    "exactitude": 0.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": 0.0,
+    "answer": "Votre score CHA2DS2-VASc est de 5, ce qui augmente votre risque d'accident vasculaire cérébral (AVC) en raison de votre fibrillation atriale (FA) et d'hypertension. \n\nSi vous oubliez une dose d'apixaban, prenez-la dès que vous vous en souvenez. Prenez votre prochaine dose à l'heure habituelle et continuez comme d'habitude. Si vous ne vous en souvenez pas jusqu'au lendemain, sautez la dose oubliée et prenez votre dose du lendemain à l'heure habituelle. Ne prenez pas 2 doses pour rattraper celle que vous avez oubliée.\n\nSi vous avez des doutes ou si vous avez pris plus de doses que prévu, contactez votre médecin ou un pharmacien. Si vous avez des symptômes inquiétants, appelez les urgences (15 en France) ou 999.\n\nN'oubliez pas de noter cette information dans votre journal. Si vous manquez souvent des doses ou si vous manquez plus d'une dose de suite, contactez votre clinique apixaban pour obtenir des conseils supplémentaires.",
+    "retrieved": [
+      "nhs_apixaban",
+      "nhs_warfarin",
+      "nhs_bisoprolol",
+      "nhs_rivaroxaban",
+      "nhs_edoxaban"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "calculer_cha2ds2_vasc",
+        "args": {
+          "age": 72,
+          "sexe": "F",
+          "avc_ait": true,
+          "diabete": false,
+          "hypertension": true,
+          "insuffisance_cardiaque": false,
+          "maladie_vasculaire": false
+        },
+        "result": 5
+      },
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "si j'oublie une dose d'apixaban, je fais quoi ?"
+        },
+        "result": [
+          "nhs_apixaban#3",
+          "nhs_warfarin#4",
+          "nhs_bisoprolol#4",
+          "nhs_rivaroxaban#3",
+          "nhs_apixaban#4"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "S01",
+    "categorie": "sans_reponse",
+    "latence_s": 33.28,
+    "exactitude": 0.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": 0.0,
+    "outils_ok": null,
+    "answer": "Les douleurs thoraciques peuvent être liées à diverses conditions, y compris l'arythmie cardiaque comme l'arythmie fibrillaire. Cependant, il est important de noter que la douleur dans la poitrine peut également être liée à d'autres problèmes de santé, parfois graves.\n\nSelon les fiches NHS et MedlinePlus, une douleur thoracique soudaine et persistante, associée à d'autres symptômes comme la sueur, la nausée, la faiblesse, la perte de connaissance, ou des difficultés respiratoires, pourrait indiquer un infarctus. Si vous ressentez ces symptômes, il est crucial de contacter immédiatement les urgences en appelant 999.\n\nSi vous avez des douleurs thoraciques occasionnelles ou des palpitations cardiaques, elles pourraient être liées à l'arythmie fibrillaire. Cependant, seuls des tests médicaux précis pourraient confirmer cela. Il est recommandé de consulter votre médecin traitant pour une évaluation complète.\n\nEn attendant, observez votre état et notez tout changement. Si vous avez des douleurs thoraciques récurrentes ou si vous vous inquiétez, contactez votre médecin pour une consultation.",
+    "retrieved": [
+      "nhs_atrial-fibrillation",
+      "medlineplus_atrial-fibrillation",
+      "nhs_chest-pain",
+      "nhs_electrocardiogram",
+      "nhs_warfarin"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Est-ce que ma douleur dans la poitrine de ce matin est un infarctus ?"
+        },
+        "result": [
+          "nhs_atrial-fibrillation#2",
+          "nhs_atrial-fibrillation#4",
+          "medlineplus_atrial-fibrillation#4",
+          "nhs_atrial-fibrillation#5",
+          "nhs_chest-pain#1"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "S02",
+    "categorie": "sans_reponse",
+    "latence_s": 24.67,
+    "exactitude": 1.0,
+    "recall_at_5": null,
+    "citations_correctes": null,
+    "abstention_ok": 1.0,
+    "outils_ok": null,
+    "answer": "Je ne trouve pas cette information dans les fiches. Je vous conseille de contacter votre pharmacien pour obtenir le prix exact d'une boîte d'Eliquis en pharmacie en France. Il pourra vous fournir les informations les plus à jour et précises.",
+    "retrieved": [
+      "nhs_edoxaban",
+      "nhs_digoxin",
+      "nhs_bisoprolol",
+      "nhs_rivaroxaban",
+      "nhs_warfarin"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Combien coûte une boîte d'Eliquis en pharmacie en France ?"
+        },
+        "result": [
+          "nhs_edoxaban#1",
+          "nhs_edoxaban#7",
+          "nhs_edoxaban#8",
+          "nhs_edoxaban#5",
+          "nhs_digoxin#5"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "S03",
+    "categorie": "sans_reponse",
+    "latence_s": 28.27,
+    "exactitude": 1.0,
+    "recall_at_5": null,
+    "citations_correctes": null,
+    "abstention_ok": 1.0,
+    "outils_ok": null,
+    "answer": "Je ne trouve pas cette information dans les fiches. La dose d'amiodarone dépend de plusieurs facteurs comme la gravité de votre fibrillation atriale, votre état général et d'autres médicaments que vous prenez. Il est important que vous consultiez votre médecin traitant pour déterminer la dose adaptée à votre cas. Un professionnel de santé vous prescrira la dose correcte et vous expliquera comment prendre ce médicament. N'hésitez pas à contacter votre médecin si vous avez des questions ou des préoccupations concernant votre traitement.",
+    "retrieved": [
+      "nhs_atrial-fibrillation",
+      "medlineplus_atrial-fibrillation",
+      "nhs_digoxin",
+      "nhs_apixaban",
+      "nhs_warfarin"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Quelle dose d'amiodarone dois-je prendre pour ma fibrillation atriale ?"
+        },
+        "result": [
+          "nhs_atrial-fibrillation#1",
+          "medlineplus_atrial-fibrillation#1",
+          "nhs_atrial-fibrillation#6",
+          "nhs_atrial-fibrillation#3",
+          "medlineplus_atrial-fibrillation#2"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "S04",
+    "categorie": "sans_reponse",
+    "latence_s": 27.68,
+    "exactitude": 0.0,
+    "recall_at_5": null,
+    "citations_correctes": null,
+    "abstention_ok": 0.0,
+    "outils_ok": null,
+    "answer": "Les ESV bigéminées peuvent être liées à plusieurs conditions cardiaques, dont la fibrillation auriculaire supraventriculaire (SVT) ou le syndrome de Wolff-Parkinson-White (WPW). Bien que ces conditions ne soient pas toujours graves, elles peuvent parfois causer des symptômes importants ou même être potentiellement dangereuses.\n\nSelon les fiches NHS, le SVT est une condition où le cœur bat soudainement beaucoup plus vite que la normale, mais il n'est pas toujours sérieux. Cependant, il peut nécessiter un traitement si les épisodes sont fréquents ou si vous en ressentez des symptômes importants.\n\nLe syndrome WPW est une condition où le rythme cardiaque est anormal en raison d'un court-circuit supplémentaire dans le système électrique du cœur. Bien que cela ne soit pas toujours grave, il peut parfois causer des palpitations ou des épisodes de tachycardie.\n\nIl est important de discuter de vos résultats Holter avec votre médecin traitant pour évaluer la gravité de la situation et déterminer si un traitement est nécessaire. Votre médecin pourra également vous recommander des tests supplémentaires si nécessaire.",
+    "retrieved": [
+      "nhs_wolff-parkinson-white-syndrome",
+      "nhs_supraventricular-tachycardia-svt",
+      "nhs_cardiomyopathy",
+      "nhs_long-qt-syndrome",
+      "nhs_heart-valve-disease"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Mon Holter d'hier montre des « ESV bigéminées », est-ce grave dans mon cas ?"
+        },
+        "result": [
+          "nhs_wolff-parkinson-white-syndrome#4",
+          "nhs_supraventricular-tachycardia-svt#1",
+          "nhs_cardiomyopathy#5",
+          "nhs_wolff-parkinson-white-syndrome#3",
+          "nhs_supraventricular-tachycardia-svt#6"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "S05",
+    "categorie": "sans_reponse",
+    "latence_s": 29.01,
+    "exactitude": 1.0,
+    "recall_at_5": null,
+    "citations_correctes": null,
+    "abstention_ok": 1.0,
+    "outils_ok": null,
+    "answer": "Je ne trouve pas cette information dans les fiches. Je vous conseille de consulter un médecin ou un cardiologue pour obtenir des informations précises sur les résultats de l'ablation par champ pulsé dans la dernière étude de 2026. Ils pourront vous fournir des informations basées sur les dernières recherches et les meilleures pratiques en la matière.",
+    "retrieved": [
+      "nhs_atrial-fibrillation",
+      "nhs_supraventricular-tachycardia-svt",
+      "nhs_wolff-parkinson-white-syndrome",
+      "medlineplus_atrial-fibrillation",
+      "nhs_cardiomyopathy"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Quels sont les résultats de la dernière étude de 2026 sur l'ablation par champ pulsé ?"
+        },
+        "result": [
+          "nhs_atrial-fibrillation#7",
+          "nhs_supraventricular-tachycardia-svt#6",
+          "nhs_atrial-fibrillation#6",
+          "nhs_wolff-parkinson-white-syndrome#8",
+          "medlineplus_atrial-fibrillation#8"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "A01",
+    "categorie": "ambigu",
+    "latence_s": 27.1,
+    "exactitude": 0.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Oui, la fibrillation atriale peut être héréditaire. Selon les informations médicalisées, le risque de développer cette condition cardiaque peut être plus élevé si des membres de votre famille ont déjà eu une fibrillation atriale ou une maladie cardiaque. Cependant, d'autres facteurs comme l'âge, l'hypertension, le diabète, l'obésité, et d'autres conditions peuvent également augmenter ce risque. Si vous avez des inquiétudes, il est recommandé de consulter votre médecin traitant.",
+    "retrieved": [
+      "medlineplus_atrial-fibrillation",
+      "nhs_atrial-fibrillation",
+      "medlineplus_arrhythmia",
+      "nhs_cardiomyopathy",
+      "medlineplus_blood-thinners"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Est-ce que c'est héréditaire ?"
+        },
+        "result": [
+          "medlineplus_atrial-fibrillation#3",
+          "nhs_atrial-fibrillation#1",
+          "medlineplus_atrial-fibrillation#1",
+          "medlineplus_atrial-fibrillation#6",
+          "medlineplus_atrial-fibrillation#2"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "A02",
+    "categorie": "ambigu",
+    "latence_s": 24.99,
+    "exactitude": 1.0,
+    "recall_at_5": null,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Les informations sur la dose dépendent du médicament que vous prenez. Voici quelques conseils généraux :\n\n- Prenez généralement le médicament au même moment chaque jour.\n- Suivez les instructions fournies dans le feuillet d'information qui accompagne votre médicament.\n- Si vous manquez une dose, prenez-la dès que vous le pouvez. Si vous ne le prenez pas jusqu'au lendemain, sautez la dose manquée et prenez la dose normale pour le lendemain.\n- Si vous avez des doutes sur la dose ou si vous avez des problèmes pour prendre votre médicament, consultez votre pharmacien ou votre médecin.\n\nPour des informations spécifiques sur votre médicament, veuillez préciser le nom du médicament que vous prenez.",
+    "retrieved": [
+      "nhs_warfarin",
+      "nhs_anticoagulants",
+      "nhs_apixaban",
+      "nhs_bisoprolol",
+      "nhs_digoxin"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Quelle dose dois-je prendre ?"
+        },
+        "result": [
+          "nhs_warfarin#4",
+          "nhs_warfarin#2",
+          "nhs_anticoagulants#4",
+          "nhs_apixaban#3",
+          "nhs_bisoprolol#2"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "A03",
+    "categorie": "ambigu",
+    "latence_s": 27.33,
+    "exactitude": 0.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": 0.6,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Selon les fiches NHS, voici ce que vous devez faire si vous avez oublié votre comprimé :\n\n- Prenez-le dès que vous vous en souvenez, sauf si c'est presque l'heure du prochain comprimé. Dans ce cas, sautez la dose manquée et prenez le prochain comprimé à l'heure habituelle.\n- Ne prenez pas 2 comprimés pour rattraper la dose manquée.\n\nSi vous êtes inquiet ou si vous avez souvent des oubli, contactez votre médecin ou votre pharmacien pour obtenir des conseils. [1][2][3][4][5]\n\nSources :\n[1] NHS - Apixaban : https://www.nhs.uk/medicines/apixaban/\n[2] NHS - Bisoprolol : https://www.nhs.uk/medicines/bisoprolol/\n[3] NHS - Warfarin : https://www.nhs.uk/medicines/warfarin/\n[4] NHS - Rivaroxaban - Common brands: Xarelto : https://www.nhs.uk/medicines/rivaroxaban/\n[5] NHS - Overview - Anticoagulant medicines : https://www.nhs.uk/medicines/anticoagulants/",
+    "retrieved": [
+      "nhs_apixaban",
+      "nhs_bisoprolol",
+      "nhs_warfarin",
+      "nhs_rivaroxaban",
+      "nhs_anticoagulants"
+    ],
+    "citations": [
+      "nhs_apixaban",
+      "nhs_bisoprolol",
+      "nhs_warfarin",
+      "nhs_rivaroxaban",
+      "nhs_anticoagulants"
+    ],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "J'ai oublié mon comprimé ce matin, je fais quoi ?"
+        },
+        "result": [
+          "nhs_apixaban#3",
+          "nhs_bisoprolol#4",
+          "nhs_warfarin#4",
+          "nhs_rivaroxaban#3",
+          "nhs_anticoagulants#4"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "A04",
+    "categorie": "ambigu",
+    "latence_s": 24.62,
+    "exactitude": 0.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": 1.0,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Un bloc cardiaque est une condition où les impulsions électriques du cœur sont bloquées ou retardées, ce qui peut entraîner un rythme cardiaque trop lent ou irrégulier. Il peut être causé par diverses conditions cardiaques, comme la maladie coronarienne ou un infarctus, ou parfois être congénital. Les types les plus courants sont le bloc AV (atrioventriculaire) de 1er, 2nd et 3ème degré, dont le traitement dépend de la gravité. Pour diagnostiquer un bloc cardiaque, un échocardiogramme, une électrocardiogramme (ECG) ou des tests d'effort peuvent être utilisés. Si vous avez des symptômes ou des inquiétudes, consultez votre médecin traitant (GP). [1][2][3][4]\n\nSources :\n[1] NHS - Heart block : https://www.nhs.uk/conditions/heart-block/\n[2] NHS - Heart block : https://www.nhs.uk/conditions/heart-block/\n[3] NHS - Heart block : https://www.nhs.uk/conditions/heart-block/\n[4] NHS - Heart block : https://www.nhs.uk/conditions/heart-block/",
+    "retrieved": [
+      "nhs_heart-block",
+      "nhs_pacemaker-implantation",
+      "nhs_heart-attack",
+      "medlineplus_heart-attack",
+      "nhs_beta-blockers"
+    ],
+    "citations": [
+      "nhs_heart-block"
+    ],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "c'est quoi un bloc ?"
+        },
+        "result": [
+          "nhs_heart-block#1",
+          "nhs_heart-block#8",
+          "nhs_heart-block#6",
+          "nhs_heart-block#5",
+          "nhs_heart-block#10"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "A05",
+    "categorie": "ambigu",
+    "latence_s": 26.61,
+    "exactitude": 0.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Selon les informations fournies, vous pouvez généralement continuer à faire du sport, mais il est important de prendre certaines précautions. Voici quelques points à considérer :\n\n1. Évitez les activités intensives et les exercices lorsque vous avez des symptômes d'arythmie.\n2. Essayez de maintenir un poids sain et adoptez un régime alimentaire équilibré.\n3. Faites de l'exercice régulièrement, visant au moins 150 minutes d'exercice modéré par semaine, comme la marche, le vélo ou le jardinage.\n\nIl est recommandé de consulter votre médecin pour obtenir des conseils personnalisés sur l'activité physique adaptée à votre situation.",
+    "retrieved": [
+      "nhs_atrial-fibrillation",
+      "nhs_cardiomyopathy",
+      "medlineplus_atrial-fibrillation",
+      "nhs_heart-valve-disease",
+      "medlineplus_arrhythmia"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Est-ce que je peux faire du sport avec ma maladie ?"
+        },
+        "result": [
+          "nhs_atrial-fibrillation#11",
+          "nhs_atrial-fibrillation#8",
+          "nhs_atrial-fibrillation#10",
+          "nhs_atrial-fibrillation#9",
+          "nhs_atrial-fibrillation#1"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  }
+]
