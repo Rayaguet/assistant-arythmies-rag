@@ -29,6 +29,7 @@ Chaque correction faite après avoir vu des résultats est notée ici (et, pour 
 | 10/12 | 0 | Paraphrases correctes refusées par la notation (D17) | Synonymes ajoutés à 2 éléments clés, marqueur d'abstention ajouté |
 | 13/12 | 1 | 25 réponses sur 40 s'abstiennent alors que le Recall@5 documentaire vaut 0,95 | Prompt réécrit : l'abstention est réservée au cas où aucun passage ne parle du sujet |
 | 13/12 | 2 | L'agent n'appelle jamais `rechercher_fiches` (0/40) ; un appel CHA₂DS₂-VASc sans `sexe` ; une réponse vide | Recherche lancée systématiquement au premier tour ; message d'erreur explicite si un argument manque ; relance si la réponse est vide |
+| 13/12 | 2 | v2 : avec la recherche imposée au premier tour, l'agent n'appelle presque plus les autres outils (outils OK 0,0 en 3b, 0,2 en 7b) | v3 : le modèle choisit d'abord ses outils ; la recherche n'est lancée pour lui que s'il veut répondre sans avoir consulté les fiches |
 
 ## Structure
 

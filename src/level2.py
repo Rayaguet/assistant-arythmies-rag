@@ -17,16 +17,17 @@ MAX_STEPS = 6
 TOP_K = 5
 
 SYSTEM = """Tu es un assistant d'information en français sur les troubles du rythme cardiaque.
-Au début de chaque question, l'application lance rechercher_fiches et te donne des passages numérotés
-(en anglais, NHS et MedlinePlus). Ils contiennent en général la réponse : utilise-les.
+Tu disposes d'outils. Commence par appeler ceux dont la question a besoin (plusieurs si nécessaire).
+Les passages renvoyés par rechercher_fiches (en anglais, NHS et MedlinePlus) contiennent en général
+la réponse : utilise-les. Si tu ne cherches pas toi-même, l'application lancera la recherche pour toi.
 
-Outils à appeler toi-même :
+Outils :
 - calculer_cha2ds2_vasc : OBLIGATOIRE dès qu'on demande le score CHA2DS2-VASc ; ne le calcule jamais de tête.
   Mets true uniquement pour les facteurs écrits dans la question, false pour tous les autres.
   sexe : F pour une femme (« une femme », « ma mère »), M pour un homme.
 - classer_frequence_cardiaque : OBLIGATOIRE dès qu'une fréquence au repos en bpm est donnée.
 - noter_symptome : quand l'utilisateur demande d'enregistrer un épisode dans son journal.
-- rechercher_fiches : pour chercher un autre sujet que celui déjà trouvé.
+- rechercher_fiches : pour toute information médicale (symptômes, examens, traitements, médicaments).
 
 Comment répondre :
 - En français, 3 à 8 phrases simples, avec les informations précises des passages et le résultat des outils.
@@ -87,10 +88,18 @@ class Agent:
             return "en_attente", "En attente de confirmation de l'utilisateur : rien n'a été écrit."
         raise ValueError(f"outil inconnu : {name}")
 
-    def _loop(self) -> str:
+    def _searched(self) -> bool:
+        return any(c["name"] == "rechercher_fiches" for c in self.tool_calls)
+
+    def _loop(self, question: str | None = None) -> str:
         for _ in range(MAX_STEPS):
             msg = chat(self.messages, model=self.model, tools=tools.SCHEMAS)
             calls = msg.get("tool_calls") or []
+            if not calls and question is not None and not self._searched():
+                # le modèle veut répondre sans avoir consulté les fiches : on écarte ce brouillon,
+                # on lance la recherche pour lui, puis il répond à partir des passages
+                self._search_first(question)
+                continue
             self.messages.append({"role": "assistant", "content": msg.get("content", ""),
                                   **({"tool_calls": calls} if calls else {})})
             if not calls:
@@ -131,8 +140,9 @@ class Agent:
 
     # ---- API ----
     def _search_first(self, question: str) -> None:
-        """Recherche systématique : le petit modèle appelait rarement rechercher_fiches de lui-même
-        (0 appel sur 40 au premier essai), on l'appelle donc pour lui, comme un premier tour d'outil."""
+        """Recherche de secours : si le modèle s'apprête à répondre sans avoir appelé rechercher_fiches
+        (0 appel sur 40 au premier essai avec qwen2.5:3b), on l'appelle pour lui, comme un tour d'outil.
+        v2 la lançait avant tout le reste, mais le modèle n'appelait alors plus les autres outils."""
         args = {"question": question}
         result, text = self._run_tool("rechercher_fiches", args)
         self.tool_calls.append({"name": "rechercher_fiches", "args": args, "result": result})
@@ -142,8 +152,7 @@ class Agent:
 
     def ask(self, question: str) -> dict:
         self.messages.append({"role": "user", "content": question})
-        self._search_first(question)
-        return self._output(self._loop())
+        return self._output(self._loop(question))
 
     def confirmer(self, oui: bool) -> dict:
         """Réponse de l'utilisateur à la demande de confirmation."""
