@@ -232,11 +232,14 @@ def rescore() -> None:
     print(f"{len(rows)} lignes réécrites dans {RESULTS.name}")
 
 
-def compare(a: int, b: int) -> None:
+def compare(a: int, b: int, model: str = "") -> None:
     """Compare deux niveaux cas par cas (dernière date disponible pour chacun) :
     cas améliorés / dégradés, Recall@5, exactitude et latence moyennes."""
     def load(level):
         files = sorted(RUNS_DIR.glob(f"level{level}_*_run*_*.json"))
+        if model:  # ex. qwen2.5:7b@v3 -> fichiers level{N}_qwen2.5-7b-v3_run*
+            tag = model.replace(":", "-").replace("@", "-")
+            files = [f for f in files if f.stem.startswith(f"level{level}_{tag}_run")]
         if not files:
             raise SystemExit(f"aucun run pour le niveau {level}")
         # dernier essai : même modèle/étiquette et même date que le fichier le plus récent
@@ -279,11 +282,12 @@ if __name__ == "__main__":
     p.add_argument("--tag", default="", help="étiquette de version, ex. v2")
     p.add_argument("--rescore", action="store_true")
     p.add_argument("--compare", type=int, nargs=2, metavar=("A", "B"))
+    p.add_argument("--model", default="", help="pour --compare : modèle et étiquette, ex. qwen2.5:7b@v2")
     args = p.parse_args()
     if args.check:
         check()
     elif args.compare:
-        compare(*args.compare)
+        compare(*args.compare, model=args.model)
     elif args.rescore:
         rescore()
     elif args.level is not None:
