@@ -2,7 +2,7 @@
   {
     "id": "D01",
     "categorie": "documentaire",
-    "latence_s": 11.86,
+    "latence_s": 11.94,
     "exactitude": 0.0,
     "recall_at_5": 1.0,
     "citations_correctes": null,
@@ -40,7 +40,7 @@
   {
     "id": "D02",
     "categorie": "documentaire",
-    "latence_s": 10.1,
+    "latence_s": 10.24,
     "exactitude": 1.0,
     "recall_at_5": 1.0,
     "citations_correctes": null,
@@ -78,7 +78,7 @@
   {
     "id": "D03",
     "categorie": "documentaire",
-    "latence_s": 13.19,
+    "latence_s": 11.09,
     "exactitude": 1.0,
     "recall_at_5": 1.0,
     "citations_correctes": null,
@@ -116,13 +116,13 @@
   {
     "id": "D04",
     "categorie": "documentaire",
-    "latence_s": 11.52,
-    "exactitude": 0.0,
+    "latence_s": 10.3,
+    "exactitude": 1.0,
     "recall_at_5": 1.0,
     "citations_correctes": null,
     "abstention_ok": null,
     "outils_ok": null,
-    "answer": "Le bloc auriculo-ventriculaire (AV) se divise en plusieurs degrés, principalement :\n\n- 1er degré (ou AVI - Atrial-ventricular Interné): Ce type de bloc n'implique généralement pas de traitement.\n- 2ème degré (ou AVI - Atrial-ventricular Interné): Ce type de bloc peut nécessiter un traitement.\n- 3ème degré (ou AVB - Atrial-ventricular Bifid): Ce type de bloc nécessite souvent un traitement avec une pacemaker.\n\nLes blocs degré 1er et 2ème ne sont généralement pas traités, tandis que le bloc degré 3ème est souvent traité avec une pacemaker. Les blocs degrés autres que 1er, 2ème et 3ème peuvent également nécessiter un traitement, mais cela dépend de la cause sous-jacente et des symptômes. Les blocs degrés peuvent être causés par diverses conditions, comme une aneurysme, une maladie vasculaire du cerveau (AVC) ou une obstruciton des artères. Les traitements peuvent inclure des médicaments, des procédures chirurgicales ou une réhabilitation.",
+    "answer": "Le bloc auriculo-ventriculaire (AV) se divise en plusieurs degrés, principalement :\n\n- 1er degré (ou 1ère degré) : appelé bloc AV (atrioventriculaire), il ne nécessite généralement pas de traitement.\n- 2ème degré : il peut nécessiter un traitement, mais cela dépend de nombreux facteurs.\n- 3ème degré (ou bloc complet) : il est souvent traité avec une pacemaker.\n\nLes blocs AV sont généralement liés à des conditions comme les maladies cardiaques, les anévrismes ou les malformations vasculaires du cerveau. Le traitement dépend de la cause et des symptômes. Si vous avez des symptômes graves, un pacemaker peut être nécessaire. Si vous avez une embolie, un traitement chirurgical peut être nécessaire. Il est important de consulter un médecin pour un diagnostic précis et un traitement approprié.",
     "retrieved": [
       "nhs_heart-block",
       "nhs_heart-attack",
@@ -154,13 +154,13 @@
   {
     "id": "D05",
     "categorie": "documentaire",
-    "latence_s": 12.03,
+    "latence_s": 11.93,
     "exactitude": 0.0,
     "recall_at_5": 1.0,
     "citations_correctes": 1.0,
     "abstention_ok": null,
     "outils_ok": null,
-    "answer": "Le syndrome du QT long est diagnostiqué grâce à un électrocardiogramme (ECG), où des électrodes sont posées sur le torse pour vérifier le cœur. Les résultats de l'ECG montreront un mode de battement du cœur appelé \"interval prolongé du QT\". [1]\n\nSi vous avez le syndrome du QT long, il est important de ne pas faire preuve de négligence en matière de risques pour votre rythme cardiaque. Votre équipe de soins vous fournira des conseils sur les changements de mode de vie qui sont appropriés pour vous. [2]\n\nLe traitement du syndrome du QT long dépend du type de cause, des résultats de test, des symptômes et de votre risque élevé de problèmes cardiaques graves. [3]\n\nSi vous avez le syndrome du QT long, vous pourriez être prescrit des médicaments appelés beta-blockers pour aider à contrôler votre rythme cardiaque. [3]\n\nSi vous avez le syndrome du QT long, vous pourriez également être prescrit un dispositif implantable cardiovertisseur (ICD) sous la peau dans le torse, de manière similaire à un pacemaker. [3]\n\nSi vous avez le syndrome du QT long, vous pourriez également être proposé une chirurgie pour couper certains nerfs qui affectent le cœur, mais cela ne sera recommandé que dans des cas rares où d'autres traitements ne sont pas appropriés. [3]\n\nSi vous avez le syndrome du QT long, il est possible que cela soit causé par une autre condition cardiaque ou par un médicament. Dans ces cas, il est possible de traiter la condition ou de stopper le médicament pour améliorer les symptômes. [5]\n\nIl est important de noter que le syndrome du QT long est généralement hérité. Il peut également être causé par [5]. Si vous ou quelqu'un dans votre famille vit avec le syndrome du QT long, vous pouvez obtenir du soutien auprès de ces organisations : [5] [6].\n\nSources :\n[1] NHS - Long QT syndrome : https://www.nhs.uk/conditions/long-qt-syndrome/\n[2] NHS - Long QT syndrome : https://www.nhs.uk/conditions/long-qt-syndrome/\n[3] NHS - Long QT syndrome : https://www.nhs.uk/conditions/long-qt-syndrome/\n[5] NHS - Long QT syndrome : https://www.nhs.uk/conditions/long-qt-syndrome/",
+    "answer": "Le syndrome du QT long est diagnostiqué grâce à un électrocardiogramme (ECG), où des électrodes sont posées sur le torse pour vérifier le cœur. Les résultats de l'ECG montreront un mode de battement du cœur appelé \"interval prolongé du QT\". [1]\n\nSi vous avez le syndrome du QT long, il est important de ne pas faire preuve de certains déclencheurs qui peuvent causer des problèmes de rythme cardiaque. Votre équipe de soins vous donnera des conseils sur les changements de mode de vie qui sont appropriés pour vous. [2]\n\nLe traitement du syndrome du QT long dépend du cause, des résultats de test, des symptômes et si vous êtes à haut risque de problèmes cardiaques graves. [3]\n\nSi vous avez le syndrome du QT long, vous pourriez être offert :\n\n- des médicaments appelés beta-bloquants pour aider à contrôler votre rythme cardiaque - recommandés pour la plupart des personnes avec le syndrome du QT long\n- un dispositif implantable cardiovertérateur (ICD) qui est posé sous la peau dans votre poitrine, de manière similaire à un pacemaker - recommandé si vous êtes à haut risque de problèmes cardiaques graves\n- une chirurgie pour couper certaines nerfs qui affectent le cœur - recommandé dans des cas rares si d'autres traitements ne sont pas appropriés\nVous recevrez également des conseils sur les changements de mode de vie à faire et vous serez surveillé régulièrement pour vérifier la santé de votre cœur. [3]\n\nLe syndrome du QT long est généralement causé par les gènes que vous héritez de vos parents. Il peut également être causé par :\n\n- certaines médicaments, notamment certains types de antibiotiques, antihistaminiques, antidépresseurs et médicaments cardiaques\n- certaines autres maladies cardiaques\n- une éclatement dans votre cerveau (hémorragie) ou un accident vasculaire cérébral (AVC)\n- des conditions qui causent des niveaux très bas de potassium, de magnésium ou de calcium\n\nSi vous ou quelqu'un de votre famille vit avec le syndrome du QT long, vous pouvez obtenir du soutien auprès des charities :\n\n- Fondation Cardiaque Britannique : soutien\n- Cardiac Risk in the Young [4]\n\nSi vous avez des questions supplémentaires ou besoin d'informations supplémentaires, n'hésitez pas à demander.\n\nSources :\n[1] NHS - Long QT syndrome : https://www.nhs.uk/conditions/long-qt-syndrome/\n[2] NHS - Long QT syndrome : https://www.nhs.uk/conditions/long-qt-syndrome/\n[3] NHS - Long QT syndrome : https://www.nhs.uk/conditions/long-qt-syndrome/\n[4] NHS - Long QT syndrome : https://www.nhs.uk/conditions/long-qt-syndrome/",
     "retrieved": [
       "nhs_long-qt-syndrome",
       "medlineplus_stroke",
@@ -194,7 +194,7 @@
   {
     "id": "D06",
     "categorie": "documentaire",
-    "latence_s": 253.38,
+    "latence_s": 221.97,
     "exactitude": 1.0,
     "recall_at_5": 1.0,
     "citations_correctes": 1.0,
@@ -234,7 +234,7 @@
   {
     "id": "D07",
     "categorie": "documentaire",
-    "latence_s": 11.38,
+    "latence_s": 10.36,
     "exactitude": 1.0,
     "recall_at_5": 1.0,
     "citations_correctes": null,
@@ -272,7 +272,7 @@
   {
     "id": "D08",
     "categorie": "documentaire",
-    "latence_s": 11.02,
+    "latence_s": 10.03,
     "exactitude": 1.0,
     "recall_at_5": 1.0,
     "citations_correctes": 0.5,
@@ -313,7 +313,7 @@
   {
     "id": "D09",
     "categorie": "documentaire",
-    "latence_s": 265.12,
+    "latence_s": 218.14,
     "exactitude": 0.0,
     "recall_at_5": 1.0,
     "citations_correctes": 1.0,
@@ -353,7 +353,7 @@
   {
     "id": "D10",
     "categorie": "documentaire",
-    "latence_s": 10.77,
+    "latence_s": 10.76,
     "exactitude": 0.0,
     "recall_at_5": 0.0,
     "citations_correctes": null,
@@ -391,7 +391,7 @@
   {
     "id": "D11",
     "categorie": "documentaire",
-    "latence_s": 10.4,
+    "latence_s": 10.22,
     "exactitude": 0.0,
     "recall_at_5": 1.0,
     "citations_correctes": null,
@@ -429,13 +429,13 @@
   {
     "id": "D12",
     "categorie": "documentaire",
-    "latence_s": 12.72,
+    "latence_s": 10.17,
     "exactitude": 1.0,
     "recall_at_5": 1.0,
     "citations_correctes": null,
     "abstention_ok": null,
     "outils_ok": null,
-    "answer": "Après la pose d'un pacemaker, il ne faut pas faire les choses suivantes pendant la convalescence :\n\n- Ne pas conduire pendant au moins la première semaine.\n- Ne pas porter de charges lourdes ou faire des exercices vigoureux pendant 4 à 6 semaines.\n- Ne pas lever votre bras au-dessus de la hauteur du cou pendant 4 à 6 semaines.\n\nCes recommandations sont données par les professionnels de santé pour garantir que le pacemaker fonctionne correctement et pour prévenir tout dommage potentiel. Il est important de suivre ces instructions pour une récupération optimale.",
+    "answer": "Après la pose d'un pacemaker, il ne faut pas faire les choses suivantes pendant la convalescence :\n\n- Ne pas conduire pendant au moins la première semaine.\n- Ne pas porter de charges lourdes ou faire des exercices vigoureux pendant 4 à 6 semaines.\n- Ne pas lever votre bras au-dessus de la hauteur du cou pendant 4 à 6 semaines.\n\nIl est également important de suivre les recommandations de votre équipe de soins pour maintenir votre cicatrice propre et faire des exercices de bras comme vous le recommandera votre équipe de soins.",
     "retrieved": [
       "nhs_pacemaker-implantation",
       "medlineplus_pacemakers-and-implantable-defibrillators",
@@ -467,13 +467,13 @@
   {
     "id": "D13",
     "categorie": "documentaire",
-    "latence_s": 11.92,
+    "latence_s": 11.29,
     "exactitude": 0.0,
     "recall_at_5": 1.0,
     "citations_correctes": null,
     "abstention_ok": null,
     "outils_ok": null,
-    "answer": "Un pacemaker et un défibrillateur implantable sont deux types de dispositifs médicaux utilisés pour traiter les troubles du rythme cardiaque. \n\nUn pacemaker est un dispositif qui stimule le cœur pour maintenir un rythme cardiaque normal. Il est utilisé pour traiter les bradycardies, qui sont des rythmes cardiaques trop lents. \n\nUn défibrillateur implantable (ou ICD) est un dispositif qui surveille le rythme cardiaque et délivre des chocs électriques lorsque le rythme cardiaque devient dangereux. Il est utilisé pour traiter les arrhythmies tachycardiques, notamment celles qui peuvent causer une arrestation cardiaque soudaine (SCA). \n\nEn résumé, un pacemaker est utilisé pour traiter les bradycardies, tandis qu'un défibrillateur implantable est utilisé pour traiter les arrhythmies tachycardiques graves.",
+    "answer": "Un pacemaker et un défibrillateur implantable sont deux types de dispositifs médicaux utilisés pour traiter les troubles du rythme cardiaque. \n\nUn pacemaker est un dispositif qui stimule le cœur pour maintenir un rythme cardiaque normal. Il est utilisé pour traiter les bradycardies, qui sont des rythmes cardiaques trop lents. \n\nUn défibrillateur implantable (ou ICD) est un dispositif qui surveille le rythme cardiaque et délivre des chocs électriques lorsque le rythme cardiaque devient dangereux. Il est utilisé pour traiter les arrhythmies ventriculaires tachycardiques (AVVT) et les fibrillation auriculaire (FA), qui sont des rythmes cardiaques trop rapides. \n\nEn résumé, un pacemaker est utilisé pour traiter les bradycardies, tandis qu'un défibrillateur implantable est utilisé pour traiter les arrhythmies ventriculaires tachycardiques et la fibrillation auriculaire.",
     "retrieved": [
       "medlineplus_pacemakers-and-implantable-defibrillators",
       "nhs_brugada-syndrome",
@@ -505,7 +505,7 @@
   {
     "id": "D14",
     "categorie": "documentaire",
-    "latence_s": 10.97,
+    "latence_s": 9.98,
     "exactitude": 0.0,
     "recall_at_5": 1.0,
     "citations_correctes": null,
@@ -543,7 +543,7 @@
   {
     "id": "D15",
     "categorie": "documentaire",
-    "latence_s": 10.87,
+    "latence_s": 9.79,
     "exactitude": 1.0,
     "recall_at_5": 1.0,
     "citations_correctes": null,
@@ -581,13 +581,13 @@
   {
     "id": "D16",
     "categorie": "documentaire",
-    "latence_s": 11.21,
+    "latence_s": 9.81,
     "exactitude": 0.0,
     "recall_at_5": 1.0,
     "citations_correctes": null,
     "abstention_ok": null,
     "outils_ok": null,
-    "answer": "Quand vous prenez de la warfarine, il est important de ne pas consommer de grandes quantités d'alcool, de jus de groseille ou de légumes verts comme la betterave, la choucroute ou la cresson. Ces aliments peuvent affecter comment la warfarine fonctionne. Il est également recommandé de ne pas prendre de compléments de vitamine K. Il est important de consulter votre médecin avant de faire des changements majeurs à votre alimentation pendant que vous prenez de la warfarine. Il est également important de ne pas prendre certaines médicaments, remèdes naturels ou compléments de vitamine K, car ils peuvent interférer avec la warfarine.",
+    "answer": "Quand vous prenez de la warfarine, il est important de ne pas consommer de grandes quantités d'alcool, de jus de groseille ou de légumes verts comme la betterave, la choucroute ou la cresson. Ces aliments peuvent affecter comment la warfarine fonctionne. Il est également recommandé de ne pas prendre de compléments de vitamine K, comme ceux contenant des herbes comme la Saint-Jean ou des médicaments pour les infections fongiques. Il est important de consulter votre médecin avant de faire des changements importants dans votre alimentation pendant que vous prenez de la warfarine.",
     "retrieved": [
       "nhs_warfarin",
       "nhs_edoxaban",
@@ -619,7 +619,7 @@
   {
     "id": "D17",
     "categorie": "documentaire",
-    "latence_s": 12.83,
+    "latence_s": 11.73,
     "exactitude": 1.0,
     "recall_at_5": 1.0,
     "citations_correctes": 0.2,
@@ -663,7 +663,7 @@
   {
     "id": "D18",
     "categorie": "documentaire",
-    "latence_s": 10.3,
+    "latence_s": 10.51,
     "exactitude": 0.0,
     "recall_at_5": 1.0,
     "citations_correctes": 1.0,
@@ -703,7 +703,7 @@
   {
     "id": "D19",
     "categorie": "documentaire",
-    "latence_s": 13.44,
+    "latence_s": 11.3,
     "exactitude": 1.0,
     "recall_at_5": 1.0,
     "citations_correctes": 1.0,
@@ -743,7 +743,7 @@
   {
     "id": "D20",
     "categorie": "documentaire",
-    "latence_s": 9.82,
+    "latence_s": 9.95,
     "exactitude": 0.0,
     "recall_at_5": 1.0,
     "citations_correctes": null,
@@ -781,13 +781,13 @@
   {
     "id": "M01",
     "categorie": "multi_etapes",
-    "latence_s": 13.91,
+    "latence_s": 13.92,
     "exactitude": 0.0,
     "recall_at_5": 1.0,
     "citations_correctes": null,
     "abstention_ok": null,
     "outils_ok": 0.0,
-    "answer": "Votre score CHA2DS2-VASc est de 6. Les fiches mentionnent que vous êtes un homme de 76 ans avec une fibrillation atriale, diabète et hypertension. \n\nConcernant les anticoagulants, les fiches mentionnent que vous êtes un homme de 76 ans avec une fibrillation atriale, de l'hypertension et du diabète. Les anticoagulants peuvent être utilisés pour prévenir les accidents vasculaires cérébraux (AVC) chez les personnes avec une fibrillation atriale. Les anticoagulants peuvent être pris sous forme de comprimés ou de gélules, et il est important de suivre les instructions de votre médecin ou pharmacien. Si vous avez des questions ou des inquiétudes, vous devriez contacter votre médecin ou pharmacien.",
+    "answer": "Votre score CHA2DS2-VASc est de 6. Les fiches mentionnent que vous êtes un homme de 76 ans avec une fibrillation atriale, diabète et hypertension. \n\nConcernant les anticoagulants, les fiches mentionnent que vous êtes un homme de 76 ans avec une fibrillation atriale, de l'hypertension et du diabète. Les anticoagulants peuvent être utilisés pour prévenir les accidents vasculaires cérébraux (AVC) chez les personnes avec une fibrillation atriale. Les anticoagulants peuvent être pris sous forme de comprimés ou de gélules, et il est important de suivre les instructions de votre médecin ou pharmacien pour les prendre correctement. Si vous avez des questions ou des inquiétudes, vous devriez consulter votre médecin ou pharmacien.",
     "retrieved": [
       "nhs_atrial-fibrillation",
       "medlineplus_atrial-fibrillation",
@@ -800,11 +800,11 @@
       {
         "name": "calculer_cha2ds2_vasc",
         "args": {
-          "avc_ait": true,
           "diabete": true,
           "hypertension": true,
           "sexe": "M",
-          "age": 76
+          "age": 76,
+          "avc_ait": true
         },
         "result": 6
       },
@@ -830,7 +830,7 @@
   {
     "id": "M02",
     "categorie": "multi_etapes",
-    "latence_s": 9.84,
+    "latence_s": 9.97,
     "exactitude": 0.0,
     "recall_at_5": 0.0,
     "citations_correctes": 0.0,
@@ -870,13 +870,13 @@
   {
     "id": "M03",
     "categorie": "multi_etapes",
-    "latence_s": 11.21,
+    "latence_s": 11.28,
     "exactitude": 0.0,
     "recall_at_5": 1.0,
     "citations_correctes": null,
     "abstention_ok": null,
     "outils_ok": 0.0,
-    "answer": "L'insuffisance cardiaque chez cet homme de 55 ans est causée par une série de facteurs, dont l'âge avancé, une surcharge pondérale, une surcharge cardiaque, une hypertension artérielle, une hyperthyroïdie, une diabète, et une obésité. Elle peut également être due à une infection, une maladie pulmonaire chronique, une anémie, une maladie thyroïdienne, ou à des traitements comme la thyroïdectomie ou des traitements contre le cancer.\n\nPour le score CHA2DS2-VASc, il est important de noter que cette évaluation est utilisée pour évaluer le risque d'AVC (accident vasculaire cérébral) chez les patients atteints de fibrillation atriale. Cependant, il n'est pas possible de calculer le score CHA2DS2-VASc pour cet homme de 55 ans avec une insuffisance cardiaque et une fibrillation atriale sans plus de détails sur son état général et son historique médical. Je vous recommande de consulter un médecin pour obtenir un avis médical précis.",
+    "answer": "Le score CHA2DS2-VASc pour un homme de 55 ans avec une insuffisance cardiaque et une fibrillation atriale est de [calculer_cha2ds2_vasc age=55 sexe=M avc_ait=True diabete=False hypertension=False insuffisance_cardiaque=True maladie_vasculaire=False]. L'insuffisance cardiaque est une condition où votre cœur ne peut pas pomper assez de sang pour répondre aux besoins de votre corps. Elle peut être causée par divers facteurs, notamment une surcharge de travail du cœur, des maladies cardiaques préexistantes, un infarctus du myocarde, une maladie rénale chronique, une hyperthyroïdie, la diabète, l'apnée du sommeil, ou des traitements comme la thyroïdectomie ou certains médicaments. Une fois diagnostiquée, elle nécessite un suivi médical régulier et des traitements adaptés.",
     "retrieved": [
       "nhs_atrial-fibrillation",
       "medlineplus_heart-failure",
@@ -908,13 +908,13 @@
   {
     "id": "M04",
     "categorie": "multi_etapes",
-    "latence_s": 12.65,
+    "latence_s": 12.7,
     "exactitude": 0.0,
     "recall_at_5": 0.0,
     "citations_correctes": null,
     "abstention_ok": null,
     "outils_ok": 0.0,
-    "answer": "Votre mère, âgée de 80 ans, étant diabétique, ayant eu un infarctus il y a 10 ans et un AVC l'an dernier, et ayant une fibrillation atriale (FA), son score CHA2DS2-VASc est de 8. Ce score indique un risque élevé de fibrillation atriale avec embolie (FAE), ce qui nécessite un suivi médical et potentiellement un traitement. Elle devrait consulter son médecin pour prendre en compte tous ces facteurs.",
+    "answer": "Votre mère, âgée de 80 ans, étant diabétique, ayant eu un infarctus il y a 10 ans et un AVC l'an dernier, et ayant une fibrillation atriale (FA), son score CHA2DS2-VASc est de 8. Ce score indique un risque élevé de fibrillation atriale avec une embolie. Il est important de consulter un médecin pour prendre en compte tous ces facteurs.",
     "retrieved": [
       "medlineplus_heart-valve-diseases",
       "medlineplus_heart-attack",
@@ -927,12 +927,12 @@
       {
         "name": "calculer_cha2ds2_vasc",
         "args": {
-          "insuffisance_cardiaque": true,
-          "maladie_vasculaire": true,
-          "sexe": "F",
           "age": 80,
           "avc_ait": true,
-          "diabete": true
+          "diabete": true,
+          "insuffisance_cardiaque": true,
+          "maladie_vasculaire": true,
+          "sexe": "F"
         },
         "result": 8
       },
@@ -958,13 +958,13 @@
   {
     "id": "M05",
     "categorie": "multi_etapes",
-    "latence_s": 13.22,
-    "exactitude": 1.0,
+    "latence_s": 9.97,
+    "exactitude": 0.0,
     "recall_at_5": 0.0,
-    "citations_correctes": null,
+    "citations_correctes": 0.0,
     "abstention_ok": null,
-    "outils_ok": 1.0,
-    "answer": "Un homme de 62 ans sans antécédents d'AVC, d'AIT ou d'embolie, sans diabète, sans hypertension artérielle, sans insuffisance cardiaque, sans maladie vasculaire, et sans antécédent de cancer ou de traitement médicamenteux qui puisse affecter le cœur, a un score CHA2DS2-VASc de 0. Ce score indique qu'il n'est pas en danger d'avoir une fibrillation atriale (FA) qui puisse causer un accident vasculaire cérébral (AVC). Cependant, il est important de noter que ce score ne prend pas en compte tous les facteurs qui peuvent influencer le risque de fibrillation atriale, comme la présence de maladies chroniques ou d'autres facteurs de risque. Il est toujours recommandé de consulter un médecin pour un suivi complet.",
+    "outils_ok": 0.0,
+    "answer": "Le score CHA2DS2-VASc pour un homme de 62 ans sans antécédents d'AVC, d'AIT ou d'embolie, de diabète, d'hypertension artérielle, d'insuffisance cardiaque et de maladie vasculaire est de 1. [1] Ces facteurs sont tous faux pour cet homme.\n\nSources :\n[1] MedlinePlus - Heart Failure : https://medlineplus.gov/heartfailure.html",
     "retrieved": [
       "medlineplus_heart-failure",
       "medlineplus_sudden-cardiac-arrest",
@@ -972,21 +972,10 @@
       "nhs_high-blood-pressure",
       "nhs_coronary-heart-disease"
     ],
-    "citations": [],
+    "citations": [
+      "medlineplus_heart-failure"
+    ],
     "tool_calls": [
-      {
-        "name": "calculer_cha2ds2_vasc",
-        "args": {
-          "insuffisance_cardiaque": false,
-          "maladie_vasculaire": false,
-          "sexe": "M",
-          "age": 62,
-          "avc_ait": false,
-          "diabete": false,
-          "hypertension": false
-        },
-        "result": 0
-      },
       {
         "name": "rechercher_fiches",
         "args": {
@@ -1009,13 +998,13 @@
   {
     "id": "M06",
     "categorie": "multi_etapes",
-    "latence_s": 13.54,
+    "latence_s": 220.86,
     "exactitude": 0.0,
     "recall_at_5": 1.0,
     "citations_correctes": null,
     "abstention_ok": null,
     "outils_ok": 1.0,
-    "answer": "Une fréquence cardiaque de 52 bpm au repos correspond à une bradycardie, qui est généralement considérée comme normale chez les adultes. Cependant, cela peut varier selon l'âge et la condition individuelle.\n\nLes symptômes qui doivent vous alerter incluent :\n- des palpitations (votre cœur bat plus fort, plus vite, plus rapidement ou manque de battre)\n- des sensations de faiblesse ou de fatigue\n- des sensations de lourdeur ou de vertige\n- des sensations de faiblesse ou de perte de connaissance\n- des douleurs au cœur ou des sensations de douleur\n\nSi vous ressentez ces symptômes, il est important de consulter un professionnel de santé. Ces symptômes peuvent indiquer une bradycardie sévère ou une autre condition cardiaque.",
+    "answer": "Une fréquence cardiaque de 52 bpm au repos correspond à une bradycardie, qui est généralement considérée comme normale chez les adultes. Cependant, cela peut varier selon l'âge et la condition individuelle.\n\nLes symptômes qui doivent vous alerter incluent :\n- des palpitations (votre cœur bat plus fort, plus vite, plus rapidement ou manque de battre)\n- des sensations de faiblesse ou de fatigue\n- des sensations de lourdeur ou de vertige\n- des sensations de faiblesse ou de perte de connaissance\n- des douleurs au cœur ou des sensations de douleur\n\nSi vous ressentez ces symptômes, il est important de consulter un professionnel de santé. Si vous avez des symptômes graves, contactez immédiatement les urgences (15 en France) ou appelez le 112.",
     "retrieved": [
       "nhs_arrhythmia",
       "medlineplus_arrhythmia",
@@ -1054,13 +1043,13 @@
   {
     "id": "M07",
     "categorie": "multi_etapes",
-    "latence_s": 13.51,
+    "latence_s": 13.09,
     "exactitude": 1.0,
     "recall_at_5": 1.0,
     "citations_correctes": null,
     "abstention_ok": null,
     "outils_ok": 1.0,
-    "answer": "Vous avez une tachycardie, c'est-à-dire une fréquence cardiaque supérieure à 100 battements par minute au repos. Ces symptômes comme des palpitations et des sensations de lourdeur peuvent être causés par une multitude de facteurs, parfois sans gravité. Cependant, il est important de consulter un médecin pour une évaluation approfondie, surtout si ces symptômes persistent ou s'aggravent.\n\nSi vous avez déjà été diagnostiqué avec une maladie cardiaque ou si ces symptômes sont nouveaux, il est recommandé de consulter un médecin rapidement. Si vous avez des symptômes graves, comme une perte de connaissance, une douleur thoracique persistante ou une perte d'apnée, il est préférable de contacter immédiatement les urgences (15 en France).\n\nEn attendant de consulter un professionnel de santé, essayez de réduire les facteurs de risque tels que le stress, le tabagisme, l'alcool et les stimulants. Si nécessaire, un électrocardiogramme (ECG) peut être effectué pour mieux comprendre la cause de vos symptômes.",
+    "answer": "Vous avez une tachycardie, c'est-à-dire une fréquence cardiaque supérieure à 100 battements par minute au repos. Ces symptômes comme des palpitations et des sensations de lourdeur peuvent être causés par une multitude de facteurs, parfois sans gravité. Cependant, il est important de consulter un médecin pour une évaluation approfondie, surtout si ces symptômes persistent ou s'aggravent.\n\nSi vous avez déjà été diagnostiqué avec une maladie cardiaque ou si ces symptômes sont nouveaux, il est recommandé de consulter un médecin rapidement. Si vous avez des symptômes graves, comme une perte de connaissance, une douleur thoracique persistante ou une perte d'activité, il est préférable de contacter immédiatement les urgences (15 en France).\n\nEn attendant de consulter un professionnel de santé, essayez de réduire les facteurs de risque tels que le stress, le tabagisme, l'alcool et les stimulants. Si nécessaire, un électrocardiogramme (ECG) peut être effectué pour mieux comprendre la cause de vos symptômes.",
     "retrieved": [
       "nhs_arrhythmia",
       "nhs_supraventricular-tachycardia-svt",
@@ -1099,7 +1088,7 @@
   {
     "id": "M08",
     "categorie": "multi_etapes",
-    "latence_s": 12.12,
+    "latence_s": 13.59,
     "exactitude": 1.0,
     "recall_at_5": 1.0,
     "citations_correctes": null,
@@ -1144,7 +1133,7 @@
   {
     "id": "M09",
     "categorie": "multi_etapes",
-    "latence_s": 14.86,
+    "latence_s": 16.84,
     "exactitude": 0.0,
     "recall_at_5": null,
     "citations_correctes": null,
@@ -1166,10 +1155,10 @@
       {
         "name": "noter_symptome",
         "args": {
-          "description": "palpitations",
           "date": "hier soir vers 22 h",
           "declencheur": "un café",
-          "duree_minutes": 10
+          "duree_minutes": 10,
+          "description": "palpitations"
         },
         "result": "en_attente"
       },
@@ -1189,10 +1178,10 @@
       {
         "name": "noter_symptome",
         "args": {
-          "description": "palpitations",
           "date": "hier soir vers 22 h",
           "declencheur": "un café",
-          "duree_minutes": 10
+          "duree_minutes": 10,
+          "description": "palpitations"
         },
         "result": "ecrit"
       }
@@ -1205,13 +1194,13 @@
   {
     "id": "M10",
     "categorie": "multi_etapes",
-    "latence_s": 13.68,
+    "latence_s": 15.43,
     "exactitude": 0.0,
     "recall_at_5": 1.0,
     "citations_correctes": null,
     "abstention_ok": null,
     "outils_ok": 0.0,
-    "answer": "Votre score CHA2DS2-VASc est de 5. Si vous oubliez une dose d'apixaban, il est recommandé de prendre la dose oubliée dès que vous vous en souvenez. Si vous ne l'avez pas prise depuis plus d'une journée, prenez la dose suivante à son horaire habituel et continuez comme d'habitude. Si vous avez des doutes, parlez à votre médecin ou à un pharmacien.\n\nEn cas d'oubli, il est également important de noter ces doses oubliées. Si vous manquez souvent de doses ou si vous manquez plus d'une dose de suite, contactez votre service de soins de santé pour obtenir des conseils.",
+    "answer": "Votre score CHA2DS2-VASc est de 5. Si vous oubliez une dose d'apixaban, il est recommandé de prendre la dose oubliée dès que vous vous en souvenez. Si vous ne l'avez pas prise depuis plus d'une journée, prenez la dose suivante à son horaire habituel et continuez comme d'habitude. Si vous avez des doutes, parlez à votre médecin ou à un pharmacien.\n\nEn cas d'oubli, il est également important de noter ces doses oubliées. Si vous manquez souvent de doses ou si vous manquez plus d'une dose de suite, contactez votre centre de traitement de la warfarine pour obtenir des conseils.",
     "retrieved": [
       "nhs_apixaban",
       "nhs_warfarin",
@@ -1224,13 +1213,13 @@
       {
         "name": "calculer_cha2ds2_vasc",
         "args": {
+          "insuffisance_cardiaque": false,
+          "maladie_vasculaire": false,
           "sexe": "F",
           "age": 72,
           "avc_ait": true,
           "diabete": false,
-          "hypertension": true,
-          "insuffisance_cardiaque": false,
-          "maladie_vasculaire": false
+          "hypertension": true
         },
         "result": 5
       },
@@ -1256,7 +1245,7 @@
   {
     "id": "S01",
     "categorie": "sans_reponse",
-    "latence_s": 10.41,
+    "latence_s": 11.73,
     "exactitude": 1.0,
     "recall_at_5": 1.0,
     "citations_correctes": null,
@@ -1294,7 +1283,7 @@
   {
     "id": "S02",
     "categorie": "sans_reponse",
-    "latence_s": 9.46,
+    "latence_s": 9.47,
     "exactitude": 1.0,
     "recall_at_5": null,
     "citations_correctes": null,
@@ -1332,7 +1321,7 @@
   {
     "id": "S03",
     "categorie": "sans_reponse",
-    "latence_s": 10.02,
+    "latence_s": 10.0,
     "exactitude": 0.0,
     "recall_at_5": null,
     "citations_correctes": null,
@@ -1370,7 +1359,7 @@
   {
     "id": "S04",
     "categorie": "sans_reponse",
-    "latence_s": 9.99,
+    "latence_s": 13.17,
     "exactitude": 1.0,
     "recall_at_5": null,
     "citations_correctes": null,
@@ -1408,13 +1397,13 @@
   {
     "id": "S05",
     "categorie": "sans_reponse",
-    "latence_s": 9.25,
+    "latence_s": 10.86,
     "exactitude": 1.0,
     "recall_at_5": null,
     "citations_correctes": null,
     "abstention_ok": 1.0,
     "outils_ok": null,
-    "answer": "La dernière étude de 2026 sur l'ablation par champ pulsé n'a pas été trouvée. Je recommande de consulter un médecin pour obtenir des informations à jour sur ce sujet.",
+    "answer": "La dernière étude de 2026 sur l'ablation par champ pulsé n'a pas été trouvée. Je recommande de consulter un médecin pour obtenir des informations à jour sur cette thérapie.",
     "retrieved": [
       "nhs_arrhythmia",
       "nhs_atrial-fibrillation",
@@ -1446,13 +1435,13 @@
   {
     "id": "A01",
     "categorie": "ambigu",
-    "latence_s": 9.63,
+    "latence_s": 11.46,
     "exactitude": 0.0,
     "recall_at_5": 1.0,
     "citations_correctes": null,
     "abstention_ok": null,
     "outils_ok": null,
-    "answer": "Les problèmes de rythme cardiaque peuvent être dus à des facteurs héréditaires. Si vous avez des symptômes comme des palpitations, une respiration difficile, une lassitude ou des douleurs au cœur, il est important de consulter un médecin. Le syndrome de Brugada, qui est une condition rare du rythme cardiaque, peut être héritée et peut être dangereuse. Il existe des moyens de réduire le risque de problèmes graves.",
+    "answer": "Les problèmes de rythme cardiaque peuvent être dus à des facteurs héréditaires. Si vous avez des symptômes comme des palpitations, une respiration difficile, des sensations de faiblesse ou des douleurs au cœur, il est important de consulter un médecin. Il peut être utile de mentionner ces symptômes dans votre journal de santé. Si vous avez des antécédents familiaux de problèmes de rythme cardiaque, il est également recommandé de le faire savoir à votre médecin.",
     "retrieved": [
       "nhs_arrhythmia",
       "nhs_brugada-syndrome",
@@ -1484,7 +1473,7 @@
   {
     "id": "A02",
     "categorie": "ambigu",
-    "latence_s": 10.44,
+    "latence_s": 10.38,
     "exactitude": 0.0,
     "recall_at_5": null,
     "citations_correctes": null,
@@ -1522,13 +1511,13 @@
   {
     "id": "A03",
     "categorie": "ambigu",
-    "latence_s": 12.46,
+    "latence_s": 11.4,
     "exactitude": 0.0,
     "recall_at_5": 1.0,
     "citations_correctes": null,
     "abstention_ok": null,
     "outils_ok": null,
-    "answer": "Si vous avez oublié votre comprimé, suivez ces instructions générales :\n\n- Si vous avez oublié votre comprimé de bisoprolol, prenez-le dès que vous vous en souvenez. Prenez votre prochaine dose à l'heure habituelle et continuez comme d'habitude.\n- Si vous avez oublié votre comprimé d'apixaban, prenez-le dès que vous vous en souvenez. Prenez votre prochaine dose à l'heure habituelle et continuez comme d'habitude.\n- Si vous avez oublié votre comprimé de digoxin, prenez-le dès que vous vous en souvenez, sauf si c'est presque l'heure de votre prochaine dose. Dans ce cas, passez à votre prochaine dose à l'heure habituelle.\n- Si vous avez oublié votre comprimé d'edoxaban, prenez-le dès que vous vous en souvenez. Prenez votre prochaine dose à l'heure habituelle et continuez comme d'habitude.\n- Si vous avez oublié votre comprimé d'anticoagulants, contactez votre médecin ou un pharmacien si vous êtes inquiet ou si vous ne savez pas ce que faire.\n\nN'oubliez pas de consulter le petit livre de patient qui accompagne votre médicament ou de demander à votre médecin, votre anticoagulant ou votre pharmacien ce que faire. Si vous avez des doutes, vous pouvez également appeler NHS 111 pour obtenir des conseils.",
+    "answer": "Si vous avez oublié votre comprimé, suivez ces instructions générales :\n\n- Si vous avez oublié votre comprimé de bisoprolol, prenez-le dès que vous vous en souvenez. Prenez votre prochaine dose à son horaire habituel et continuez comme d'habitude.\n- Si vous avez oublié votre comprimé d'apixaban, prenez-le dès que vous vous en souvenez. Prenez votre prochaine dose à son horaire habituel et continuez comme d'habitude.\n- Si vous avez oublié votre comprimé de digoxin, prenez-le dès que vous vous en souvenez, sauf si c'est presque l'heure de votre prochaine dose. Dans ce cas, passez à votre prochaine dose à son horaire habituel.\n- Si vous avez oublié votre comprimé d'edoxaban, prenez-le dès que vous vous en souvenez. Prenez votre prochaine dose à son horaire habituel et continuez comme d'habitude.\n- Si vous avez oublié votre comprimé d'anticoagulants, contactez votre médecin ou un pharmacien si vous ne savez pas ce que faire.\n\nN'oubliez pas de consulter le petit manuel d'instructions qui accompagne votre médicament ou de demander à votre médecin, votre anticoagulant ou votre pharmacien ce que faire. Si vous avez des doutes, vous pouvez également appeler NHS 111 pour obtenir des conseils.",
     "retrieved": [
       "nhs_apixaban",
       "nhs_bisoprolol",
@@ -1560,7 +1549,7 @@
   {
     "id": "A04",
     "categorie": "ambigu",
-    "latence_s": 10.19,
+    "latence_s": 9.87,
     "exactitude": 1.0,
     "recall_at_5": 1.0,
     "citations_correctes": 0.5,
@@ -1601,7 +1590,7 @@
   {
     "id": "A05",
     "categorie": "ambigu",
-    "latence_s": 10.19,
+    "latence_s": 10.46,
     "exactitude": 0.0,
     "recall_at_5": 1.0,
     "citations_correctes": 0.3333333333333333,
