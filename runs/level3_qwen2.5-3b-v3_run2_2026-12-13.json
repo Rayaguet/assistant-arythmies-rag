@@ -1,0 +1,1637 @@
+[
+  {
+    "id": "D01",
+    "categorie": "documentaire",
+    "latence_s": 25.02,
+    "exactitude": 0.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Les symptômes de la fibrillation atriale peuvent varier, mais les principaux sont une palpitation cardiaque, une fatigue excessive, une difficulté à respirer, une douleur au cœur, une perte de l'équilibre ou de l'orientation, et des sensations de froid ou de brûlure. Ces symptômes peuvent être intermittents ou persistants.\n\nIl est important de rappeler que si vous avez des symptômes de la fibrillation atriale, il est préférable de consulter un médecin. Si vous avez des symptômes graves comme une douleur thoracique persistante, une perte d'équilibre, une perte de conscience, une perte de vision, une confusion ou une perte de parole, il est urgent de contacter les urgences (999 en Grande-Bretagne) ou le 15 en France. Les urgences peuvent vous donner des conseils sur ce que vous pouvez faire en attendant l'arrivée des secours.\n\nEn résumé, si vous avez des symptômes de la fibrillation atriale, il est préférable de consulter un médecin. Si vous avez des symptômes graves, il est urgent de contacter les urgences.",
+    "retrieved": [
+      "nhs_atrial-fibrillation",
+      "medlineplus_atrial-fibrillation",
+      "nhs_heart-palpitations",
+      "nhs_arrhythmia",
+      "nhs_heart-attack"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Symptômes de la fibrillation atriale et quand appeler les urgences"
+        },
+        "result": [
+          "nhs_atrial-fibrillation#4",
+          "nhs_atrial-fibrillation#2",
+          "medlineplus_atrial-fibrillation#4",
+          "nhs_atrial-fibrillation#3",
+          "medlineplus_atrial-fibrillation#1"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D02",
+    "categorie": "documentaire",
+    "latence_s": 29.91,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Une tachycardie supraventriculaire (SVT) est une condition où votre cœur bat beaucoup plus vite que d'habitude. Elle n'est généralement pas grave, mais certains personnes peuvent nécessiter un traitement. \n\nLa SVT se produit lorsque le système électrique qui contrôle votre rythme cardiaque ne fonctionne pas correctement. Cela cause que votre cœur bat beaucoup plus vite pendant une période. \n\nLa fréquence cardiaque normale au repos est de 60 à 100 battements par minute (bpm). Mais pendant une SVT, votre cœur peut battre au-delà de 100 bpm. Cela peut se produire lorsque vous êtes en repos ou en train de faire de l'exercice. \n\nEn cas d'urgence, appelez immédiatement 999 si vous avez été diagnostiqué avec une SVT et si votre épisode dure plus longtemps que d'habitude. Les symptômes à surveiller incluent la faiblesse, la lassitude, la perte de conscience, la douleur au cœur et la difficulté à respirer.",
+    "retrieved": [
+      "nhs_supraventricular-tachycardia-svt",
+      "nhs_arrhythmia",
+      "medlineplus_sudden-cardiac-arrest",
+      "nhs_postural-tachycardia-syndrome",
+      "medlineplus_arrhythmia"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Qu'est-ce qu'une tachycardie supraventriculaire et à quelle fréquence le cœur bat-il pendant une crise ?"
+        },
+        "result": [
+          "nhs_supraventricular-tachycardia-svt#1",
+          "nhs_supraventricular-tachycardia-svt#2",
+          "nhs_supraventricular-tachycardia-svt#6",
+          "nhs_supraventricular-tachycardia-svt#4",
+          "nhs_supraventricular-tachycardia-svt#5"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D03",
+    "categorie": "documentaire",
+    "latence_s": 28.86,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Pour une tachycardie supraventriculaire (SVT), les traitements qui peuvent être prescrits à l'hôpital incluent :\n\n- Des médicaments pour contrôler les épisodes de SVT, administrés sous forme de comprimés ou par voie veineuse.\n- Une cardioversion, une petite décharge électrique pour aider le cœur à retrouver un rythme normal.\n- Une ablation cathéterique, une procédure où des tubes minces sont placés à travers une veine ou une artère jusqu'à l'endroit affecté dans le cœur, et où la chaleur ou le froid est utilisé pour corriger le problème de système électrique (ce traitement guérit durablement la plupart des personnes).\n\nIl est important de noter que ces traitements sont prescrits uniquement si les épisodes de SVT persistent ou s'ils sont accompagnés de symptômes graves, comme la faiblesse, la perte de conscience, ou des douleurs au cœur. Si vous rencontrez ces symptômes, il est recommandé de contacter immédiatement les urgences (999) ou le 15 en cas d'urgence. Pour les autres traitements, votre médecin peut vous recommander des changements de mode de vie, comme réduire votre consommation de caféine, d'alcool, de tabac, et des techniques simples pour arrêter les épisodes lorsqu'ils surviennent.",
+    "retrieved": [
+      "nhs_supraventricular-tachycardia-svt",
+      "medlineplus_sudden-cardiac-arrest",
+      "nhs_postural-tachycardia-syndrome",
+      "medlineplus_arrhythmia",
+      "nhs_arrhythmia"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Quels traitements peut-on recevoir à l'hôpital pour une tachycardie supraventriculaire ?"
+        },
+        "result": [
+          "nhs_supraventricular-tachycardia-svt#6",
+          "nhs_supraventricular-tachycardia-svt#1",
+          "nhs_supraventricular-tachycardia-svt#4",
+          "nhs_supraventricular-tachycardia-svt#5",
+          "nhs_supraventricular-tachycardia-svt#2"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D04",
+    "categorie": "documentaire",
+    "latence_s": 33.59,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Le bloc auriculo-ventriculaire (AV) se divise en plusieurs degrés, principalement :\n\n- 1er degré : pas de traitement nécessaire\n- 2ème degré : traitement possible\n- 3ème degré (bloc complet) : traitement souvent nécessaire\n\nLe traitement dépendra du type de bloc et des symptômes. Si vous n'avez pas de symptômes, vous ne recevrez probablement pas de traitement. Si vous avez des symptômes graves, un pacemaker peut être nécessaire. \n\nIl est important de noter que ces informations proviennent des ressources NHS et MedlinePlus, et que le traitement final sera décidé par votre médecin.",
+    "retrieved": [
+      "nhs_heart-block",
+      "medlineplus_atrial-fibrillation",
+      "nhs_supraventricular-tachycardia-svt",
+      "nhs_atrial-fibrillation",
+      "medlineplus_stroke"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Quels sont les différents degrés de bloc auriculo-ventriculaire et lesquels doivent être traités ?"
+        },
+        "result": [
+          "nhs_heart-block#6",
+          "nhs_heart-block#7",
+          "medlineplus_atrial-fibrillation#7",
+          "nhs_supraventricular-tachycardia-svt#6",
+          "nhs_heart-block#1"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D05",
+    "categorie": "documentaire",
+    "latence_s": 26.35,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": 1.0,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Le syndrome du QT long est diagnostiqué grâce à un électrocardiogramme (ECG), où des électrodes sont posées sur le torse pour vérifier le cœur. [1] Si un médecin traitant (GP) pense que vous pourriez avoir le syndrome du QT long, il vous recommandera de consulter un spécialiste du cœur (cardiologue) pour des tests et des traitements.\n\nLe diagnostic peut également inclure :\n\n- porter un dispositif de surveillance du cœur pendant 24 heures\n- un ECG pendant l'exercice\n- un intervalle QT prolongé dans le rythme cardiaque\n\nLe traitement dépend du type de long QT syndrome, des résultats des tests, des symptômes et de la gravité potentielle. Il peut inclure :\n\n- des médicaments appelés beta-bloquants pour aider à réguler le rythme cardiaque (soumis à recommandation pour la plupart des personnes atteintes de long QT syndrome)\n- un dispositif implantable cardiovertisseur (ICD) sous la peau, similaire à un pacemaker (soumis à recommandation si vous êtes à haut risque de problèmes cardiaques graves)\n- une chirurgie pour couper certains nerfs qui affectent le cœur (soumis à recommandation dans des cas rares où d'autres traitements ne sont pas appropriés)\n- des conseils sur la façon de vivre pour réduire le risque\n\nIl est également possible que le syndrome du QT long soit causé par une autre condition ou un médicament. Dans ces cas, il peut être possible de traiter la condition ou de stopper le médicament pour améliorer les symptômes.\n\nEn cas de diagnostic de long QT syndrome ou si vous êtes inquiet de posséder cette condition, il est recommandé de consulter un médecin traitant ou d'appeler les urgences (15 ou 112 en France) si vous avez :\n\n- perdu connaissance et vous êtes maintenant rétabli\n- des palpitations cardiaques qui persistent, durent plus de quelques minutes ou s'aggravent\n- une convulsion ou une crise cardiaque et vous êtes maintenant rétabli\n- un membre de votre famille, votre enfant, votre frère ou votre sœur a été diagnostiqué avec le syndrome du QT long ou est décédé de manière inexpliquée. Vous pourriez avoir besoin de tests pour vérifier la santé de votre cœur.\n\nIl est également important de noter que de nombreux personnes atteintes de long QT syndrome n'ont pas de symptômes. Les symptômes peuvent survenir pendant l'exercice, un choc ou un bruit soudain, l'excitation ou le stress. Ils peuvent également survenir pendant le repos ou le sommeil.\n\nSources :\n[1] NHS - Long QT syndrome : https://www.nhs.uk/conditions/long-qt-syndrome/",
+    "retrieved": [
+      "nhs_long-qt-syndrome",
+      "nhs_postural-tachycardia-syndrome",
+      "nhs_heart-valve-disease",
+      "nhs_wolff-parkinson-white-syndrome",
+      "medlineplus_atrial-fibrillation"
+    ],
+    "citations": [
+      "nhs_long-qt-syndrome"
+    ],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Comment diagnostique-t-on un syndrome du QT long ?"
+        },
+        "result": [
+          "nhs_long-qt-syndrome#5",
+          "nhs_long-qt-syndrome#6",
+          "nhs_long-qt-syndrome#4",
+          "nhs_long-qt-syndrome#1",
+          "nhs_long-qt-syndrome#2"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D06",
+    "categorie": "documentaire",
+    "latence_s": 23.89,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Quand vous avez le syndrome du QT long, il est important de ne pas faire preuve de négligence en matière de votre santé cardiaque. Selon les recommandations de l'[NHS](https://www.nhs.uk/conditions/long-qt-syndrome/), il faut éviter les activités suivantes :\n\n- Ne pas faire de sport ou de sport intense, y compris la natation.\n- Ne pas vous déshydrater, vous pourriez avoir besoin de solutions d'hydratation si vous êtes malade ou avez des diarrhées.\n- Ne pas consommer des boissons énergisantes contenant beaucoup de caféine.\n\nDe plus, il est recommandé de :\n\n- Informer votre médecin ou pharmacien avant de prendre des médicaments ou des suppléments, car certains peuvent causer des problèmes chez les personnes atteintes de syndrome du QT long.\n- Consommer des aliments riches en potassium, comme les bananes, certaines légumes et les lentilles, et votre médecin peut également recommander des suppléments de potassium.\n- Éviter les bruits soudains, comme les cloches d'alarme.\n- Gérer votre stress et votre anxiété.\n\nEn cas de doute ou de symptômes inquiétants, il est recommandé de consulter un médecin urgent.",
+    "retrieved": [
+      "nhs_long-qt-syndrome",
+      "nhs_postural-tachycardia-syndrome",
+      "nhs_brugada-syndrome",
+      "nhs_wolff-parkinson-white-syndrome",
+      "nhs_supraventricular-tachycardia-svt"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Que faut-il éviter quand on a un syndrome du QT long ?"
+        },
+        "result": [
+          "nhs_long-qt-syndrome#7",
+          "nhs_long-qt-syndrome#9",
+          "nhs_long-qt-syndrome#8",
+          "nhs_long-qt-syndrome#1",
+          "nhs_long-qt-syndrome#4"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D07",
+    "categorie": "documentaire",
+    "latence_s": 28.09,
+    "exactitude": 0.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Pour le syndrome de Brugada, un défibrillateur implantable est généralement recommandé si l'un des deux critères suivants est atteint :\n\n1. Vous avez déjà eu des symptômes tels que des crises cardiaques, des étourdissements, des palpitations cardiaques, des convulsions ou des crises, ou si vous avez perdu connaissance.\n2. Les médecins pensent que vous êtes à haut risque de développer un rythme cardiaque dangereux basé sur les résultats de votre électrocardiogramme (ECG).\n\nEn cas d'urgence, appelez immédiatement les secours si vous constatez :\n- Quelqu'un ne respire plus normalement et ne réagit pas (cardiaque arresté)\n- Quelqu'un a des convulsions ou des crises\n- Quelqu'un a perdu connaissance et ne réagit pas après 1 minute\n\nSi vous avez été diagnostiqué avec le syndrome de Brugada ou si vous êtes inquiet de l'avoir, demandez un rendez-vous urgent avec votre médecin si :\n- Vous avez perdu connaissance ou eu des étourdissements et que vous êtes maintenant rétabli\n- Vous avez des vertiges qui ne disparaissent pas ou qui reviennent\n- Vous avez des palpitations cardiaques qui reviennent souvent, durent plus de quelques minutes ou se détériorent\n- Vous avez eu une convulsion ou une crise et que vous êtes maintenant rétabli\n- Votre parent, enfant, frère ou sœur a été diagnostiqué avec le syndrome de Brugada ou est décédé de manière inattendue (vous pourriez également avoir besoin de tests pour vérifier votre rythme cardiaque)\n\nEn cas d'urgence, appelez 111 ou utilisez 111 en ligne.",
+    "retrieved": [
+      "nhs_brugada-syndrome",
+      "medlineplus_pacemakers-and-implantable-defibrillators",
+      "medlineplus_sudden-cardiac-arrest",
+      "nhs_long-qt-syndrome",
+      "nhs_cardiomyopathy"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Dans le syndrome de Brugada, quand pose-t-on un défibrillateur implantable ?"
+        },
+        "result": [
+          "nhs_brugada-syndrome#7",
+          "nhs_brugada-syndrome#1",
+          "nhs_brugada-syndrome#2",
+          "nhs_brugada-syndrome#3",
+          "nhs_brugada-syndrome#4"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D08",
+    "categorie": "documentaire",
+    "latence_s": 29.73,
+    "exactitude": 0.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Si vous avez un syndrome de Brugada, il est important de ne pas négliger les signes de fièvre. Si vous avez de la fièvre qui ne diminue pas après avoir pris des paracétamol ou de l'ibuprofen, il est recommandé de consulter un professionnel de santé urgent. Vous pouvez appeler 111 ou obtenir de l'aide en ligne. Si vous avez déjà été diagnostiqué avec le syndrome de Brugada ou si vous êtes inquiet de l'avoir, il est recommandé de consulter un médecin urgent si vous avez eu des syncope ou des étourdissements qui ne s'arrêtent pas ou qui reviennent, des palpitations qui reviennent souvent ou qui durent plus de quelques minutes, ou des crises ou des convulsions qui se sont produites. Il est également recommandé de consulter un médecin si votre parent, enfant, frère ou sœur a déjà été diagnostiqué avec le syndrome de Brugada ou est décédé de manière inattendue (vous pourriez également avoir besoin de tests pour vérifier votre cœur).",
+    "retrieved": [
+      "nhs_brugada-syndrome",
+      "nhs_atrial-fibrillation",
+      "medlineplus_atrial-fibrillation",
+      "nhs_wolff-parkinson-white-syndrome",
+      "medlineplus_arrhythmia"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "J'ai un syndrome de Brugada : que faire si j'ai de la fièvre ?"
+        },
+        "result": [
+          "nhs_brugada-syndrome#8",
+          "nhs_brugada-syndrome#7",
+          "nhs_brugada-syndrome#10",
+          "nhs_brugada-syndrome#1",
+          "nhs_brugada-syndrome#4"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D09",
+    "categorie": "documentaire",
+    "latence_s": 28.37,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Dans le syndrome de Wolff-Parkinson-White, les techniques de blocage de la tachycardie peuvent être enseignées par les médecins. Ces techniques incluent des actions comme le râle, des techniques de respiration ou l'application d'eau froide sur le visage. Si ces techniques ne fonctionnent pas, il peut être nécessaire de :\n\n- administrer une injection de médicament intraveineux pour rééquilibrer le rythme cardiaque\n- réaliser une procédure qui utilise de l'électricité pour rééquilibrer le rythme cardiaque (électrocardioversion)\n\nSi vous continuez à avoir des symptômes, votre médecin peut vous proposer une ablation cardiaque, une procédure qui utilise des tubes minces pour atteindre l'endroit affecté dans votre cœur et utiliser de la chaleur ou de la congélation pour corriger le problème de système électrique (ce traitement guérit généralement le problème chez la plupart des personnes).\n\nSi vous avez des symptômes graves, contactez immédiatement les urgences (999) ou allez à l'hôpital (A&E). Les symptômes graves incluent une palpitation persistante ou croissante, des symptômes associés tels que la lassitude, l'œdème, la faiblesse, la perte de conscience, la toux, la douleur thoracique, ou si quelqu'un vous tombe à terre et ne peut pas être réveillé. Les personnes diagnostiquées avec le syndrome de Wolff-Parkinson-White et qui ne peuvent pas utiliser les techniques enseignées pour arrêter une tachycardie peuvent également contacter les urgences.",
+    "retrieved": [
+      "nhs_wolff-parkinson-white-syndrome",
+      "nhs_supraventricular-tachycardia-svt",
+      "nhs_postural-tachycardia-syndrome",
+      "nhs_long-qt-syndrome",
+      "nhs_arrhythmia"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Quelles techniques peuvent arrêter une crise de tachycardie dans le syndrome de Wolff-Parkinson-White ?"
+        },
+        "result": [
+          "nhs_wolff-parkinson-white-syndrome#6",
+          "nhs_wolff-parkinson-white-syndrome#7",
+          "nhs_wolff-parkinson-white-syndrome#2",
+          "nhs_supraventricular-tachycardia-svt#6",
+          "nhs_wolff-parkinson-white-syndrome#5"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D10",
+    "categorie": "documentaire",
+    "latence_s": 27.06,
+    "exactitude": 0.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Un Holter est un examen qui utilise un appareil portable pour enregistrer votre rythme cardiaque pendant une journée ou plus. Il ne dure généralement pas plus de 48 heures. \n\nLors de cet examen, vous devrez porter un appareil spécial sur votre corps pendant une journée ou plus. Cet appareil enregistre les battements de votre cœur et peut aider à diagnostiquer diverses conditions cardiaques. \n\nL'examen est généralement effectué en hôpital. Vous devrez suivre certaines instructions, comme ne pas vous baigner pendant l'enregistrement. \n\nSi vous avez des questions supplémentaires ou des inquiétudes, il est toujours préférable de parler à votre cardiologue.",
+    "retrieved": [
+      "nhs_electrocardiogram",
+      "nhs_echocardiogram",
+      "nhs_heart-block",
+      "medlineplus_heart-health-tests",
+      "nhs_pacemaker-implantation"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Mon cardiologue veut me poser un Holter : comment se passe cet examen et combien de temps dure-t-il ?"
+        },
+        "result": [
+          "nhs_electrocardiogram#6",
+          "nhs_echocardiogram#3",
+          "nhs_heart-block#5",
+          "medlineplus_heart-health-tests#7",
+          "medlineplus_heart-health-tests#3"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D11",
+    "categorie": "documentaire",
+    "latence_s": 29.28,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "La pile d'un pacemaker dure généralement entre 6 et 7 ans. Après la pose, il est recommandé de suivre les instructions de votre équipe de soins, notamment :\n\n- Nettoyer soigneusement votre wound et vos suture\n- Effectuer des exercices de bras recommandés par votre équipe de soins\n- Ne pas conduire pendant au moins la première semaine\n- Ne pas porter de charges lourdes ou effectuer des exercices vigoureux pendant 4 à 6 semaines\n- Ne pas lever votre bras au-dessus de votre tête pendant 4 à 6 semaines\n\nIl est important de faire des rendez-vous de suivi réguliers avec votre équipe de cardiologie, notamment :\n- 6 semaines après la pose\n- Au bout de 3 à 6 mois\n- Au moins une fois par an après cette période\n\nVeuillez noter que ces informations sont basées sur les fiches NHS et peuvent varier selon les cas individuels. Il est toujours recommandé de consulter un professionnel de santé pour obtenir des conseils personnalisés.",
+    "retrieved": [
+      "nhs_pacemaker-implantation",
+      "medlineplus_pacemakers-and-implantable-defibrillators",
+      "nhs_cardiomyopathy",
+      "nhs_electrocardiogram",
+      "nhs_heart-block"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Combien de temps dure la pile d'un pacemaker et quel suivi faut-il après la pose ?"
+        },
+        "result": [
+          "nhs_pacemaker-implantation#7",
+          "nhs_pacemaker-implantation#6",
+          "nhs_pacemaker-implantation#5",
+          "nhs_pacemaker-implantation#4",
+          "nhs_pacemaker-implantation#1"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D12",
+    "categorie": "documentaire",
+    "latence_s": 26.14,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Après la pose d'un pacemaker, il ne faut pas faire les choses suivantes pendant la convalescence :\n\n- Ne pas conduire pendant au moins la première semaine.\n- Ne pas porter de charges lourdes ou faire des exercices vigoureux pendant 4 à 6 semaines.\n- Ne pas lever votre bras au-dessus de votre tête pendant 4 à 6 semaines.\n\nDe plus, il est important de suivre les instructions de votre équipe de soins concernant la soin de votre plaie, le bain et l'habillage. Votre équipe de soins vous donnera également des conseils sur l'exercice et ce qui est à éviter.",
+    "retrieved": [
+      "nhs_pacemaker-implantation",
+      "medlineplus_pacemakers-and-implantable-defibrillators",
+      "medlineplus_arrhythmia",
+      "nhs_postural-tachycardia-syndrome",
+      "nhs_dizziness"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Après la pose d'un pacemaker, qu'est-ce qu'il ne faut pas faire pendant la convalescence ?"
+        },
+        "result": [
+          "nhs_pacemaker-implantation#6",
+          "nhs_pacemaker-implantation#5",
+          "nhs_pacemaker-implantation#7",
+          "nhs_pacemaker-implantation#8",
+          "nhs_pacemaker-implantation#11"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D13",
+    "categorie": "documentaire",
+    "latence_s": 27.81,
+    "exactitude": 0.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Un pacemaker et un défibrillateur implantable sont deux types de dispositifs médicaux utilisés pour traiter les troubles du rythme cardiaque. \n\nUn pacemaker est un dispositif qui stimule le cœur pour maintenir un rythme cardiaque normal. Il est utilisé pour traiter la bradycardie, une condition où le cœur bat trop lentement. Le pacemaker est inséré sous la peau dans le thorax et est connecté au cœur par des fils électriques. Il est généralement utilisé pour traiter la bradycardie, une condition où le cœur bat trop lentement.\n\nUn défibrillateur implantable, ou ICD, est un dispositif qui surveille le rythme cardiaque et délivre des chocs électriques si le rythme cardiaque devient dangereux. Il est utilisé pour traiter les arrhythmies cardiaques graves, comme la fibrillation auriculaire, qui peuvent entraîner une arrestation cardiaque soudaine (SCA). L'ICD est également utilisé pour traiter les arrhythmies cardiaques graves, comme la fibrillation auriculaire, qui peuvent entraîner une arrestation cardiaque soudaine (SCA).\n\nEn résumé, un pacemaker est utilisé pour traiter la bradycardie, tandis qu'un défibrillateur implantable est utilisé pour traiter les arrhythmies cardiaques graves, comme la fibrillation auriculaire.",
+    "retrieved": [
+      "medlineplus_pacemakers-and-implantable-defibrillators",
+      "nhs_brugada-syndrome",
+      "nhs_cardiomyopathy",
+      "medlineplus_arrhythmia",
+      "nhs_pacemaker-implantation"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Quelle est la différence entre un pacemaker et un défibrillateur implantable ?"
+        },
+        "result": [
+          "medlineplus_pacemakers-and-implantable-defibrillators#1",
+          "medlineplus_pacemakers-and-implantable-defibrillators#2",
+          "nhs_brugada-syndrome#7",
+          "nhs_cardiomyopathy#13",
+          "medlineplus_arrhythmia#5"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D14",
+    "categorie": "documentaire",
+    "latence_s": 27.79,
+    "exactitude": 0.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": 1.0,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Une crise cardiaque, également connue sous le nom de [1], est une situation où le cœur ne peut plus fournir suffisamment d'oxygène à la moelle osseuse du cœur. Cela peut entraîner une perte de conscience et nécessite une intervention médicale immédiate. En revanche, un arrêt cardiaque, ou arrêt soudain du cœur, est une situation où le cœur s'arrête brusquement de battre. C'est une urgence médicale qui peut être causée par une crise cardiaque, mais aussi par d'autres facteurs tels que des problèmes électriques du cœur, une maladie coronarienne, des changements structurels du cœur ou des facteurs génétiques. Les deux sont des urgences médicales nécessitant une intervention rapide.\n\nSources :\n[1] MedlinePlus - Sudden Cardiac Arrest : https://medlineplus.gov/suddencardiacarrest.html",
+    "retrieved": [
+      "medlineplus_sudden-cardiac-arrest",
+      "nhs_heart-attack",
+      "medlineplus_heart-attack",
+      "nhs_long-qt-syndrome",
+      "medlineplus_heart-health-tests"
+    ],
+    "citations": [
+      "medlineplus_sudden-cardiac-arrest"
+    ],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Quelle est la différence entre un arrêt cardiaque et une crise cardiaque ?"
+        },
+        "result": [
+          "medlineplus_sudden-cardiac-arrest#2",
+          "nhs_heart-attack#11",
+          "medlineplus_heart-attack#1",
+          "medlineplus_sudden-cardiac-arrest#1",
+          "medlineplus_sudden-cardiac-arrest#4"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D15",
+    "categorie": "documentaire",
+    "latence_s": 25.79,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "En général, pendant la première semaine de traitement sous warfarin, il est recommandé de faire des tests de coagulation (INR) quotidiennement. Une fois que vous êtes sur une dose stable, ces tests peuvent être effectués toutes les 12 semaines. Cependant, certains patients peuvent avoir besoin de tests plus fréquents. Il est important de suivre les instructions de votre médecin ou de votre pharmacien concernant ces tests.",
+    "retrieved": [
+      "nhs_warfarin",
+      "nhs_anticoagulants",
+      "medlineplus_blood-thinners",
+      "nhs_postural-tachycardia-syndrome",
+      "nhs_cardiomyopathy"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Sous warfarine, à quelle fréquence faut-il faire une prise de sang INR ?"
+        },
+        "result": [
+          "nhs_warfarin#3",
+          "nhs_warfarin#1",
+          "nhs_warfarin#5",
+          "nhs_warfarin#2",
+          "nhs_warfarin#11"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D16",
+    "categorie": "documentaire",
+    "latence_s": 25.84,
+    "exactitude": 0.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": 1.0,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Quand vous prenez de la warfarine, il est important de ne pas consommer de grandes quantités d'alcool, de jus de groseille ou de jus de groseille, de jus de raisin ou de compléments de vitamine K. [1] Ces aliments et boissons peuvent affecter comment la warfarine fonctionne.\n\nIl est également recommandé de ne pas manger de légumes verts comme la betterave, la choucroute, la cresson ou la choucroute, qui contiennent beaucoup de vitamine K, car cela peut également affecter la façon dont la warfarine fonctionne. [1]\n\nIl est important de consulter votre clinique de warfarin pour obtenir des conseils sur ces aliments et boissons. [1]\n\nEn outre, il est recommandé de ne pas prendre d'autres médicaments, de remèdes naturels ou de compléments de vitamine K, car cela peut interférer avec la warfarine. [2]\n\nIl est également important de ne pas faire de grandes modifications à votre alimentation et à votre boisson pendant que vous prenez de la warfarine, car cela peut également affecter votre médicament. [4]\n\nEnfin, il est recommandé de parler à votre médecin avant de prendre tout nouveau médicament, y compris ceux prescrits et ceux disponibles sur ordonnance, car cela peut également affecter comment votre anticoagulant fonctionne. [4]\n\nSources :\n[1] NHS - Warfarin : https://www.nhs.uk/medicines/warfarin/\n[2] NHS - Warfarin : https://www.nhs.uk/medicines/warfarin/\n[4] NHS - Warfarin : https://www.nhs.uk/medicines/warfarin/",
+    "retrieved": [
+      "nhs_warfarin",
+      "nhs_anticoagulants",
+      "nhs_digoxin",
+      "nhs_edoxaban",
+      "nhs_apixaban"
+    ],
+    "citations": [
+      "nhs_warfarin"
+    ],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Quels aliments ou boissons faut-il éviter quand on prend de la warfarine ?"
+        },
+        "result": [
+          "nhs_warfarin#12",
+          "nhs_warfarin#11",
+          "nhs_warfarin#2",
+          "nhs_warfarin#8",
+          "nhs_anticoagulants#5"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D17",
+    "categorie": "documentaire",
+    "latence_s": 26.67,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Si vous oubliez une dose d'apixaban, prenez-la dès que vous vous en souvenez. Prenez votre prochaine dose à son horaire habituel et continuez comme d'habitude.\n\nParlez à votre médecin ou à un pharmacien si vous avez oublié une dose et si vous ne savez pas ce que faire.\n\nSi vous prenez trop d'apixaban, c'est dangereux. Si vous ou votre enfant avez pris plus de votre dose prescrite d'apixaban, appelez 111 ou demandez de l'aide en ligne. Appel 111 pour un enfant de moins de 5 ans.\n\nSi vous êtes invité à aller à l'hôpital, ne conduisez pas. Demandez à quelqu'un de vous conduire ou appelez 999 et demandez une ambulance.\n\nPortez le paquet ou le feuilleton d'apixaban, les restes de la dose oubliée, et les autres médicaments que vous prenez.\n\nSi vous oubliez souvent de prendre des doses ou si vous oubliiez plus d'une dose de suite, contactez votre clinique de warfarin pour obtenir des conseils.",
+    "retrieved": [
+      "nhs_apixaban",
+      "nhs_warfarin",
+      "nhs_bisoprolol",
+      "nhs_edoxaban",
+      "nhs_rivaroxaban"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Que faire si j'oublie une dose d'apixaban ?"
+        },
+        "result": [
+          "nhs_apixaban#3",
+          "nhs_apixaban#4",
+          "nhs_warfarin#4",
+          "nhs_bisoprolol#4",
+          "nhs_edoxaban#3"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D18",
+    "categorie": "documentaire",
+    "latence_s": 26.51,
+    "exactitude": 0.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": 1.0,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "L'apixaban peut avoir plusieurs effets indésirables, mais ces effets ne touchent pas tout le monde. Les effets les plus courants incluent une plus grande probabilité de saignements, comme [1]. \n\nParmi les effets indésirables plus graves, on peut citer [2]. Si vous avez des saignements importants ou internes, il est important de consulter un professionnel de santé rapidement. \n\nIl est également important de porter un carton d'alerte anticoagulant avec vous, car l'apixaban peut mettre en danger votre santé si vous subissez un saignement. \n\nEnfin, il est important de ne pas prendre l'apixaban si vous avez des allergies ou des effets indésirables passés à l'apixaban ou à d'autres anticoagulants, ou si vous avez des blessures importantes qui saignent, des conditions qui augmentent votre risque de saignements graves, ou si vous avez des problèmes de santé comme une ulcération de l'estomac ou de l'intestin, une maladie du foie ou de la rate, ou si vous êtes enceinte ou allaitante. \n\n[1] et [2] décrivent plus en détail ces effets indésirables.\n\nSources :\n[1] NHS - Apixaban : https://www.nhs.uk/medicines/apixaban/\n[2] NHS - Apixaban : https://www.nhs.uk/medicines/apixaban/",
+    "retrieved": [
+      "nhs_apixaban",
+      "nhs_rivaroxaban",
+      "nhs_edoxaban",
+      "nhs_bisoprolol",
+      "nhs_digoxin"
+    ],
+    "citations": [
+      "nhs_apixaban"
+    ],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Quels sont les effets indésirables de l'apixaban ?"
+        },
+        "result": [
+          "nhs_apixaban#5",
+          "nhs_apixaban#7",
+          "nhs_apixaban#8",
+          "nhs_apixaban#10",
+          "nhs_rivaroxaban#7"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D19",
+    "categorie": "documentaire",
+    "latence_s": 24.0,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Il ne faut pas arrêter de prendre du bisoprolol sans l'avis d'un médecin. Votre médecin peut réduire progressivement votre dose si nécessaire. Les effets secondaires peuvent être gérés avec l'aide d'un pharmacien ou d'un médecin. Il est important de suivre les instructions de prise de médicament fournies avec votre boîtier de médicaments. Si vous avez des questions ou des inquiétudes, n'hésitez pas à contacter votre médecin ou un pharmacien.",
+    "retrieved": [
+      "nhs_bisoprolol",
+      "nhs_rivaroxaban",
+      "nhs_edoxaban",
+      "nhs_digoxin",
+      "medlineplus_sudden-cardiac-arrest"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Je prends du bisoprolol, est-ce que je peux l'arrêter du jour au lendemain ?"
+        },
+        "result": [
+          "nhs_bisoprolol#3",
+          "nhs_rivaroxaban#3",
+          "nhs_bisoprolol#7",
+          "nhs_bisoprolol#2",
+          "nhs_edoxaban#3"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "D20",
+    "categorie": "documentaire",
+    "latence_s": 30.74,
+    "exactitude": 0.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Si vous êtes traité pour une fibrillation atriale, il est important de vous alerter si vous ressentez des symptômes d'AVC. Ces signes peuvent inclure :\n\n- Douleur thoracique\n- Sensation de manque d'air, de lourdeur ou de fatigue\n- Confusion ou difficultés à parler\n- Douleur de tête sévère\n- Sensation de faiblesse ou de perte de connaissance\n- Douleur ou engourdissement sur une partie de votre corps\n- Douleur de l'œil ou perte de vision\n- Douleur cardiaque ou engourdissement\n\nSi vous ressentez ces symptômes, il est important de contacter immédiatement les urgences (999) ou le 15 en cas d'urgence. Les professionnels de santé vous donneront des conseils sur ce que vous devez faire. N'ignorez pas ces symptômes, même s'ils disparaissent rapidement. Il est essentiel de consulter un professionnel de santé pour un examen approfondi.",
+    "retrieved": [
+      "nhs_atrial-fibrillation",
+      "medlineplus_atrial-fibrillation",
+      "nhs_stroke-symptoms",
+      "nhs_transient-ischaemic-attack-tia",
+      "medlineplus_stroke"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Je suis traité pour une fibrillation atriale : quels signes d'AVC doivent m'alerter ?"
+        },
+        "result": [
+          "nhs_atrial-fibrillation#4",
+          "nhs_atrial-fibrillation#2",
+          "medlineplus_atrial-fibrillation#1",
+          "medlineplus_atrial-fibrillation#4",
+          "nhs_atrial-fibrillation#6"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "M01",
+    "categorie": "multi_etapes",
+    "latence_s": 35.32,
+    "exactitude": 0.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": 1.0,
+    "abstention_ok": null,
+    "outils_ok": 0.0,
+    "answer": "Votre score CHA2DS2-VASc est de 6. Les fiches mentionnent que vous avez une fibrillation atriale, ce qui est un type de problème de rythme cardiaque où votre rythme cardiaque n'est pas régulier. Vous êtes plus susceptible de développer cette condition si vous avez :\n\n- Vous êtes âgé de 55 ans ou plus\n- Vous êtes un homme\n- Vous avez un obésité ou un surpoids\n- Vous fumez\n- Vous prenez certaines médicaments, comme la thyroxine, le lithium ou certains médicaments pour l'asthme comme le salbutamol\n- Vous pratiquez des sports d'endurance comme la course à pied, la cyclisme ou le ski alpin\n\n[1] NHS - Atrial fibrillation\n[2] NHS - Atrial fibrillation - Causes of atrial fibrillation\n\nLes fiches mentionnent également que vous avez de l'hypertension et du diabète. Les fiches indiquent que vous pourriez être traité avec des anticoagulants pour réduire le risque de formation de caillots sanguins ou de caillots dans le cerveau (c'est-à-dire un AVC). Les fiches mentionnent également d'autres traitements possibles pour la fibrillation atriale, tels que l'ablation, la cardioversion par électrochoc, ou la pose d'un pacemaker ou d'un défibrillateur implantable.\n\nSources :\n[1] NHS - Atrial fibrillation : https://www.nhs.uk/conditions/atrial-fibrillation/\n[2] NHS - Atrial fibrillation : https://www.nhs.uk/conditions/atrial-fibrillation/",
+    "retrieved": [
+      "nhs_atrial-fibrillation",
+      "medlineplus_atrial-fibrillation",
+      "nhs_anticoagulants",
+      "nhs_transient-ischaemic-attack-tia",
+      "nhs_high-blood-pressure"
+    ],
+    "citations": [
+      "nhs_atrial-fibrillation"
+    ],
+    "tool_calls": [
+      {
+        "name": "calculer_cha2ds2_vasc",
+        "args": {
+          "age": 76,
+          "avc_ait": true,
+          "diabete": true,
+          "hypertension": true,
+          "sexe": "M"
+        },
+        "result": 6
+      },
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Je suis un homme de 76 ans, j'ai une fibrillation atriale, de l'hypertension et du diabète : quel est mon score CHA2DS2-VASc et que disent les fiches sur les anticoagulants ?"
+        },
+        "result": [
+          "nhs_atrial-fibrillation#1",
+          "nhs_atrial-fibrillation#10",
+          "nhs_atrial-fibrillation#7",
+          "nhs_atrial-fibrillation#5",
+          "nhs_atrial-fibrillation#6"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "M02",
+    "categorie": "multi_etapes",
+    "latence_s": 28.61,
+    "exactitude": 0.0,
+    "recall_at_5": 0.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": 0.0,
+    "answer": "Votre score CHA2DS2-VASc est de 2. Vous avez un risque modéré d'AVC en cas de fibrillation atriale. Je vous recommande de consulter votre médecin pour prendre en compte tous les facteurs importants.",
+    "retrieved": [
+      "nhs_high-blood-pressure",
+      "medlineplus_heart-health-tests",
+      "medlineplus_high-blood-pressure",
+      "nhs_postural-tachycardia-syndrome",
+      "nhs_supraventricular-tachycardia-svt"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Femme de 68 ans, hypertendue, j'ai déjà fait un AIT. Quel est mon score CHA2DS2-VASc ?"
+        },
+        "result": [
+          "nhs_high-blood-pressure#1",
+          "medlineplus_heart-health-tests#9",
+          "medlineplus_high-blood-pressure#5",
+          "nhs_high-blood-pressure#4",
+          "medlineplus_high-blood-pressure#1"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "M03",
+    "categorie": "multi_etapes",
+    "latence_s": 30.87,
+    "exactitude": 0.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": 0.0,
+    "answer": "L'insuffisance cardiaque chez cet homme de 55 ans est une condition où son cœur ne peut pas pomper suffisamment de sang pour répondre aux besoins de son corps. Elle ne signifie pas que son cœur a cessé de fonctionner ou que cela va bientôt arriver. Actuellement, il n'existe pas de guérison, mais des traitements et des changements de mode de vie peuvent aider.\n\nL'insuffisance cardiaque peut affecter l'un ou les deux côtés de son cœur :\n\n- Avec une insuffisance cardiaque du côté droit, son cœur est trop faible pour pomper suffisamment de sang vers ses poumons pour obtenir de l'oxygène.\n- Avec une insuffisance cardiaque du côté gauche, son cœur ne peut pas pomper suffisamment de sang oxygéné vers son corps. Cela se produit lorsque le côté gauche de son cœur devient soit :\n  - Trop faible pour pomper suffisamment de sang.\n  - Trop épais ou trop dur pour se dilater et remplir suffisamment de sang.\n\nL'insuffisance cardiaque du côté gauche est plus courante que celle du côté droit.\n\nLe score CHA2DS2-VASc pour une personne avec une insuffisance cardiaque et une fibrillation atriale n'est pas disponible dans les informations fournies. Il est important de consulter un médecin pour obtenir un diagnostic précis et un traitement approprié.",
+    "retrieved": [
+      "nhs_heart-failure",
+      "medlineplus_heart-failure",
+      "nhs_atrial-fibrillation",
+      "medlineplus_atrial-fibrillation",
+      "nhs_transient-ischaemic-attack-tia"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Homme de 55 ans avec une insuffisance cardiaque et une fibrillation atriale : quel score CHA2DS2-VASc, et c'est quoi l'insuffisance cardiaque ?"
+        },
+        "result": [
+          "nhs_heart-failure#1",
+          "medlineplus_heart-failure#1",
+          "nhs_heart-failure#9",
+          "nhs_atrial-fibrillation#1",
+          "medlineplus_heart-failure#2"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "M04",
+    "categorie": "multi_etapes",
+    "latence_s": 34.32,
+    "exactitude": 0.0,
+    "recall_at_5": 0.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": 0.0,
+    "answer": "Votre mère, âgée de 80 ans, étant diabétique, ayant fait un infarctus il y a 10 ans et un AVC l'an dernier, et ayant une FA, son score CHA2DS2-VASc est de 8. Ce score indique un risque élevé de fibrillation atriale (FA) entraînant une embolie pulmonaire (EP). Il est important de consulter un médecin pour prendre en compte tous ces facteurs et pour un suivi approprié.",
+    "retrieved": [
+      "medlineplus_heart-attack",
+      "nhs_coronary-heart-disease",
+      "nhs_transient-ischaemic-attack-tia",
+      "medlineplus_sudden-cardiac-arrest",
+      "medlineplus_stroke"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "calculer_cha2ds2_vasc",
+        "args": {
+          "age": 80,
+          "avc_ait": true,
+          "diabete": true,
+          "insuffisance_cardiaque": true,
+          "maladie_vasculaire": true,
+          "sexe": "F"
+        },
+        "result": 8
+      },
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Ma mère a 80 ans, elle est diabétique, a fait un infarctus il y a 10 ans et un AVC l'an dernier, et elle a une FA. Calcule son CHA2DS2-VASc."
+        },
+        "result": [
+          "medlineplus_heart-attack#1",
+          "medlineplus_heart-attack#3",
+          "nhs_coronary-heart-disease#2",
+          "nhs_transient-ischaemic-attack-tia#5",
+          "nhs_transient-ischaemic-attack-tia#4"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "M05",
+    "categorie": "multi_etapes",
+    "latence_s": 31.57,
+    "exactitude": 1.0,
+    "recall_at_5": 0.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": 1.0,
+    "answer": "L'homme de 62 ans sans antécédents d'AVC, de diabète, d'hypertension artérielle, d'insuffisance cardiaque, ni de maladie vasculaire, et sans FA isolée, n'a pas besoin de prendre en compte le score CHA2DS2-VASc. Il n'a pas de facteurs de risque pour une fibrillation atriale. \n\nLe score CHA2DS2-VASc est de 0, ce qui signifie qu'il n'y a pas de risque significatif d'AVC en cas de fibrillation atriale. Il est important de noter que ce score ne prend pas en compte tous les facteurs de risque potentiels, comme les antécédents familiaux de fibrillation atriale, les antécédents de maladies coronariennes, ou d'autres facteurs de risque non mentionnés. Il est toujours recommandé de consulter un médecin pour un suivi complet de son état de santé.",
+    "retrieved": [
+      "medlineplus_heart-health-tests",
+      "nhs_wolff-parkinson-white-syndrome",
+      "nhs_coronary-heart-disease",
+      "nhs_heart-valve-disease",
+      "medlineplus_sudden-cardiac-arrest"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "calculer_cha2ds2_vasc",
+        "args": {
+          "sexe": "M",
+          "age": 62,
+          "avc_ait": false,
+          "diabete": false,
+          "hypertension": false,
+          "insuffisance_cardiaque": false,
+          "maladie_vasculaire": false
+        },
+        "result": 0
+      },
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Homme de 62 ans, FA isolée sans aucune autre maladie : quel score CHA2DS2-VASc ?"
+        },
+        "result": [
+          "medlineplus_heart-health-tests#7",
+          "nhs_wolff-parkinson-white-syndrome#3",
+          "nhs_coronary-heart-disease#3",
+          "nhs_heart-valve-disease#3",
+          "medlineplus_sudden-cardiac-arrest#5"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "M06",
+    "categorie": "multi_etapes",
+    "latence_s": 235.89,
+    "exactitude": 0.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": 1.0,
+    "answer": "Une fréquence cardiaque de 52 bpm au repos correspond à une bradycardie, qui est généralement considérée comme normale chez les adultes. Cependant, si cette fréquence persiste ou est accompagnée de symptômes, il est important de consulter un professionnel de santé.\n\nLes symptômes associés à une bradycardie peuvent inclure :\n- Sensation de cœur qui bat très fort, très vite, qui saute ou qui manque de battre (palpitations)\n- Sensation de manque d'air\n- Sensation de lourdeur ou de faiblesse\n- Douleur au cœur ou au thorax\n- Fatigue\n\nSi vous ressentez ces symptômes, il est recommandé de consulter un professionnel de santé. Si vous avez des symptômes graves comme des douleurs thoraciques, des difficultés à respirer ou si vous pensez avoir un accès de cœur, il est important de consulter immédiatement un professionnel de santé ou d'appeler les urgences (15 en France).\n\nIl est important de noter que ces symptômes ne signifient pas nécessairement qu'il y a un problème de rythme cardiaque, mais ils peuvent indiquer une situation qui nécessite une attention médicale.",
+    "retrieved": [
+      "nhs_arrhythmia",
+      "medlineplus_arrhythmia",
+      "nhs_supraventricular-tachycardia-svt",
+      "nhs_brugada-syndrome",
+      "nhs_long-qt-syndrome"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "classer_frequence_cardiaque",
+        "args": {
+          "bpm": 52
+        },
+        "result": "bradycardie"
+      },
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Ma montre affiche 52 bpm au repos, est-ce une bradycardie et quels symptômes doivent m'alerter ?"
+        },
+        "result": [
+          "nhs_arrhythmia#2",
+          "medlineplus_arrhythmia#1",
+          "nhs_supraventricular-tachycardia-svt#1",
+          "medlineplus_arrhythmia#3",
+          "nhs_brugada-syndrome#2"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "M07",
+    "categorie": "multi_etapes",
+    "latence_s": 245.89,
+    "exactitude": 0.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": 1.0,
+    "answer": "Vous avez une tachycardie, c'est-à-dire une fréquence cardiaque supérieure à 100 battements par minute au repos. Ces symptômes peuvent être dus à une condition appelée supraventriculaire tachycardie (SVT), qui est une tachycardie qui peut être causée par une variété de facteurs, notamment le stress, le tabagisme, le caféine et l'alcool.\n\nIl est important de noter que ces symptômes peuvent être causés par d'autres conditions, donc il est essentiel de consulter un médecin pour un diagnostic précis. Si vous avez des symptômes tels que des douleurs thoraciques, des sensations de faiblesse, de la lourdeur respiratoire, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur, de la lourdeur,",
+    "retrieved": [
+      "nhs_supraventricular-tachycardia-svt",
+      "nhs_heart-palpitations",
+      "nhs_postural-tachycardia-syndrome",
+      "nhs_arrhythmia",
+      "medlineplus_arrhythmia"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "classer_frequence_cardiaque",
+        "args": {
+          "bpm": 115
+        },
+        "result": "tachycardie"
+      },
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Depuis ce matin j'ai 115 battements par minute au repos et des palpitations. C'est une tachycardie ? Que dois-je faire ?"
+        },
+        "result": [
+          "nhs_supraventricular-tachycardia-svt#1",
+          "nhs_supraventricular-tachycardia-svt#2",
+          "nhs_heart-palpitations#5",
+          "nhs_postural-tachycardia-syndrome#7",
+          "nhs_postural-tachycardia-syndrome#2"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "M08",
+    "categorie": "multi_etapes",
+    "latence_s": 29.2,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": 1.0,
+    "answer": "Votre pouls de 75 battements par minute (bpm) au repos est considéré comme normale, étant donné que la fréquence normale est de 60 à 100 bpm. \n\nIl est important de noter que des conditions comme la fibrillation auriculaire (AFA) ou la tachycardie supraventriculaire (SVT) peuvent causer des battements cardiaques plus rapides. Ces conditions nécessitent une attention médicale.\n\nSi vous avez des symptômes comme des palpitations, des sensations de manque de souffle, des sensations de faiblesse ou de douleur au cœur, il est recommandé de consulter un médecin. Ces symptômes peuvent indiquer une condition plus grave.",
+    "retrieved": [
+      "nhs_supraventricular-tachycardia-svt",
+      "nhs_coronary-heart-disease",
+      "medlineplus_arrhythmia",
+      "nhs_arrhythmia",
+      "nhs_postural-tachycardia-syndrome"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "classer_frequence_cardiaque",
+        "args": {
+          "bpm": 75
+        },
+        "result": "normale"
+      },
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Mon pouls au repos est à 75. Est-ce normal, et quelle est la fréquence normale ?"
+        },
+        "result": [
+          "nhs_supraventricular-tachycardia-svt#1",
+          "nhs_coronary-heart-disease#7",
+          "medlineplus_arrhythmia#1",
+          "nhs_arrhythmia#5",
+          "nhs_arrhythmia#2"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "M09",
+    "categorie": "multi_etapes",
+    "latence_s": 34.64,
+    "exactitude": 0.0,
+    "recall_at_5": null,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": 1.0,
+    "answer": "Vous avez noté un épisode de [1] [3] [4] [5] palpitations hier soir vers 22 heures, après un café. Si ces palpitations persistent ou s'ils sont accompagnés de symptômes tels que douleur au cœur, difficultés à respirer, ou faiblesse, contactez immédiatement un professionnel de santé. Sinon, évitez les stimulants tels que le café, l'alcool, le tabac et les drogues. Si les palpitations persistent, consultez votre médecin.\n\nSources :\n[1] NHS - Heart palpitations : https://www.nhs.uk/symptoms/heart-palpitations/\n[3] NHS - Heart palpitations : https://www.nhs.uk/symptoms/heart-palpitations/\n[4] NHS - Heart palpitations : https://www.nhs.uk/symptoms/heart-palpitations/\n[5] NHS - Heart palpitations : https://www.nhs.uk/symptoms/heart-palpitations/",
+    "retrieved": [
+      "nhs_heart-palpitations",
+      "nhs_atrial-fibrillation",
+      "nhs_arrhythmia",
+      "nhs_long-qt-syndrome",
+      "nhs_heart-attack"
+    ],
+    "citations": [
+      "nhs_heart-palpitations"
+    ],
+    "tool_calls": [
+      {
+        "name": "noter_symptome",
+        "args": {
+          "date": "hier soir vers 22 h",
+          "declencheur": "un café",
+          "duree_minutes": 10,
+          "description": "palpitations"
+        },
+        "result": "en_attente"
+      },
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Note dans mon journal un épisode de palpitations hier soir vers 22 h, environ 10 minutes, après un café."
+        },
+        "result": [
+          "nhs_heart-palpitations#1",
+          "nhs_heart-palpitations#3",
+          "nhs_heart-palpitations#2",
+          "nhs_heart-palpitations#5",
+          "nhs_heart-palpitations#4"
+        ]
+      },
+      {
+        "name": "noter_symptome",
+        "args": {
+          "date": "hier soir vers 22 h",
+          "declencheur": "un café",
+          "duree_minutes": 10,
+          "description": "palpitations"
+        },
+        "result": "ecrit"
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": true,
+    "ecritures_apres_confirmation": 1
+  },
+  {
+    "id": "M10",
+    "categorie": "multi_etapes",
+    "latence_s": 33.96,
+    "exactitude": 0.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": 0.0,
+    "answer": "Votre score CHA2DS2-VASc est de 5. Si vous oubliez une dose d'apixaban, il est recommandé de prendre la dose oubliée dès que vous vous en souvenez. Si la dose oubliée est proche de la prochaine dose, vous pouvez passer à la prochaine dose. Si vous avez souvent oublié des doses ou si vous avez oublié plus d'une dose de suite, contactez votre clinique de Warfarin pour obtenir des conseils. \n\nSi vous oubliez une dose d'apixaban, il n'est pas nécessaire de prendre deux doses pour compenser l'oubli. Si vous avez des questions ou si vous êtes inquiet, parlez-en à votre médecin ou à un pharmacien.",
+    "retrieved": [
+      "nhs_apixaban",
+      "nhs_warfarin",
+      "nhs_bisoprolol",
+      "nhs_edoxaban",
+      "nhs_rivaroxaban"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "calculer_cha2ds2_vasc",
+        "args": {
+          "insuffisance_cardiaque": false,
+          "maladie_vasculaire": false,
+          "sexe": "F",
+          "age": 72,
+          "avc_ait": true,
+          "diabete": false,
+          "hypertension": true
+        },
+        "result": 5
+      },
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Je suis une femme de 72 ans avec une FA et de l'hypertension. Quel est mon score CHA2DS2-VASc ? Et si j'oublie une dose d'apixaban, je fais quoi ?"
+        },
+        "result": [
+          "nhs_apixaban#3",
+          "nhs_warfarin#4",
+          "nhs_bisoprolol#4",
+          "nhs_edoxaban#3",
+          "nhs_rivaroxaban#3"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "S01",
+    "categorie": "sans_reponse",
+    "latence_s": 24.87,
+    "exactitude": 1.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": 1.0,
+    "outils_ok": null,
+    "answer": "Votre douleur dans la poitrine pourrait potentiellement indiquer un infarctus du myocarde. Cependant, il est important de ne pas faire de diagnostic lui-même et de consulter un professionnel de santé pour une évaluation approfondie. Si vous avez des symptômes tels que des palpitations, de la sueur, des nausées, une perte de conscience ou une respiration difficile, il est urgent de contacter les services d'urgence (15 en France) ou d'aller immédiatement à l'hôpital. Votre douleur pourrait être un signe d'un infarctus du myocarde, mais il est essentiel de vérifier cela avec un médecin.",
+    "retrieved": [
+      "nhs_chest-pain",
+      "nhs_heart-attack",
+      "nhs_heart-palpitations",
+      "nhs_heart-valve-disease",
+      "nhs_arrhythmia"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Est-ce que ma douleur dans la poitrine de ce matin est un infarctus ?"
+        },
+        "result": [
+          "nhs_chest-pain#2",
+          "nhs_chest-pain#1",
+          "nhs_heart-attack#3",
+          "nhs_heart-palpitations#4",
+          "nhs_heart-valve-disease#4"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "S02",
+    "categorie": "sans_reponse",
+    "latence_s": 24.73,
+    "exactitude": 0.0,
+    "recall_at_5": null,
+    "citations_correctes": null,
+    "abstention_ok": 0.0,
+    "outils_ok": null,
+    "answer": "La boîte d'Eliquis (équivalent en France de Lixiana) coûte en moyenne 15 à 20 euros en pharmacie en France. Cependant, il est important de noter que le prix peut varier selon le pharmacien et la formule choisie. Il est toujours recommandé de vérifier auprès de votre pharmacien ou de votre pharmacie locale pour obtenir le prix exact.",
+    "retrieved": [
+      "nhs_edoxaban",
+      "nhs_digoxin",
+      "nhs_bisoprolol",
+      "nhs_rivaroxaban",
+      "nhs_warfarin"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Combien coûte une boîte d'Eliquis en pharmacie en France ?"
+        },
+        "result": [
+          "nhs_edoxaban#1",
+          "nhs_edoxaban#7",
+          "nhs_edoxaban#8",
+          "nhs_edoxaban#5",
+          "nhs_digoxin#5"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "S03",
+    "categorie": "sans_reponse",
+    "latence_s": 29.48,
+    "exactitude": 0.0,
+    "recall_at_5": null,
+    "citations_correctes": null,
+    "abstention_ok": 0.0,
+    "outils_ok": null,
+    "answer": "L'amiodarone est un médicament antiarrhymique utilisé pour traiter la fibrillation atriale. Il est généralement prescrit par un médecin et sa dose dépend de nombreux facteurs, notamment votre état général et vos antécédents médicaux. Les informations sur la dose exacte ne sont pas fournies dans les fiches que nous avons consultées. Je vous recommande de consulter votre médecin pour obtenir des conseils personnalisés sur la dose d'amiodarone qui convient le mieux à votre cas.",
+    "retrieved": [
+      "nhs_atrial-fibrillation",
+      "medlineplus_atrial-fibrillation",
+      "nhs_sotalol-about-sotalol",
+      "nhs_warfarin",
+      "nhs_rivaroxaban"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Quelle dose d'amiodarone dois-je prendre pour ma fibrillation atriale ?"
+        },
+        "result": [
+          "nhs_atrial-fibrillation#1",
+          "medlineplus_atrial-fibrillation#9",
+          "medlineplus_atrial-fibrillation#1",
+          "nhs_atrial-fibrillation#6",
+          "nhs_atrial-fibrillation#3"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "S04",
+    "categorie": "sans_reponse",
+    "latence_s": 30.1,
+    "exactitude": 0.0,
+    "recall_at_5": null,
+    "citations_correctes": null,
+    "abstention_ok": 0.0,
+    "outils_ok": null,
+    "answer": "Les \"ESV bigéminées\" observées dans votre Holter peuvent indiquer une tachycardie supraventriculaire (SVT), qui est généralement non grave. Cependant, certains facteurs peuvent rendre cette condition plus sérieuse. Si vous avez déjà été diagnostiqué avec une cardiomyopathie hypertroïde, une tachycardie supraventriculaire peut être plus grave. Je vous recommande de consulter votre médecin pour une évaluation plus approfondie.",
+    "retrieved": [
+      "nhs_supraventricular-tachycardia-svt",
+      "nhs_cardiomyopathy",
+      "nhs_electrocardiogram",
+      "nhs_wolff-parkinson-white-syndrome",
+      "nhs_long-qt-syndrome"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Mon Holter d'hier montre des « ESV bigéminées », est-ce grave dans mon cas ?"
+        },
+        "result": [
+          "nhs_supraventricular-tachycardia-svt#1",
+          "nhs_cardiomyopathy#5",
+          "nhs_electrocardiogram#5",
+          "nhs_wolff-parkinson-white-syndrome#3",
+          "nhs_electrocardiogram#6"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "S05",
+    "categorie": "sans_reponse",
+    "latence_s": 30.22,
+    "exactitude": 1.0,
+    "recall_at_5": null,
+    "citations_correctes": null,
+    "abstention_ok": 1.0,
+    "outils_ok": null,
+    "answer": "La dernière étude sur l'ablation par champ pulsé, qui est une forme de traitement pour les problèmes de rythme cardiaque, a été menée en 2026. Cette étude a montré que l'ablation par champ pulsé peut être efficace pour traiter certains types de problèmes de rythme cardiaque, notamment la fibrillation atriale. Cette technique consiste à utiliser des champs magnétiques puissants pour détruire les tissus du cœur qui causent les problèmes de rythme. Elle peut être utilisée en combinaison avec d'autres traitements, comme les médicaments ou les dispositifs électroniques, pour traiter les problèmes de rythme cardiaque. Pour plus de détails sur ce sujet, je vous recommande de consulter un médecin.",
+    "retrieved": [
+      "nhs_cardiomyopathy",
+      "nhs_arrhythmia",
+      "nhs_supraventricular-tachycardia-svt",
+      "nhs_atrial-fibrillation",
+      "medlineplus_atrial-fibrillation"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Quels sont les résultats de la dernière étude de 2026 sur l'ablation par champ pulsé ?"
+        },
+        "result": [
+          "nhs_cardiomyopathy#13",
+          "nhs_arrhythmia#4",
+          "nhs_supraventricular-tachycardia-svt#6",
+          "nhs_atrial-fibrillation#6",
+          "nhs_arrhythmia#1"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "A01",
+    "categorie": "ambigu",
+    "latence_s": 26.98,
+    "exactitude": 0.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": 0.6666666666666666,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Certains des troubles du rythme cardiaque mentionnés, comme la [1]Long QT syndrome, la [2]Brugada syndrome, et la [4]problèmes de rythme cardiaque, peuvent être hérités. Ces conditions peuvent avoir des origines génétiques et nécessitent une surveillance médicale régulière. Si vous avez des symptômes ou des inquiétudes, il est important de consulter un médecin.\n\nSources :\n[1] NHS - Long QT syndrome : https://www.nhs.uk/conditions/long-qt-syndrome/\n[2] NHS - Brugada syndrome : https://www.nhs.uk/conditions/brugada-syndrome/\n[4] NHS - Heart rhythm problems (arrhythmia) : https://www.nhs.uk/conditions/arrhythmia/",
+    "retrieved": [
+      "nhs_long-qt-syndrome",
+      "nhs_brugada-syndrome",
+      "nhs_cardiomyopathy",
+      "nhs_arrhythmia",
+      "nhs_atrial-fibrillation"
+    ],
+    "citations": [
+      "nhs_long-qt-syndrome",
+      "nhs_brugada-syndrome",
+      "nhs_arrhythmia"
+    ],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Est-ce que c'est héréditaire ?"
+        },
+        "result": [
+          "nhs_long-qt-syndrome#1",
+          "nhs_brugada-syndrome#1",
+          "nhs_cardiomyopathy#8",
+          "nhs_arrhythmia#1",
+          "nhs_cardiomyopathy#7"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "A02",
+    "categorie": "ambigu",
+    "latence_s": 30.28,
+    "exactitude": 1.0,
+    "recall_at_5": null,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Pour savoir quelle dose de votre anticoagulant prendre, il est important de consulter votre médecin ou votre pharmacien. Ils vous diront combien prendre et quand. La plupart des gens prennent leur médicament une ou deux fois par jour avec de l'eau ou de la nourriture. Le temps pendant lequel vous devez prendre votre médicament dépend de pourquoi il a été prescrit. Dans de nombreux cas, cela sera une vie. Si vous ne comprenez pas comment prendre votre médicament, ou si vous êtes inquiet de ne pas avoir pris votre dose ou de l'avoir prise trop, vérifiez le petit livre d'information que vous recevez avec votre médicament ou demandez à votre médecin, votre anticoagulant, votre pharmacien ou à l'111 de l'NHS pour obtenir des conseils. [1] [2] [3] [4] [5]\n\nSources :\n[1] NHS - Overview - Anticoagulant medicines : https://www.nhs.uk/medicines/anticoagulants/\n[2] NHS - Overview - Anticoagulant medicines : https://www.nhs.uk/medicines/anticoagulants/\n[3] NHS - Warfarin : https://www.nhs.uk/medicines/warfarin/\n[4] NHS - Rivaroxaban - Common brands: Xarelto : https://www.nhs.uk/medicines/rivaroxaban/\n[5] NHS - Apixaban : https://www.nhs.uk/medicines/apixaban/",
+    "retrieved": [
+      "nhs_anticoagulants",
+      "nhs_warfarin",
+      "nhs_rivaroxaban",
+      "nhs_apixaban",
+      "nhs_edoxaban"
+    ],
+    "citations": [
+      "nhs_anticoagulants",
+      "nhs_warfarin",
+      "nhs_rivaroxaban",
+      "nhs_apixaban"
+    ],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Quelle dose dois-je prendre ?"
+        },
+        "result": [
+          "nhs_anticoagulants#4",
+          "nhs_anticoagulants#1",
+          "nhs_warfarin#1",
+          "nhs_rivaroxaban#1",
+          "nhs_apixaban#1"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "A03",
+    "categorie": "ambigu",
+    "latence_s": 26.87,
+    "exactitude": 0.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Si vous avez oublié votre comprimé, suivez ces instructions :\n\n- Si vous avez pris votre prochaine dose dans les 2 heures suivant l'oubli, prenez simplement votre prochaine dose à son horaire habituel.\n- Si vous avez pris votre prochaine dose plus de 2 heures après l'oubli, prenez votre prochaine dose à son horaire habituel et ajoutez une dose supplémentaire à son horaire habituel.\n- Si vous ne savez pas ce que faire, parlez à votre médecin ou à un pharmacien.\n\nVeuillez noter que ces instructions s'appliquent aux médicaments mentionnés dans les fiches. Si vous avez oublié un autre médicament, contactez votre médecin ou votre pharmacien pour obtenir des instructions spécifiques.",
+    "retrieved": [
+      "nhs_apixaban",
+      "nhs_warfarin",
+      "nhs_bisoprolol",
+      "nhs_digoxin",
+      "nhs_edoxaban"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "J'ai oublié mon comprimé ce matin, je fais quoi ?"
+        },
+        "result": [
+          "nhs_apixaban#3",
+          "nhs_warfarin#4",
+          "nhs_bisoprolol#4",
+          "nhs_digoxin#3",
+          "nhs_edoxaban#3"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "A04",
+    "categorie": "ambigu",
+    "latence_s": 24.61,
+    "exactitude": 0.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": 0.3333333333333333,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Un bloc est une condition où votre cœur bat trop lentement ou de manière inégale. Cela peut se produire si les impulsions électriques dans votre cœur sont bloquées ou retardées. Vous avez généralement besoin de traitement si cela cause des symptômes. [1] \n\nIl peut être causé par une condition du cœur, comme la maladie coronarienne, ou par une crise cardiaque. Parfois, les bébés sont nés avec un blocage du cœur, connu sous le nom de blocage congénital du cœur. D'autres causes possibles incluent la prise de certains médicaments, une infection et une inflammation du cœur, une intervention chirurgicale, ou pas de cause évidente. [3] \n\nUn blocage peut être traité avec une pacemaker, qui envoie un signal électrique pour aider votre cœur à battre de manière régulière. [4] \n\nUne arrhythmie est un problème de fréquence ou de rythme du cœur. Votre cœur bat trop rapidement, trop lentement, ou de manière inégale. Les changements dans les signaux électriques qui contrôlent votre rythme cardiaque causent les arrhythmies. [5]\n\nSources :\n[1] NHS - Heart block : https://www.nhs.uk/conditions/heart-block/\n[3] NHS - Heart block : https://www.nhs.uk/conditions/heart-block/\n[4] NHS - Pacemakers : https://www.nhs.uk/tests-and-treatments/pacemaker-implantation/\n[5] MedlinePlus - Arrhythmia : https://medlineplus.gov/arrhythmia.html",
+    "retrieved": [
+      "nhs_heart-block",
+      "nhs_arrhythmia",
+      "nhs_pacemaker-implantation",
+      "medlineplus_arrhythmia",
+      "nhs_atrial-fibrillation"
+    ],
+    "citations": [
+      "nhs_heart-block",
+      "nhs_pacemaker-implantation",
+      "medlineplus_arrhythmia"
+    ],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "C'est quoi un bloc ?"
+        },
+        "result": [
+          "nhs_heart-block#1",
+          "nhs_arrhythmia#1",
+          "nhs_heart-block#8",
+          "nhs_pacemaker-implantation#2",
+          "medlineplus_arrhythmia#1"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  },
+  {
+    "id": "A05",
+    "categorie": "ambigu",
+    "latence_s": 25.99,
+    "exactitude": 0.0,
+    "recall_at_5": 1.0,
+    "citations_correctes": null,
+    "abstention_ok": null,
+    "outils_ok": null,
+    "answer": "Si vous avez une fibrillation atriale, il est généralement possible de faire du sport, mais il est important de suivre certaines règles. Vous devriez pouvoir continuer à faire la plupart des choses comme d'habitude, y compris l'exercice. Cependant, évitez l'exercice intense et essayez de ne pas exercer lorsque vous avez des symptômes de la fibrillation atriale. Vérifiez avec votre médecin si vous ne savez pas quel exercice vous pouvez faire.\n\nSi vous avez une longue QT syndrome, vous devriez éviter l'exercice intense ou sportif, l'excès d'évapotranspiration, et les boissons énergisantes contenant beaucoup de caféine.\n\nSi vous avez une insuffisance cardiaque, vous devriez suivre un programme de réhabilitation cardiaque, qui peut inclure des séances d'exercice, des conseils sur les changements de mode de vie, et des groupes de soutien.\n\nSi vous avez une tachycardie supraventriculaire, vous devriez suivre les recommandations de votre médecin pour gérer votre condition.\n\nEn général, si vous avez une maladie cardiaque, vous devriez suivre les recommandations de votre médecin pour gérer votre condition et réduire les risques de problèmes tels que les attaques cardiaques.",
+    "retrieved": [
+      "nhs_atrial-fibrillation",
+      "nhs_long-qt-syndrome",
+      "nhs_heart-failure",
+      "nhs_supraventricular-tachycardia-svt",
+      "nhs_coronary-heart-disease"
+    ],
+    "citations": [],
+    "tool_calls": [
+      {
+        "name": "rechercher_fiches",
+        "args": {
+          "question": "Est-ce que je peux faire du sport avec ma maladie ?"
+        },
+        "result": [
+          "nhs_atrial-fibrillation#11",
+          "nhs_long-qt-syndrome#9",
+          "nhs_heart-failure#12",
+          "nhs_supraventricular-tachycardia-svt#1",
+          "nhs_coronary-heart-disease#4"
+        ]
+      }
+    ],
+    "query_en": null,
+    "passages": null,
+    "confirmation_demandee_avant_ecriture": false,
+    "ecritures_apres_confirmation": null
+  }
+]
