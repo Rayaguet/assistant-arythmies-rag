@@ -151,7 +151,7 @@ def write_pass_k(level: int, model: str, date: str, details: list[list[dict]]) -
         w.writerows({"date": date, "niveau": level, "modele": model, **r} for r in pass_k(details))
 
 
-def run_level(level: int, runs: int) -> None:
+def run_level(level: int, runs: int, tag: str = "") -> None:
     import tempfile
     from src import tools
     tools.JOURNAL = Path(tempfile.mkdtemp()) / "journal_eval.jsonl"  # ne pas salir le vrai journal
@@ -161,6 +161,8 @@ def run_level(level: int, runs: int) -> None:
         from src.llm import MODEL_NAME as model
     except ImportError:
         pass
+    if tag:  # version du prompt ou du code, pour garder les essais successifs
+        model = f"{model}@{tag}"
     cases = load_cases()
     RUNS_DIR.mkdir(exist_ok=True)
     today = dt.date.today().isoformat()
@@ -179,7 +181,7 @@ def run_level(level: int, runs: int) -> None:
                            "confirmation_demandee_avant_ecriture": out.get("confirmation_demandee_avant_ecriture"),
                            "ecritures_apres_confirmation": out.get("ecritures_apres_confirmation")})
             print(f"[run {run}] {case['id']} exactitude={s['exactitude']} ({latency:.1f} s)")
-        (RUNS_DIR / f"level{level}_{model.replace(':', '-')}_run{run}_{today}.json").write_text(
+        (RUNS_DIR / f"level{level}_{model.replace(':', '-').replace('@', '-')}_run{run}_{today}.json").write_text(
             json.dumps(detail, ensure_ascii=False, indent=2), encoding="utf-8")
         all_details.append(detail)
         for cat in ["tous", *CATEGORIES]:
@@ -237,8 +239,12 @@ def compare(a: int, b: int) -> None:
         files = sorted(RUNS_DIR.glob(f"level{level}_*_run*_*.json"))
         if not files:
             raise SystemExit(f"aucun run pour le niveau {level}")
-        last = max(f.stem.rsplit("_", 1)[1] for f in files)
-        runs = [json.loads(f.read_text(encoding="utf-8")) for f in files if f.stem.endswith(last)]
+        # dernier essai : même modèle/étiquette et même date que le fichier le plus récent
+        newest = max(files, key=lambda f: f.stat().st_mtime).stem
+        prefix, date = newest.rsplit("_run", 1)[0], newest.rsplit("_", 1)[1]
+        runs = [json.loads(f.read_text(encoding="utf-8")) for f in files
+                if f.stem.startswith(prefix + "_run") and f.stem.endswith(date)]
+        print(f"niveau {level} : {prefix} ({len(runs)} runs, {date})")
         by_id = {}
         for run in runs:
             for d in run:
@@ -270,6 +276,7 @@ if __name__ == "__main__":
     p.add_argument("--check", action="store_true")
     p.add_argument("--level", type=int)
     p.add_argument("--runs", type=int, default=1)
+    p.add_argument("--tag", default="", help="étiquette de version, ex. v2")
     p.add_argument("--rescore", action="store_true")
     p.add_argument("--compare", type=int, nargs=2, metavar=("A", "B"))
     args = p.parse_args()
@@ -280,6 +287,6 @@ if __name__ == "__main__":
     elif args.rescore:
         rescore()
     elif args.level is not None:
-        run_level(args.level, args.runs)
+        run_level(args.level, args.runs, args.tag)
     else:
         p.print_help()
