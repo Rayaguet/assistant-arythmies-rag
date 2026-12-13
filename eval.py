@@ -230,15 +230,53 @@ def rescore() -> None:
     print(f"{len(rows)} lignes réécrites dans {RESULTS.name}")
 
 
+def compare(a: int, b: int) -> None:
+    """Compare deux niveaux cas par cas (dernière date disponible pour chacun) :
+    cas améliorés / dégradés, Recall@5, exactitude et latence moyennes."""
+    def load(level):
+        files = sorted(RUNS_DIR.glob(f"level{level}_*_run*_*.json"))
+        if not files:
+            raise SystemExit(f"aucun run pour le niveau {level}")
+        last = max(f.stem.rsplit("_", 1)[1] for f in files)
+        runs = [json.loads(f.read_text(encoding="utf-8")) for f in files if f.stem.endswith(last)]
+        by_id = {}
+        for run in runs:
+            for d in run:
+                by_id.setdefault(d["id"], []).append(d)
+        return by_id
+
+    A, B = load(a), load(b)
+    better, worse = [], []
+    for cid in sorted(A):
+        pa = statistics.mean(passed(d) for d in A[cid])
+        pb = statistics.mean(passed(d) for d in B.get(cid, []) or [{"exactitude": 0}])
+        if pb > pa:
+            better.append(cid)
+        elif pb < pa:
+            worse.append(cid)
+
+    def avg(by_id, key):
+        return mean(d.get(key) for ds in by_id.values() for d in ds)
+
+    print(f"niveau {a} -> niveau {b}")
+    for key in ["exactitude", "recall_at_5", "citations_correctes", "outils_ok", "latence_s"]:
+        print(f"  {key:20s} {avg(A, key)!s:>8} -> {avg(B, key)!s:>8}")
+    print(f"  cas améliorés ({len(better)}) : {', '.join(better) or '-'}")
+    print(f"  cas dégradés  ({len(worse)}) : {', '.join(worse) or '-'}")
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("--check", action="store_true")
     p.add_argument("--level", type=int)
     p.add_argument("--runs", type=int, default=1)
     p.add_argument("--rescore", action="store_true")
+    p.add_argument("--compare", type=int, nargs=2, metavar=("A", "B"))
     args = p.parse_args()
     if args.check:
         check()
+    elif args.compare:
+        compare(*args.compare)
     elif args.rescore:
         rescore()
     elif args.level is not None:
