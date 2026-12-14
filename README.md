@@ -20,6 +20,15 @@ décrit un symptôme qu'elle vit, il l'oriente vers un médecin, ou le 15 en cas
 | 2 | Agent à 4 outils, confirmation avant `noter_symptome` — `src/level2.py`, `src/tools.py` | évalué |
 | 3 | Reranking par cross-encoder bge-reranker-v2-m3 (seul changement par rapport au niveau 2) — `src/level3.py` | en cours |
 
+## Lancer sur Google Colab (sans PC puissant)
+
+[![Ouvrir dans Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Rayaguet/assistant-arythmies-rag/blob/main/colab_demo.ipynb)
+
+Le notebook `colab_demo.ipynb` installe Ollama, qwen2.5:7b et bge-m3 sur le GPU gratuit de Colab (T4),
+construit l'index, puis propose trois options : l'interface web (lien public temporaire via cloudflared),
+une démo en une question, ou la relance de l'évaluation. Choisir d'abord *Exécution > Modifier le type d'exécution > GPU T4*.
+Mise en place : 5 à 10 minutes.
+
 ## Journal des itérations
 
 Chaque correction faite après avoir vu des résultats est notée ici (et, pour les cas de test, dans le `changelog` de `tests/cases.json`).
