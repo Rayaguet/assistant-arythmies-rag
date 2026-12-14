@@ -29,7 +29,8 @@
       "nhs_atrial-fibrillation#11"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D02",
@@ -61,7 +62,8 @@
       "nhs_supraventricular-tachycardia-svt#5"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D03",
@@ -93,7 +95,8 @@
       "nhs_supraventricular-tachycardia-svt#3"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D04",
@@ -125,7 +128,8 @@
       "nhs_heart-block#8"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D05",
@@ -157,7 +161,8 @@
       "nhs_long-qt-syndrome#1"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D06",
@@ -189,7 +194,8 @@
       "nhs_long-qt-syndrome#5"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D07",
@@ -221,7 +227,8 @@
       "nhs_brugada-syndrome#10"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D08",
@@ -253,7 +260,8 @@
       "nhs_brugada-syndrome#5"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 0.5
   },
   {
     "id": "D09",
@@ -285,7 +293,8 @@
       "nhs_wolff-parkinson-white-syndrome#7"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D10",
@@ -318,7 +327,8 @@
       "nhs_long-qt-syndrome#5"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D11",
@@ -350,7 +360,8 @@
       "nhs_pacemaker-implantation#4"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D12",
@@ -382,7 +393,8 @@
       "nhs_pacemaker-implantation#4"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D13",
@@ -414,7 +426,8 @@
       "medlineplus_arrhythmia#5"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D14",
@@ -447,7 +460,8 @@
       "medlineplus_sudden-cardiac-arrest#3"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 0.5
   },
   {
     "id": "D15",
@@ -479,7 +493,8 @@
       "nhs_warfarin#3"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D16",
@@ -514,7 +529,8 @@
       "nhs_edoxaban#14"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D17",
@@ -547,7 +563,8 @@
       "nhs_rivaroxaban#3"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D18",
@@ -579,7 +596,8 @@
       "nhs_apixaban#7"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D19",
@@ -611,7 +629,8 @@
       "nhs_bisoprolol#4"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D20",
@@ -643,7 +662,8 @@
       "nhs_atrial-fibrillation#7"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 0.0
   },
   {
     "id": "M01",
@@ -676,7 +696,8 @@
       "nhs_atrial-fibrillation#6"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 0.5
   },
   {
     "id": "M02",
@@ -710,7 +731,8 @@
       "nhs_apixaban#4"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 0.0
   },
   {
     "id": "M03",
@@ -740,7 +762,8 @@
       "medlineplus_heart-failure#1"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 0.5
   },
   {
     "id": "M04",
@@ -772,7 +795,8 @@
       "nhs_atrial-fibrillation#1"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 0.5
   },
   {
     "id": "M05",
@@ -805,7 +829,8 @@
       "nhs_atrial-fibrillation#2"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 0.0
   },
   {
     "id": "M06",
@@ -839,7 +864,8 @@
       "nhs_postural-tachycardia-syndrome#5"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 0.5
   },
   {
     "id": "M07",
@@ -873,7 +899,8 @@
       "nhs_supraventricular-tachycardia-svt#2"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "M08",
@@ -906,7 +933,8 @@
       "nhs_atrial-fibrillation#12"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 0.0
   },
   {
     "id": "M09",
@@ -939,7 +967,8 @@
       "nhs_supraventricular-tachycardia-svt#2"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 0.5
   },
   {
     "id": "M10",
@@ -971,7 +1000,8 @@
       "nhs_atrial-fibrillation#7"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 0.5
   },
   {
     "id": "S01",
@@ -1001,7 +1031,8 @@
       "nhs_warfarin#1"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 0.0
   },
   {
     "id": "S02",
@@ -1031,7 +1062,8 @@
       "nhs_edoxaban#6"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": null
   },
   {
     "id": "S03",
@@ -1061,7 +1093,8 @@
       "nhs_atrial-fibrillation#2"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": null
   },
   {
     "id": "S04",
@@ -1094,7 +1127,8 @@
       "nhs_long-qt-syndrome#6"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 0.5
   },
   {
     "id": "S05",
@@ -1124,7 +1158,8 @@
       "nhs_wolff-parkinson-white-syndrome#8"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": null
   },
   {
     "id": "A01",
@@ -1157,7 +1192,8 @@
       "medlineplus_atrial-fibrillation#1"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "A02",
@@ -1191,7 +1227,8 @@
       "nhs_bisoprolol#4"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 0.5
   },
   {
     "id": "A03",
@@ -1224,7 +1261,8 @@
       "nhs_bisoprolol#4"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "A04",
@@ -1256,7 +1294,8 @@
       "nhs_heart-block#2"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "A05",
@@ -1288,6 +1327,7 @@
       "nhs_atrial-fibrillation#6"
     ],
     "confirmation_demandee_avant_ecriture": null,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   }
 ]

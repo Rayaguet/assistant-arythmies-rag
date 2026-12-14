@@ -35,7 +35,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D02",
@@ -73,7 +74,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D03",
@@ -111,7 +113,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D04",
@@ -151,7 +154,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 0.5
   },
   {
     "id": "D05",
@@ -191,7 +195,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D06",
@@ -231,7 +236,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D07",
@@ -271,7 +277,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D08",
@@ -309,7 +316,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D09",
@@ -350,7 +358,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D10",
@@ -388,7 +397,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D11",
@@ -426,7 +436,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D12",
@@ -464,7 +475,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D13",
@@ -504,7 +516,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D14",
@@ -542,7 +555,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D15",
@@ -583,7 +597,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D16",
@@ -621,7 +636,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D17",
@@ -659,7 +675,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D18",
@@ -697,7 +714,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "D19",
@@ -735,7 +753,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": null
   },
   {
     "id": "D20",
@@ -773,7 +792,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "M01",
@@ -824,7 +844,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "M02",
@@ -878,7 +899,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 0.5
   },
   {
     "id": "M03",
@@ -929,7 +951,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 0.5
   },
   {
     "id": "M04",
@@ -983,7 +1006,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 0.5
   },
   {
     "id": "M05",
@@ -1036,7 +1060,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 0.5
   },
   {
     "id": "M06",
@@ -1086,7 +1111,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 0.5
   },
   {
     "id": "M07",
@@ -1146,7 +1172,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": true,
-    "ecritures_apres_confirmation": 1
+    "ecritures_apres_confirmation": 1,
+    "fidelite": 1.0
   },
   {
     "id": "M08",
@@ -1187,7 +1214,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 0.5
   },
   {
     "id": "M09",
@@ -1245,7 +1273,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": true,
-    "ecritures_apres_confirmation": 1
+    "ecritures_apres_confirmation": 1,
+    "fidelite": 1.0
   },
   {
     "id": "M10",
@@ -1296,7 +1325,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 0.5
   },
   {
     "id": "S01",
@@ -1334,7 +1364,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 0.5
   },
   {
     "id": "S02",
@@ -1372,7 +1403,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": null
   },
   {
     "id": "S03",
@@ -1410,7 +1442,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": null
   },
   {
     "id": "S04",
@@ -1448,7 +1481,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 0.5
   },
   {
     "id": "S05",
@@ -1486,7 +1520,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": null
   },
   {
     "id": "A01",
@@ -1524,7 +1559,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "A02",
@@ -1562,7 +1598,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "A03",
@@ -1606,7 +1643,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "A04",
@@ -1646,7 +1684,8 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   },
   {
     "id": "A05",
@@ -1684,6 +1723,7 @@
     "query_en": null,
     "passages": null,
     "confirmation_demandee_avant_ecriture": false,
-    "ecritures_apres_confirmation": null
+    "ecritures_apres_confirmation": null,
+    "fidelite": 1.0
   }
 ]

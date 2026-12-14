@@ -1,0 +1,10 @@
+date,fichier,niveau,modele,juge,n_juges,fidelite_moy
+2026-12-14,level1_qwen2.5-7b-v2_run1_2026-12-13.json,1,qwen2.5:7b@v2,qwen2.5:7b,37,0.73
+2026-12-14,level1_qwen2.5-7b-v2_run2_2026-12-13.json,1,qwen2.5:7b@v2,qwen2.5:7b,37,0.743
+2026-12-14,level1_qwen2.5-7b-v2_run3_2026-12-13.json,1,qwen2.5:7b@v2,qwen2.5:7b,37,0.73
+2026-12-14,level2_qwen2.5-7b-v3_run1_2026-12-13.json,2,qwen2.5:7b@v3,qwen2.5:7b,35,0.814
+2026-12-14,level2_qwen2.5-7b-v3_run2_2026-12-13.json,2,qwen2.5:7b@v3,qwen2.5:7b,35,0.8
+2026-12-14,level2_qwen2.5-7b-v3_run3_2026-12-13.json,2,qwen2.5:7b@v3,qwen2.5:7b,35,0.8
+2026-12-14,level3_qwen2.5-7b-v3_run1_2026-12-13.json,3,qwen2.5:7b@v3,qwen2.5:7b,36,0.861
+2026-12-14,level3_qwen2.5-7b-v3_run2_2026-12-13.json,3,qwen2.5:7b@v3,qwen2.5:7b,36,0.847
+2026-12-14,level3_qwen2.5-7b-v3_run3_2026-12-13.json,3,qwen2.5:7b@v3,qwen2.5:7b,36,0.861
