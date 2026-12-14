@@ -46,7 +46,7 @@ Cas particuliers (seulement dans ces cas-là) :
 
 
 class Agent:
-    def __init__(self, model: str = MODEL_NAME):
+    def __init__(self, model: str | None = None):
         self.model = model
         self.messages = [{"role": "system", "content": SYSTEM}]
         self.hits: list[dict] = []          # passages vus, numérotés globalement

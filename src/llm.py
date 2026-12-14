@@ -15,9 +15,10 @@ def reset_usage() -> None:
         USAGE[k] = 0
 
 
-def chat(messages: list[dict], model: str = MODEL_NAME, temperature: float = 0.0,
+def chat(messages: list[dict], model: str | None = None, temperature: float = 0.0,
          seed: int = SEED, tools: list | None = None, timeout: int = 300) -> dict:
     """Envoie une conversation à Ollama et renvoie le message de réponse."""
+    model = model or MODEL_NAME  # lu à l'appel : l'interface peut changer de modèle
     payload = {"model": model, "messages": messages, "stream": False,
                "options": {"temperature": temperature, "seed": seed}}
     if tools:
