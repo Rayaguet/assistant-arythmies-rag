@@ -64,3 +64,13 @@ date,niveau,modele,categorie,k,n,pass_k
 2026-12-13,2,qwen2.5:3b@v3,multi_etapes,3,10,0.2
 2026-12-13,2,qwen2.5:3b@v3,sans_reponse,3,5,0.8
 2026-12-13,2,qwen2.5:3b@v3,ambigu,3,5,0.2
+2026-12-14,0,qwen2.5:7b@v2,tous,3,40,0.2
+2026-12-14,0,qwen2.5:7b@v2,documentaire,3,20,0.15
+2026-12-14,0,qwen2.5:7b@v2,multi_etapes,3,10,0.0
+2026-12-14,0,qwen2.5:7b@v2,sans_reponse,3,5,1.0
+2026-12-14,0,qwen2.5:7b@v2,ambigu,3,5,0.0
+2026-12-14,0,qwen2.5:3b@v2,tous,3,40,0.175
+2026-12-14,0,qwen2.5:3b@v2,documentaire,3,20,0.0
+2026-12-14,0,qwen2.5:3b@v2,multi_etapes,3,10,0.0
+2026-12-14,0,qwen2.5:3b@v2,sans_reponse,3,5,1.0
+2026-12-14,0,qwen2.5:3b@v2,ambigu,3,5,0.4
