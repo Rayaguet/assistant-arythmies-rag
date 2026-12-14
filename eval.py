@@ -14,6 +14,7 @@ import csv
 import datetime as dt
 import importlib
 import json
+import re
 import statistics
 import time
 import unicodedata
@@ -237,6 +238,7 @@ def rescore() -> None:
         run = int(name.split("_run")[1].split("_")[0])
         date = name.rsplit("_", 1)[1]
         model = name.split("_", 1)[1].rsplit("_run", 1)[0].replace("-", ":", 1) if "_run" in name else ""
+        model = re.sub(r"-(v\d+|tokens)$", r"@\1", model)  # qwen2.5:3b-v3 -> qwen2.5:3b@v3
         detail = json.loads(path.read_text(encoding="utf-8"))
         for d in detail:
             d.update(score_case(cases[d["id"]], d))
