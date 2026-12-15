@@ -11,14 +11,59 @@ décrit un symptôme qu'elle vit, il l'oriente vers un médecin, ou le 15 en cas
 
 > Ce projet est un travail étudiant. Il ne remplace pas un avis médical.
 
+## Résultats (qwen2.5:7b, moyenne de 3 runs sur les 40 cas)
+
+| Niveau | Exactitude | Documentaire | Multi-étapes | Sans réponse | Ambigus | Recall@5 | Citations OK | Outils OK | pass^3 multi | Latence | Tokens entrée / sortie | Fidélité |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 0 · LLM seul | 0,32 | 0,15 | 0,50 | 1,00 | 0,00 | — | — | 0,00 | 0,0 | 4,0 s | 419 / 128 | — |
+| 1 · RAG | 0,57 | 0,63 | 0,60 | 0,80 | 0,00 | 1,00 | 0,77 | 0,00 | 0,0 | 8,9 s | 1 259 / 141 | 0,73 |
+| 2 · Agent | **0,74** | **0,88** | **0,80** | 0,80 | 0,00 | 1,00 | 0,62 | 0,60 | 0,5 | 12,9 s | 3 598 / 349 | 0,80 |
+| 3 · Agent + reranking | 0,72 | 0,87 | 0,70 | 0,67 | 0,20 | 1,00 | 0,68 | 0,60 | 0,5 | 28,9 s | 3 603 / 370 | **0,86** |
+
+Le tableau complet (avec qwen2.5:3b), les graphiques, la comparaison cas par cas et les erreurs commentées
+sont dans [`analyse.ipynb`](analyse.ipynb). Versions retenues : niveau 0 v2, niveau 1 v2, niveaux 2 et 3 v3
+(voir le journal des itérations). Tokens : 1 run dédié par niveau (étiquette `tokens`). Fidélité : juge qwen2.5:7b.
+
+En résumé : le RAG fait passer l'exactitude de 0,32 à 0,57 ; l'agent outillé monte à 0,74, surtout grâce
+au calcul déterministe du CHA₂DS₂-VASc ; le reranking (niveau 3) améliore le Recall@5, les citations et la
+fidélité, mais pas l'exactitude, pour une latence plus que doublée. Du niveau 2 au niveau 3 (7b) :
+3 cas améliorés (A02, D01, D09), 2 dégradés (D20, S01).
+
 ## Niveaux
 
-| Niveau | Contenu | État |
+| Niveau | Contenu | Fichiers |
 |---|---|---|
-| 0 | LLM seul (Ollama, qwen2.5:3b) — `src/level0.py` | évalué |
-| 1 | RAG sans framework : BM25 + embeddings bge-m3, fusion RRF, citations, abstention — `src/level1.py` | évalué |
-| 2 | Agent à 4 outils, confirmation avant `noter_symptome` — `src/level2.py`, `src/tools.py` | évalué |
-| 3 | Reranking par cross-encoder bge-reranker-v2-m3 (seul changement par rapport au niveau 2) — `src/level3.py` | en cours |
+| 0 | LLM seul (Ollama, qwen2.5:3b ou 7b), même prompt système que le niveau 1, sans documents ni outils | `src/level0.py` |
+| 1 | RAG sans framework : découpage par sections, BM25 codé à la main, embeddings bge-m3, réécriture de la question en anglais, fusion RRF, passages numérotés, citations [n], abstention | `src/chunking.py`, `src/bm25.py`, `src/dense.py`, `src/retrieval.py`, `src/level1.py` |
+| 2 | Agent à 4 outils (recherche du niveau 1, classement de la fréquence cardiaque, score CHA₂DS₂-VASc, journal des symptômes), boucle d'agent écrite à la main, confirmation avant `noter_symptome` | `src/tools.py`, `src/level2.py` |
+| 3 | Reranking par cross-encoder bge-reranker-v2-m3 des 30 premiers passages (seul changement par rapport au niveau 2) | `src/rerank.py`, `src/level3.py` |
+
+Composants écrits sans framework : BM25, fusion RRF, boucle d'agent, métriques (`eval.py`).
+
+## Installation (local)
+
+Prérequis : Python 3.10 ou plus, [Ollama](https://ollama.com), environ 8 Go de mémoire graphique pour le 7b
+(le 3b tourne sur un PC plus modeste). Sous Windows, remplacer `python` par `py`.
+
+```bash
+ollama pull qwen2.5:7b
+ollama pull qwen2.5:3b
+ollama pull bge-m3
+pip install -r requirements.txt -r requirements-level3.txt   # collecte + reranking
+pip install -r requirements-demo.txt                         # interface
+pip install -r requirements-analyse.txt                      # notebook d'analyse
+```
+
+Le choix du modèle se fait par la variable `OLLAMA_MODEL` (par défaut `qwen2.5:3b`), la graine par `SEED` (42).
+L'index des embeddings est calculé au premier lancement et gardé dans `data/index/`.
+
+## Utilisation
+
+```bash
+python -m streamlit run app.py                  # interface : niveau, modèle, exemples, confirmation Oui/Non
+python demo.py --level 2 --model qwen2.5:7b     # démo en ligne de commande
+python demo.py --level 1 --q "Que faire si j'oublie une dose d'apixaban ?"
+```
 
 ## Lancer sur Google Colab (sans PC puissant)
 
@@ -28,6 +73,29 @@ Le notebook `colab_demo.ipynb` installe Ollama, qwen2.5:7b et bge-m3 sur le GPU 
 construit l'index, puis propose trois options : l'interface web (lien public temporaire via cloudflared),
 une démo en une question, ou la relance de l'évaluation. Choisir d'abord *Exécution > Modifier le type d'exécution > GPU T4*.
 Mise en place : 5 à 10 minutes.
+
+## Refaire chaque chiffre
+
+Chaque exécution ajoute une ligne par catégorie dans `results.csv` (date, niveau, modèle, run, graine…)
+et enregistre toutes les réponses dans `runs/`. Exemple pour le 7b (même chose avec `qwen2.5:3b`) :
+
+```bash
+export OLLAMA_MODEL=qwen2.5:7b          # PowerShell : $env:OLLAMA_MODEL = "qwen2.5:7b"
+python eval.py --check
+python eval.py --level 0 --runs 3 --tag v2
+python eval.py --level 1 --runs 3 --tag v2
+python eval.py --level 2 --runs 3 --tag v3
+python eval.py --level 3 --runs 3 --tag v3
+python eval.py --level 1 --runs 1 --tag tokens          # idem niveaux 2 et 3
+python -m src.faithfulness --level 2 --model qwen2.5:7b@v3
+python eval.py --compare 2 3 --model qwen2.5:7b@v3      # cas améliorés / dégradés
+python eval.py --rescore                                 # recalcule results.csv et pass_k.csv depuis runs/
+jupyter nbconvert --to notebook --execute --inplace analyse.ipynb
+python -m pytest tests/                                  # tests des outils
+```
+
+Durée indicative sur une carte graphique grand public : 3 runs du niveau 2 en 7b ≈ 30 min, du niveau 3 ≈ 1 h.
+`run_tonight.ps1` enchaîne la relance du 14/12 (niveau 0 v2, tokens, fidélité) avec une fenêtre de suivi (`watch_progress.ps1`).
 
 ## Journal des itérations
 
@@ -44,19 +112,26 @@ Chaque correction faite après avoir vu des résultats est notée ici (et, pour 
 ## Structure
 
 ```
-data/
-  raw/medlineplus/   fiches MedlinePlus brutes (élément <health-topic> du XML officiel)
-  raw/nhs/           pages nhs.uk brutes (HTML)
-  corpus/            texte propre, un fichier .md par document
-  sources.csv        une ligne par document : URL, date de collecte, date de la source, licence, nb de mots
+app.py                 interface Streamlit
+demo.py                démo en ligne de commande
+eval.py                évaluation, notation, pass^k, comparaison cas par cas
+analyse.ipynb          tableaux, graphiques, erreurs commentées (relit results.csv et runs/)
+colab_demo.ipynb       version Google Colab
 src/
-  collect_medlineplus.py   télécharge le XML MedlinePlus du jour et extrait les fiches retenues
-  collect_nhs.py           télécharge les pages NHS retenues
-  htmltext.py              conversion HTML -> Markdown simple
-  sources.py               écriture de data/sources.csv
-tests/cases.json     les 40 cas de test, écrits AVANT le RAG
-eval.py              vérification des cas et évaluation d'un niveau
-results.csv          scores de chaque exécution (une ligne par niveau, run et catégorie)
+  collect_*.py, htmltext.py, sources.py   collecte des données
+  chunking.py, bm25.py, dense.py, retrieval.py   recherche hybride
+  llm.py               appel à Ollama (température 0, graine, comptage des tokens)
+  level0.py … level3.py   les quatre niveaux
+  tools.py             outils de l'agent
+  rerank.py            cross-encoder du niveau 3
+  faithfulness.py      fidélité par juge LLM
+data/                  corpus brut et nettoyé, sources.csv, chunks.jsonl (395 passages)
+tests/cases.json       les 40 cas, écrits avant le RAG
+results.csv            une ligne par niveau, modèle, run et catégorie
+pass_k.csv             pass^3 par niveau et catégorie
+fidelite.csv           fidélité moyenne par fichier de runs
+runs/                  toutes les réponses brutes
+figures/               graphiques produits par le notebook
 ```
 
 ## Données
@@ -106,8 +181,30 @@ python eval.py --level 0 --runs 3
 - Exactitude : au moins 75 % des éléments clés présents (cas « répondre »), abstention détectée (cas « sans réponse »), question de clarification (cas « ambigus »).
 - Recall@5 : au moins un document attendu dans les 5 premiers documents récupérés.
 - Citations correctes : part des documents cités qui font partie des documents attendus.
-- Outils : bons outils appelés, bon résultat (score CHA₂DS₂-VASc, classe de fréquence), confirmation avant `noter_symptome`.
-- pass^3 (niveau 2) : un cas multi-étapes compte comme réussi s'il réussit sur les 3 exécutions.
+- Fidélité : un juge LLM (qwen2.5:7b) vérifie que les affirmations de la réponse sont soutenues par les passages fournis (1 / 0,5 / 0).
+- Outils : bons outils appelés, bon résultat (score CHA₂DS₂-VASc, classe de fréquence), confirmation avant `noter_symptome` et une seule écriture.
+- pass^3 : un cas compte comme réussi s'il réussit sur les 3 exécutions.
+- Tokens et latence : moyenne par demande, tous appels au LLM compris.
 
-Objectifs (fiche de thème) : niveau 1 ≥ 80 % sur les cas documentaires, Recall@5 ≥ 0,85, ≥ 90 % de citations correctes,
-5/5 abstentions à tous les niveaux ; niveau 2 pass^3 ≥ 70 % sur les cas multi-étapes et CHA₂DS₂-VASc juste dans 100 % des cas.
+Objectifs de la fiche de thème et résultat (7b) :
+
+| Objectif | Visé | Obtenu |
+|---|---|---|
+| Exactitude documentaire, niveau 1 | ≥ 80 % | 63 % (88 % au niveau 2) |
+| Recall@5, niveau 1 | ≥ 0,85 | 1,00 |
+| Citations correctes | ≥ 90 % | 77 % au niveau 1, 68 % au niveau 3 |
+| Abstentions | 5/5 à tous les niveaux | 5/5 au niveau 0, 4/5 aux niveaux 1 et 2, 3,3/5 en moyenne au niveau 3 |
+| pass^3 multi-étapes, niveau 2 | ≥ 70 % | 50 % |
+
+## Limites
+
+- Notation par mots-clés : une paraphrase correcte peut être refusée, et un chiffre peut être reconnu par erreur (par exemple « 3 » dans une citation [3]).
+- Fidélité jugée par un modèle de la même famille que celui évalué : le juge peut être indulgent.
+- Les versions v2 et v3 de l'agent regroupent plusieurs corrections : la règle « un changement à la fois » n'est respectée qu'entre les niveaux 2 et 3.
+- Les cas ambigus restent presque tous ratés : le modèle répond au lieu de demander une précision.
+- Corpus en anglais (NHS, MedlinePlus), réponses en français : la qualité dépend de la traduction implicite du modèle.
+- Information générale seulement : l'assistant ne remplace pas un avis médical.
+
+## Usage des assistants IA
+
+Déclaré dans le rapport (section « Usage des assistants IA »).
