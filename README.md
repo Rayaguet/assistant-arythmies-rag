@@ -70,9 +70,9 @@ python demo.py --level 1 --q "Que faire si j'oublie une dose d'apixaban ?"
 [![Ouvrir dans Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Rayaguet/assistant-arythmies-rag/blob/main/colab_demo.ipynb)
 
 Le notebook `colab_demo.ipynb` installe Ollama, qwen2.5:7b et bge-m3 sur le GPU gratuit de Colab (T4),
-construit l'index, puis propose trois options : l'interface web (lien public temporaire via cloudflared),
+construit l'index, puis propose trois options : l'interface web (lien servi par Colab, pour le compte connecté),
 une démo en une question, ou la relance de l'évaluation. Choisir d'abord *Exécution > Modifier le type d'exécution > GPU T4*.
-Mise en place : 5 à 10 minutes.
+Mise en place : 5 à 10 minutes ; la première question prend ensuite 2 à 3 minutes (préparation du GPU), les suivantes 10 à 30 s.
 
 ## Refaire chaque chiffre
 
