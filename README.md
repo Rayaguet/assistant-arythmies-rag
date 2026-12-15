@@ -15,7 +15,7 @@ décrit un symptôme qu'elle vit, il l'oriente vers un médecin, ou le 15 en cas
 
 | Niveau | Exactitude | Documentaire | Multi-étapes | Sans réponse | Ambigus | Recall@5 | Citations OK | Outils OK | pass^3 multi | Latence | Tokens entrée / sortie | Fidélité |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 0 · LLM seul | 0,32 | 0,15 | 0,50 | 1,00 | 0,00 | — | — | 0,00 | 0,0 | 4,0 s | 419 / 128 | — |
+| 0 · LLM seul | 0,33 | 0,15 | 0,50 | 1,00 | 0,00 | — | — | 0,00 | 0,0 | 4,0 s | 419 / 128 | — |
 | 1 · RAG | 0,57 | 0,63 | 0,60 | 0,80 | 0,00 | 1,00 | 0,77 | 0,00 | 0,0 | 8,9 s | 1 259 / 141 | 0,73 |
 | 2 · Agent | **0,74** | **0,88** | **0,80** | 0,80 | 0,00 | 1,00 | 0,62 | 0,60 | 0,5 | 12,9 s | 3 598 / 349 | 0,80 |
 | 3 · Agent + reranking | 0,72 | 0,87 | 0,70 | 0,67 | 0,20 | 1,00 | 0,68 | 0,60 | 0,5 | 28,9 s | 3 603 / 370 | **0,86** |
@@ -24,7 +24,7 @@ Le tableau complet (avec qwen2.5:3b), les graphiques, la comparaison cas par cas
 sont dans [`analyse.ipynb`](analyse.ipynb). Versions retenues : niveau 0 v2, niveau 1 v2, niveaux 2 et 3 v3
 (voir le journal des itérations). Tokens : 1 run dédié par niveau (étiquette `tokens`). Fidélité : juge qwen2.5:7b.
 
-En résumé : le RAG fait passer l'exactitude de 0,32 à 0,57 ; l'agent outillé monte à 0,74, surtout grâce
+En résumé : le RAG fait passer l'exactitude de 0,33 à 0,57 ; l'agent outillé monte à 0,74, surtout grâce
 au calcul déterministe du CHA₂DS₂-VASc ; le reranking (niveau 3) améliore le Recall@5, les citations et la
 fidélité, mais pas l'exactitude, pour une latence plus que doublée. Du niveau 2 au niveau 3 (7b) :
 3 cas améliorés (A02, D01, D09), 2 dégradés (D20, S01).
@@ -90,6 +90,7 @@ python eval.py --level 1 --runs 1 --tag tokens          # idem niveaux 2 et 3
 python -m src.faithfulness --level 2 --model qwen2.5:7b@v3
 python eval.py --compare 2 3 --model qwen2.5:7b@v3      # cas améliorés / dégradés
 python eval.py --rescore                                 # recalcule results.csv et pass_k.csv depuis runs/
+python eval.py --tableau                                 # tableau principal du rapport (niveaux 0 à 3, deux modèles)
 jupyter nbconvert --to notebook --execute --inplace analyse.ipynb
 python -m pytest tests/                                  # tests des outils
 ```

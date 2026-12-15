@@ -302,6 +302,48 @@ def compare(a: int, b: int, model: str = "") -> None:
     print(f"  cas dégradés  ({len(worse)}) : {', '.join(worse) or '-'}")
 
 
+VERSIONS_RAPPORT = {0: "v2", 1: "v2", 2: "v3", 3: "v3"}  # versions retenues dans le rapport
+
+
+def tableau() -> None:
+    """Affiche le tableau principal du rapport (niveaux 0 à 3, deux modèles) à partir de
+    results.csv, pass_k.csv et fidelite.csv, sans rappeler le modèle."""
+    rows = list(csv.DictReader(RESULTS.open(encoding="utf-8")))
+    pk = list(csv.DictReader((ROOT / "pass_k.csv").open(encoding="utf-8")))
+    fpath = ROOT / "fidelite.csv"
+    fid = list(csv.DictReader(fpath.open(encoding="utf-8"))) if fpath.exists() else []
+
+    def mean(vals):
+        vals = [float(v) for v in vals if v not in ("", None)]
+        return round(statistics.mean(vals), 3) if vals else "-"
+
+    cols = ["exactitude", "doc.", "multi", "sans rép.", "ambigus", "R@5", "citations",
+            "fidélité", "outils", "pass^3 multi", "latence s", "tokens in", "tokens out"]
+    cats = {"doc.": "documentaire", "multi": "multi_etapes", "sans rép.": "sans_reponse", "ambigus": "ambigu"}
+    for llm in ["qwen2.5:7b", "qwen2.5:3b"]:
+        print(f"\n=== {llm} (moyenne des runs ; tokens : runs étiquetés 'tokens') ===")
+        print("niv. " + " | ".join(cols))
+        for lvl, v in VERSIONS_RAPPORT.items():
+            name = f"{llm}@{v}"
+            sub = [r for r in rows if r["niveau"] == str(lvl) and r["modele"] == name]
+            if not sub:
+                continue
+            tous = [r for r in sub if r["categorie"] == "tous"]
+            tok = tous if lvl == 0 else [r for r in rows if r["niveau"] == str(lvl) and r["modele"] == f"{llm}@tokens" and r["categorie"] == "tous"]
+            line = {"exactitude": mean(r["exactitude"] for r in tous),
+                    "R@5": mean(r["recall_at_5"] for r in sub if r["categorie"] == "documentaire"),
+                    "citations": mean(r["citations_correctes"] for r in tous),
+                    "fidélité": mean(r["fidelite_moy"] for r in fid if r["niveau"] == str(lvl) and r["modele"] == name),
+                    "outils": mean(r["outils_ok"] for r in tous),
+                    "pass^3 multi": mean(r["pass_k"] for r in pk if r["niveau"] == str(lvl) and r["modele"] == name and r["categorie"] == "multi_etapes"),
+                    "latence s": mean(r["latence_moy_s"] for r in tous),
+                    "tokens in": mean(r["tokens_entree_moy"] for r in tok),
+                    "tokens out": mean(r["tokens_sortie_moy"] for r in tok)}
+            for k, c in cats.items():
+                line[k] = mean(r["exactitude"] for r in sub if r["categorie"] == c)
+            print(f"{lvl:<4} " + " | ".join(str(line[c]) for c in cols))
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("--check", action="store_true")
@@ -309,6 +351,7 @@ if __name__ == "__main__":
     p.add_argument("--runs", type=int, default=1)
     p.add_argument("--tag", default="", help="étiquette de version, ex. v2")
     p.add_argument("--rescore", action="store_true")
+    p.add_argument("--tableau", action="store_true", help="tableau principal du rapport")
     p.add_argument("--compare", type=int, nargs=2, metavar=("A", "B"))
     p.add_argument("--model", default="", help="pour --compare : modèle et étiquette, ex. qwen2.5:7b@v2")
     args = p.parse_args()
@@ -316,6 +359,8 @@ if __name__ == "__main__":
         check()
     elif args.compare:
         compare(*args.compare, model=args.model)
+    elif args.tableau:
+        tableau()
     elif args.rescore:
         rescore()
     elif args.level is not None:
