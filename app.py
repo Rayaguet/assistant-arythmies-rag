@@ -256,12 +256,14 @@ if st.session_state.get("pending_question"):
 # ---------- page d'accueil : exemples cliquables ----------
 if not st.session_state.history and not question:
     st.markdown("##### Par quoi commencer ?")
-    cols = st.columns(2)
-    for i, (icon, label, q) in enumerate(EXEMPLES):
-        with cols[i % 2].container(border=True):
-            st.markdown(f"**{label}**")
-            st.caption(q)
-            if st.button("Poser cette question", key=f"ex{i}", icon=icon, use_container_width=True):
+    for row in (EXEMPLES[:2], EXEMPLES[2:]):
+        for col, (icon, label, q) in zip(st.columns(2), row):
+            # même hauteur pour toutes les cartes, quelle que soit la longueur du texte
+            card = col.container(border=True, height=215)
+            card.markdown(f"**{label}**")
+            # zone de texte de hauteur fixe : les boutons sont alignés d'une carte à l'autre
+            card.html(f'<div style="min-height:4.8em; font-size:.875rem; line-height:1.6; opacity:.72">{html.escape(q)}</div>')
+            if card.button("Poser cette question", key=f"ex-{label}", icon=icon, use_container_width=True):
                 st.session_state.pending_question = q
                 st.rerun()
 
